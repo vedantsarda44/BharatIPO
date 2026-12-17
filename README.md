@@ -75,6 +75,6 @@ Run the offline suite with `.\.venv\Scripts\python.exe -m pytest -q`. The latest
 - The risk section contains selected prospectus disclosures, not an exhaustive risk ranking.
 - There are no investment recommendations, listing forecasts, grey-market prices or live IPO-open claims.
 - The source PDF is linked to SEBI and is not redistributed. Vectors and the SQLite cache are local, ignored artifacts.
-- There is no public deployment, public repository publication or competition submission yet.
+- This public repository is provided for the BharatGen Embeddathon entry. No live public app deployment is included.
 
 See [the project entry](docs/submission-description.md), [interface design notes](docs/design-notes.md), [source credits](docs/SOURCE-CREDITS.md), [v1 contracts](docs/contracts.md), [the active content manifest](data/manifest.json) and [the evaluation folder](evaluation/README.md).
