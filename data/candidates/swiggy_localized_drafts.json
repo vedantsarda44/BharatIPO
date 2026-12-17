@@ -1,0 +1,480 @@
+[
+  {
+    "ipo_id": "swiggy",
+    "locale": "hi",
+    "topic": "offer_structure",
+    "text": "2024 के आईपीओ में स्विगी के नए शेयरों का निर्गम ₹44,990.00 मिलियन और मौजूदा शेयरों का ऑफर फॉर सेल ₹68,284.27 मिलियन का था। कुल ऑफर ₹113,274.27 मिलियन था। कर्मचारियों के लिए आरक्षित हिस्सा हटाने के बाद नेट ऑफर ₹113,000.52 मिलियन था। ये रकम आवंटन का आधार अंतिम रूप से तय होने के अधीन थीं। ऑफर मूल्य ₹390 प्रति शेयर था और आरक्षित हिस्से में बोली लगाने वाले पात्र कर्मचारियों के लिए ₹25 प्रति शेयर की छूट थी।",
+    "review_status": "draft",
+    "source_passage_ids": [
+      "swiggy-offer-size",
+      "swiggy-offer-price",
+      "swiggy-net-offer"
+    ],
+    "fact_ids": [
+      "swiggy-offer-amount",
+      "swiggy-gross-fresh",
+      "swiggy-ofs-amount",
+      "swiggy-offer-price-amount",
+      "swiggy-employee-discount",
+      "swiggy-net-offer-amount"
+    ]
+  },
+  {
+    "ipo_id": "swiggy",
+    "locale": "hinglish",
+    "topic": "offer_structure",
+    "text": "2024 ke IPO mein Swiggy ka fresh issue ₹44,990.00 million aur existing shares ka Offer for Sale ₹68,284.27 million ka tha. Total offer ₹113,274.27 million tha. Employee reservation hataane ke baad Net Offer ₹113,000.52 million tha. Ye rakamein Basis of Allotment final hone par nirbhar thi. Offer price ₹390 per share tha aur reserved portion mein bid karne wale eligible employees ko ₹25 per share ki chhoot thi.",
+    "review_status": "draft",
+    "source_passage_ids": [
+      "swiggy-offer-size",
+      "swiggy-offer-price",
+      "swiggy-net-offer"
+    ],
+    "fact_ids": [
+      "swiggy-offer-amount",
+      "swiggy-gross-fresh",
+      "swiggy-ofs-amount",
+      "swiggy-offer-price-amount",
+      "swiggy-employee-discount",
+      "swiggy-net-offer-amount"
+    ]
+  },
+  {
+    "ipo_id": "swiggy",
+    "locale": "hi",
+    "topic": "issuer_proceeds",
+    "text": "प्रॉस्पेक्टस में नए शेयरों के निर्गम से ₹44,990.00 मिलियन की सकल प्राप्ति का अनुमान था। ₹1,400.18 मिलियन का अनुमानित निर्गम खर्च घटाने पर स्विगी की अनुमानित शुद्ध प्राप्ति ₹43,589.82 मिलियन थी। इसमें ऑफर फॉर सेल की रकम शामिल नहीं थी।",
+    "review_status": "draft",
+    "source_passage_ids": [
+      "swiggy-fresh-proceeds",
+      "swiggy-ofs-proceeds"
+    ],
+    "fact_ids": [
+      "swiggy-gross-fresh",
+      "swiggy-fresh-expenses",
+      "swiggy-issuer-net"
+    ]
+  },
+  {
+    "ipo_id": "swiggy",
+    "locale": "hinglish",
+    "topic": "issuer_proceeds",
+    "text": "Prospectus mein fresh issue ki gross rakam ₹44,990.00 million estimate ki gayi thi. ₹1,400.18 million ka estimated issue kharcha ghataane par Swiggy ko milne wali estimated net rakam ₹43,589.82 million thi. Ismein Offer for Sale ki rakam shamil nahi thi.",
+    "review_status": "draft",
+    "source_passage_ids": [
+      "swiggy-fresh-proceeds",
+      "swiggy-ofs-proceeds"
+    ],
+    "fact_ids": [
+      "swiggy-gross-fresh",
+      "swiggy-fresh-expenses",
+      "swiggy-issuer-net"
+    ]
+  },
+  {
+    "ipo_id": "swiggy",
+    "locale": "hi",
+    "topic": "offer_for_sale_proceeds",
+    "text": "ऑफर फॉर सेल में मौजूदा शेयरधारकों ने 175,087,863 शेयर कुल ₹68,284.27 मिलियन में बिक्री के लिए रखे थे। दोनों आँकड़े आवंटन का आधार अंतिम रूप से तय होने के अधीन थे। हर विक्रेता को अपने हिस्से का ऑफर खर्च और लागू कर कटने के बाद बिक्री की रकम मिलनी थी। स्विगी को इस बिक्री से कोई रकम नहीं मिलनी थी।",
+    "review_status": "draft",
+    "source_passage_ids": [
+      "swiggy-ofs-proceeds"
+    ],
+    "fact_ids": [
+      "swiggy-ofs-shares",
+      "swiggy-ofs-amount"
+    ]
+  },
+  {
+    "ipo_id": "swiggy",
+    "locale": "hinglish",
+    "topic": "offer_for_sale_proceeds",
+    "text": "Offer for Sale mein existing shareholders ne 175,087,863 shares kul ₹68,284.27 million mein bikri ke liye rakhe the. Dono aankde Basis of Allotment final hone par nirbhar the. Har seller ko apne hisse ka offer kharcha aur lagu tax katne ke baad rakam milni thi. Is bikri se Swiggy ko koi rakam nahi milni thi.",
+    "review_status": "draft",
+    "source_passage_ids": [
+      "swiggy-ofs-proceeds"
+    ],
+    "fact_ids": [
+      "swiggy-ofs-shares",
+      "swiggy-ofs-amount"
+    ]
+  },
+  {
+    "ipo_id": "swiggy",
+    "locale": "hi",
+    "topic": "deployment_schedule",
+    "text": "स्विगी ने अनुमानित ₹43,589.82 मिलियन की शुद्ध प्राप्ति के इस्तेमाल की योजना पेश की थी। इसमें स्कूट्सी की उधारी चुकाने या समय से पहले चुकाने के लिए ₹1,648.00 मिलियन तक, डार्क स्टोर के विस्तार और लीज़ या लाइसेंस भुगतान के लिए ₹11,787.00 मिलियन, टेक और क्लाउड ढाँचे के लिए ₹7,034.00 मिलियन, और मार्केटिंग व प्रचार के लिए ₹11,153.00 मिलियन थे। जिन अधिग्रहणों के लक्ष्य तय नहीं थे, उनके लिए और सामान्य कॉर्पोरेट उद्देश्यों के लिए कुल ₹11,967.82 मिलियन थे। अनुमानित सालाना इस्तेमाल क्रमशः FY2025 में ₹3,966.54 मिलियन, FY2026 में ₹18,149.18 मिलियन, FY2027 में ₹11,861.63 मिलियन और FY2028 में ₹9,612.47 मिलियन था।",
+    "review_status": "draft",
+    "source_passage_ids": [
+      "swiggy-allocation-scootsy-repayment",
+      "swiggy-scootsy-repayment-method",
+      "swiggy-allocation-dark-stores",
+      "swiggy-allocation-technology",
+      "swiggy-allocation-marketing",
+      "swiggy-allocation-acquisitions-and-gcp",
+      "swiggy-allocation-deployment-total"
+    ],
+    "fact_ids": [
+      "swiggy-scootsy-repayment-total",
+      "swiggy-dark-stores-total",
+      "swiggy-technology-total",
+      "swiggy-marketing-total",
+      "swiggy-acquisitions-and-gcp-total",
+      "swiggy-deployment-total-total",
+      "swiggy-deployment-total-fy2025",
+      "swiggy-deployment-total-fy2026",
+      "swiggy-deployment-total-fy2027",
+      "swiggy-deployment-total-fy2028"
+    ]
+  },
+  {
+    "ipo_id": "swiggy",
+    "locale": "hinglish",
+    "topic": "deployment_schedule",
+    "text": "Swiggy ne estimated ₹43,589.82 million ke net proceeds istemaal karne ka plan diya tha. Scootsy ki borrowing repay ya prepay karne ke liye ₹1,648.00 million tak, Dark Stores badhaane aur lease ya licence payments ke liye ₹11,787.00 million, tech aur cloud infrastructure ke liye ₹7,034.00 million, aur marketing aur promotion ke liye ₹11,153.00 million the. Jin acquisitions ke targets tay nahi the, unke aur general corporate purposes ke liye kul ₹11,967.82 million the. Estimated yearly use FY2025 mein ₹3,966.54 million, FY2026 mein ₹18,149.18 million, FY2027 mein ₹11,861.63 million aur FY2028 mein ₹9,612.47 million tha.",
+    "review_status": "draft",
+    "source_passage_ids": [
+      "swiggy-allocation-scootsy-repayment",
+      "swiggy-scootsy-repayment-method",
+      "swiggy-allocation-dark-stores",
+      "swiggy-allocation-technology",
+      "swiggy-allocation-marketing",
+      "swiggy-allocation-acquisitions-and-gcp",
+      "swiggy-allocation-deployment-total"
+    ],
+    "fact_ids": [
+      "swiggy-scootsy-repayment-total",
+      "swiggy-dark-stores-total",
+      "swiggy-technology-total",
+      "swiggy-marketing-total",
+      "swiggy-acquisitions-and-gcp-total",
+      "swiggy-deployment-total-total",
+      "swiggy-deployment-total-fy2025",
+      "swiggy-deployment-total-fy2026",
+      "swiggy-deployment-total-fy2027",
+      "swiggy-deployment-total-fy2028"
+    ]
+  },
+  {
+    "ipo_id": "swiggy",
+    "locale": "hi",
+    "topic": "deployment_conditions",
+    "text": "अधिग्रहण के लक्ष्य तय नहीं थे। इन अधिग्रहणों और सामान्य कॉर्पोरेट उद्देश्यों में से हर मद की सीमा नए शेयरों के निर्गम की सकल प्राप्ति की 25% थी। दोनों की संयुक्त सीमा 35% थी। लागत और समय प्रबंधन के अनुमान थे, जिनका किसी बैंक या वित्तीय संस्था ने मूल्यांकन नहीं किया था। स्विगी लागू कानून के तहत खर्च का समय या रकम बदल सकती थी और बची राशि अगले वित्त वर्ष में इस्तेमाल कर सकती थी। अगर खर्च FY2028 के बाद तक टलता, तो घोषित उद्देश्यों को बदलने के लिए शेयरधारकों की मंज़ूरी चाहिए थी।",
+    "review_status": "draft",
+    "source_passage_ids": [
+      "swiggy-deployment-caps",
+      "swiggy-deployment-caveats",
+      "swiggy-deployment-surplus"
+    ],
+    "fact_ids": [
+      "swiggy-acquisitions-cap",
+      "swiggy-gcp-cap",
+      "swiggy-combined-cap"
+    ]
+  },
+  {
+    "ipo_id": "swiggy",
+    "locale": "hinglish",
+    "topic": "deployment_conditions",
+    "text": "Jin acquisitions ke targets tay nahi the aur general corporate purposes, dono ki alag-alag limit fresh issue ki gross rakam ka 25% thi. Dono ki combined limit 35% thi. Kharcha aur timing management ke estimates the. Kisi bank ya financial institution ne unka appraisal nahi kiya tha. Swiggy lagu kanoon ke tahat timing ya rakam badal sakti thi aur bachi rakam agle financial year mein use kar sakti thi. Agar deployment FY2028 ke baad tak talta, to bataye gaye purposes badalne ke liye shareholders ki approval chahiye thi.",
+    "review_status": "draft",
+    "source_passage_ids": [
+      "swiggy-deployment-caps",
+      "swiggy-deployment-caveats",
+      "swiggy-deployment-surplus"
+    ],
+    "fact_ids": [
+      "swiggy-acquisitions-cap",
+      "swiggy-gcp-cap",
+      "swiggy-combined-cap"
+    ]
+  },
+  {
+    "ipo_id": "swiggy",
+    "locale": "hi",
+    "topic": "consolidated_borrowings",
+    "text": "30 सितंबर 2024 को स्विगी और उसकी सहायक कंपनियों की समेकित बकाया उधारी ₹2,584.31 मिलियन थी। समूह की मंज़ूर वित्तीय सुविधाओं की कुल राशि ₹5,334.79 मिलियन थी, जिसमें फंड-आधारित और गैर-फंड-आधारित सुविधाएँ शामिल थीं। समेकित बकाया में समूह की कंपनियों के बीच के जमा शामिल नहीं थे।",
+    "review_status": "draft",
+    "source_passage_ids": [
+      "swiggy-consolidated-borrowings",
+      "swiggy-intercorporate-deposits"
+    ],
+    "fact_ids": [
+      "swiggy-consolidated-outstanding",
+      "swiggy-consolidated-sanctioned"
+    ]
+  },
+  {
+    "ipo_id": "swiggy",
+    "locale": "hinglish",
+    "topic": "consolidated_borrowings",
+    "text": "30 September 2024 ko Swiggy aur uski subsidiaries ki consolidated outstanding borrowing ₹2,584.31 million thi. Group ki sanctioned facilities ₹5,334.79 million thi, jisme fund-based aur non-fund-based facilities shamil thi. Group ki companies ke beech ke deposits consolidated outstanding borrowing mein shamil nahi the.",
+    "review_status": "draft",
+    "source_passage_ids": [
+      "swiggy-consolidated-borrowings",
+      "swiggy-intercorporate-deposits"
+    ],
+    "fact_ids": [
+      "swiggy-consolidated-outstanding",
+      "swiggy-consolidated-sanctioned"
+    ]
+  },
+  {
+    "ipo_id": "swiggy",
+    "locale": "hi",
+    "topic": "borrowings_breakdown",
+    "text": "30 सितंबर 2024 को केवल स्विगी लिमिटेड के लिए ₹626.09 मिलियन की सुविधाएँ मंज़ूर थीं और ₹1.00 मिलियन बकाया था। सहायक कंपनियों के लिए कुल ₹4,708.70 मिलियन मंज़ूर थे और ₹2,583.31 मिलियन बकाया थे। इसमें सावधि ऋणों के लिए ₹2,993.00 मिलियन मंज़ूर और ₹2,238.11 मिलियन बकाया थे। कार्यशील पूँजी और बैंक गारंटी सुविधाओं में ₹1,715.70 मिलियन मंज़ूर और ₹345.20 मिलियन बकाया थे। सहायक कंपनियों के कुल में समूह के भीतर के जमा शामिल नहीं थे। मंज़ूर राशि में फंड-आधारित और गैर-फंड-आधारित सुविधाएँ दोनों शामिल थीं।",
+    "review_status": "draft",
+    "source_passage_ids": [
+      "swiggy-borrowings-breakdown",
+      "swiggy-consolidated-borrowings",
+      "swiggy-intercorporate-deposits"
+    ],
+    "fact_ids": [
+      "swiggy-parent-outstanding",
+      "swiggy-parent-sanctioned",
+      "swiggy-subsidiaries-outstanding",
+      "swiggy-subsidiaries-sanctioned",
+      "swiggy-subsidiary-term-loans-outstanding",
+      "swiggy-subsidiary-term-loans-sanctioned",
+      "swiggy-subsidiary-working-capital-outstanding",
+      "swiggy-subsidiary-working-capital-sanctioned"
+    ]
+  },
+  {
+    "ipo_id": "swiggy",
+    "locale": "hinglish",
+    "topic": "borrowings_breakdown",
+    "text": "30 September 2024 ko sirf Swiggy Limited ki sanctioned facilities ₹626.09 million thi aur ₹1.00 million outstanding tha. Subsidiaries ki facilities kul ₹4,708.70 million sanctioned aur ₹2,583.31 million outstanding thi. Ismein term loans ke liye ₹2,993.00 million sanctioned aur ₹2,238.11 million outstanding the. Working-capital aur bank-guarantee facilities mein ₹1,715.70 million sanctioned aur ₹345.20 million outstanding the. Subsidiaries ke total mein group ke andar ke deposits shamil nahi the. Sanctioned figures mein fund-based aur non-fund-based facilities dono thi.",
+    "review_status": "draft",
+    "source_passage_ids": [
+      "swiggy-borrowings-breakdown",
+      "swiggy-consolidated-borrowings",
+      "swiggy-intercorporate-deposits"
+    ],
+    "fact_ids": [
+      "swiggy-parent-outstanding",
+      "swiggy-parent-sanctioned",
+      "swiggy-subsidiaries-outstanding",
+      "swiggy-subsidiaries-sanctioned",
+      "swiggy-subsidiary-term-loans-outstanding",
+      "swiggy-subsidiary-term-loans-sanctioned",
+      "swiggy-subsidiary-working-capital-outstanding",
+      "swiggy-subsidiary-working-capital-sanctioned"
+    ]
+  },
+  {
+    "ipo_id": "swiggy",
+    "locale": "hi",
+    "topic": "consolidation_eliminations",
+    "text": "30 सितंबर 2024 की उधारी की तालिका के अनुसार, स्कूट्सी और सुप्र को स्विगी लिमिटेड से ₹32,752.80 मिलियन के जमा मिले थे। ये जमा समूह की कंपनियों के बीच थे, इसलिए समेकित वित्तीय विवरण बनाते समय इन्हें हटा दिया गया। ये ₹2,584.31 मिलियन की समेकित बकाया उधारी में शामिल नहीं थे।",
+    "review_status": "draft",
+    "source_passage_ids": [
+      "swiggy-intercorporate-deposits",
+      "swiggy-consolidated-borrowings"
+    ],
+    "fact_ids": [
+      "swiggy-intercorporate-deposit-amount",
+      "swiggy-consolidated-outstanding"
+    ]
+  },
+  {
+    "ipo_id": "swiggy",
+    "locale": "hinglish",
+    "topic": "consolidation_eliminations",
+    "text": "30 September 2024 ki borrowings table ke mutabik Scootsy aur Supr ko Swiggy Limited se ₹32,752.80 million ke deposits mile the. Ye deposits group ki companies ke beech the, isliye consolidated financial statements banaate waqt hata diye gaye. Ye ₹2,584.31 million ki consolidated outstanding borrowing mein shamil nahi the.",
+    "review_status": "draft",
+    "source_passage_ids": [
+      "swiggy-intercorporate-deposits",
+      "swiggy-consolidated-borrowings"
+    ],
+    "fact_ids": [
+      "swiggy-intercorporate-deposit-amount",
+      "swiggy-consolidated-outstanding"
+    ]
+  },
+  {
+    "ipo_id": "swiggy",
+    "locale": "hi",
+    "topic": "business_overview",
+    "text": "2024 के प्रॉस्पेक्टस के मुताबिक स्विगी का ऐप डिलीवरी पार्टनरों के ज़रिए रेस्तरां का खाना और इंस्टामार्ट से किराना व घरेलू सामान पहुँचाता था। ऐप पर डाइनआउट से रेस्तरां बुकिंग, स्टेपिनआउट से इवेंट बुकिंग, जिनी से सामान लेने और पहुँचाने की सेवा, और स्विगी मिनीज़ से स्थानीय खरीदारी की सुविधा भी थी।",
+    "review_status": "draft",
+    "source_passage_ids": [
+      "swiggy-business-overview"
+    ],
+    "fact_ids": [
+      "swiggy-business-description"
+    ]
+  },
+  {
+    "ipo_id": "swiggy",
+    "locale": "hinglish",
+    "topic": "business_overview",
+    "text": "2024 ke prospectus mein Swiggy ka app delivery partners ke zariye restaurant ka khana aur Instamart se grocery aur household items pahunchata tha. Filing mein Dineout ki restaurant booking, SteppinOut ki event booking, Genie ki pickup aur drop-off service, aur Swiggy Minis ki local shopping ka bhi zikr tha.",
+    "review_status": "draft",
+    "source_passage_ids": [
+      "swiggy-business-overview"
+    ],
+    "fact_ids": [
+      "swiggy-business-description"
+    ]
+  },
+  {
+    "ipo_id": "swiggy",
+    "locale": "hi",
+    "topic": "promoter_status",
+    "text": "2024 के प्रॉस्पेक्टस में स्विगी ने कहा कि सेबी के ICDR विनियमों और कंपनी अधिनियम के तहत उसका कोई पहचान योग्य प्रवर्तक नहीं था।",
+    "review_status": "draft",
+    "source_passage_ids": [
+      "swiggy-promoter-status"
+    ],
+    "fact_ids": [
+      "swiggy-promoter-disclosure"
+    ]
+  },
+  {
+    "ipo_id": "swiggy",
+    "locale": "hinglish",
+    "topic": "promoter_status",
+    "text": "2024 ke prospectus mein Swiggy ne kaha ki SEBI ICDR Regulations aur Companies Act ke tahat uska koi identifiable promoter nahi tha.",
+    "review_status": "draft",
+    "source_passage_ids": [
+      "swiggy-promoter-status"
+    ],
+    "fact_ids": [
+      "swiggy-promoter-disclosure"
+    ]
+  },
+  {
+    "ipo_id": "swiggy",
+    "locale": "hi",
+    "topic": "profitability",
+    "text": "2024 की फाइलिंग में स्विगी ने बताया कि स्थापना के बाद हर साल उसे शुद्ध घाटा हुआ था और परिचालन से नकदी प्रवाह नकारात्मक था। कंपनी ने कहा कि अगर आमदनी पर्याप्त नहीं बढ़ी या खर्च और नकदी प्रवाह सँभालने में दिक्कत हुई, तो घाटा जारी रह सकता था।",
+    "review_status": "draft",
+    "source_passage_ids": [
+      "swiggy-risk-losses"
+    ],
+    "fact_ids": [
+      "swiggy-risk-disclosure-losses"
+    ]
+  },
+  {
+    "ipo_id": "swiggy",
+    "locale": "hinglish",
+    "topic": "profitability",
+    "text": "2024 ki filing mein Swiggy ne bataya ki company banne ke baad har saal net loss hua tha aur operating cash flow negative tha. Company ne kaha ki revenue kaafi na badha ya kharche aur cash flow sambhaalna mushkil hua, to losses jaari reh sakte the.",
+    "review_status": "draft",
+    "source_passage_ids": [
+      "swiggy-risk-losses"
+    ],
+    "fact_ids": [
+      "swiggy-risk-disclosure-losses"
+    ]
+  },
+  {
+    "ipo_id": "swiggy",
+    "locale": "hi",
+    "topic": "delivery_network",
+    "text": "स्विगी ने बताया कि उचित लागत पर नए डिलीवरी पार्टनरों को जोड़ना और मौजूदा पार्टनरों को बनाए रखना उसके कारोबार के लिए ज़रूरी था। इसमें दिक्कत आने पर परिचालन और वित्तीय नतीजों पर असर पड़ सकता था।",
+    "review_status": "draft",
+    "source_passage_ids": [
+      "swiggy-risk-delivery-partners"
+    ],
+    "fact_ids": [
+      "swiggy-risk-disclosure-delivery-partners"
+    ]
+  },
+  {
+    "ipo_id": "swiggy",
+    "locale": "hinglish",
+    "topic": "delivery_network",
+    "text": "Swiggy ne naye delivery partners jodne aur existing partners ko banaye rakhne ki cost ko risk bataya. Agar company ye kaam manageable cost par nahi kar paati, to operations aur financial results par asar pad sakta tha.",
+    "review_status": "draft",
+    "source_passage_ids": [
+      "swiggy-risk-delivery-partners"
+    ],
+    "fact_ids": [
+      "swiggy-risk-disclosure-delivery-partners"
+    ]
+  },
+  {
+    "ipo_id": "swiggy",
+    "locale": "hi",
+    "topic": "dark_store_operations",
+    "text": "स्विगी के क्विक कॉमर्स कारोबार की सफलता कुछ हद तक इस पर निर्भर थी कि डार्क स्टोर कहाँ हैं, कितने बड़े हैं और किसी इलाके में उनकी संख्या कितनी है। कंपनी ने कहा कि इन स्टोरों को उचित लागत पर चलाने में दिक्कत से कारोबार और वित्तीय नतीजों पर असर पड़ सकता था।",
+    "review_status": "draft",
+    "source_passage_ids": [
+      "swiggy-risk-dark-store-costs"
+    ],
+    "fact_ids": [
+      "swiggy-risk-disclosure-dark-store-costs"
+    ]
+  },
+  {
+    "ipo_id": "swiggy",
+    "locale": "hinglish",
+    "topic": "dark_store_operations",
+    "text": "Swiggy ka Quick Commerce business kuch had tak Dark Stores ki location, size aur ek ilaake mein unki density par nirbhar tha. Company ne kaha ki in stores ko manageable cost par chalaane mein dikkat se business aur financial results par asar pad sakta tha.",
+    "review_status": "draft",
+    "source_passage_ids": [
+      "swiggy-risk-dark-store-costs"
+    ],
+    "fact_ids": [
+      "swiggy-risk-disclosure-dark-store-costs"
+    ]
+  },
+  {
+    "ipo_id": "swiggy",
+    "locale": "hi",
+    "topic": "competition",
+    "text": "स्विगी ने अपने बाज़ारों में कड़ी प्रतिस्पर्धा का ज़िक्र किया। डिलीवरी, मर्चेंट और ब्रांड पार्टनर, और लगभग सभी रेस्तरां पार्टनर, दूसरे प्लेटफ़ॉर्म भी इस्तेमाल कर सकते थे। कंपनी ने कहा कि ठीक से प्रतिस्पर्धा न कर पाने से कारोबार और वित्तीय नतीजों पर असर पड़ सकता था।",
+    "review_status": "draft",
+    "source_passage_ids": [
+      "swiggy-risk-competition"
+    ],
+    "fact_ids": [
+      "swiggy-risk-disclosure-competition"
+    ]
+  },
+  {
+    "ipo_id": "swiggy",
+    "locale": "hinglish",
+    "topic": "competition",
+    "text": "Swiggy ne apne markets mein kaafi competition hone ki baat kahi. Delivery, merchant aur brand partners, aur lagbhag sabhi restaurant partners, doosre platforms bhi use kar sakte the. Company ne kaha ki effectively compete na karne se business aur financial results par asar pad sakta tha.",
+    "review_status": "draft",
+    "source_passage_ids": [
+      "swiggy-risk-competition"
+    ],
+    "fact_ids": [
+      "swiggy-risk-disclosure-competition"
+    ]
+  },
+  {
+    "ipo_id": "swiggy",
+    "locale": "hi",
+    "topic": "deployment_risk",
+    "text": "आईपीओ की शुद्ध प्राप्ति के इस्तेमाल की लागत और समय-सीमा प्रबंधन के अनुमान पर आधारित थीं। किसी बैंक या वित्तीय संस्था ने इनका स्वतंत्र मूल्यांकन नहीं किया था। स्विगी ने कहा कि देरी या अनुमान से अधिक लागत उसके कारोबार और वित्तीय नतीजों पर असर डाल सकती थी।",
+    "review_status": "draft",
+    "source_passage_ids": [
+      "swiggy-risk-funding-estimates",
+      "swiggy-deployment-caveats"
+    ],
+    "fact_ids": [
+      "swiggy-risk-disclosure-funding-estimates"
+    ]
+  },
+  {
+    "ipo_id": "swiggy",
+    "locale": "hinglish",
+    "topic": "deployment_risk",
+    "text": "IPO ke net proceeds kahan aur kab use honge, iski cost aur timing management ke estimates the. Kisi bank ya financial institution ne inka independent appraisal nahi kiya tha. Swiggy ne kaha ki delay ya estimate se zyada kharcha business aur financial results par asar daal sakta tha.",
+    "review_status": "draft",
+    "source_passage_ids": [
+      "swiggy-risk-funding-estimates",
+      "swiggy-deployment-caveats"
+    ],
+    "fact_ids": [
+      "swiggy-risk-disclosure-funding-estimates"
+    ]
+  }
+]
