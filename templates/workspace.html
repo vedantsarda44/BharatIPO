@@ -1,0 +1,133 @@
+{% extends "base.html" %}
+{% block title %}{{ ipo.name|default('Filing') }} · BharatIPO{% endblock %}
+{% block page %}workspace{% endblock %}
+{% block content %}
+<main id="main" tabindex="-1" class="workspace" data-ipo-id="{{ ipo.id|default(ipo_id|default('')) }}">
+  <section class="workspace-header" aria-labelledby="issuer-heading">
+    <div class="shell">
+      <nav class="breadcrumbs" aria-label="Breadcrumb" data-copy-label="breadcrumb">
+        <a href="/{% if current_locale != 'en' %}?locale={{ current_locale }}{% endif %}" data-explorer-link data-copy="explorer">IPO explorer</a>
+        <span aria-hidden="true">/</span>
+        <span id="issuer-crumb" aria-current="page">{{ ipo.name|default('Filing') }}</span>
+      </nav>
+      <div class="workspace-identity">
+        <div>
+          <p class="eyebrow workspace-eyebrow" data-copy="filingReader">FILING READER</p>
+          <h1 id="issuer-heading">{{ ipo.name|default('IPO filing') }}</h1>
+          <div class="workspace-meta" id="issuer-meta">
+            {% if ipo.issuer_status|default('') == 'historical' %}<span class="chip chip-warm" data-copy="historicalOffer">Historical offer</span>{% endif %}
+          </div>
+        </div>
+        <div class="hero-actions">
+          <a class="button button-quiet" href="#filings" id="filings-jump"><span data-copy="filings">Filings</span><span aria-hidden="true"> ↓</span></a>
+          <a class="button button-primary" href="#ask"><span data-copy="ask">Ask the filing</span><span aria-hidden="true"> ↘</span></a>
+        </div>
+      </div>
+      <p class="workspace-note" id="workspace-note" data-copy="workspaceNote">Read reviewed excerpts and verify them against the dated filings.</p>
+    </div>
+  </section>
+  <div class="section-bar">
+    <nav class="shell section-nav" aria-label="Filing sections" data-copy-label="sections">
+      <a href="#overview" aria-current="location" data-copy="overview">Overview</a>
+      <a href="#issue" data-copy="issue">Issue structure</a>
+      <a href="#proceeds" data-copy="proceeds">Use of proceeds</a>
+      <a href="#financials" data-copy="financials">Financials</a>
+      <a href="#risks" data-copy="risks">Risks &amp; promoters</a>
+      <a href="#ask" data-copy="ask">Ask the filing</a>
+    </nav>
+  </div>
+  <div class="shell">
+    <p id="reader-status" class="inline-status" role="status"></p>
+    <div class="reader-grid">
+      <div class="reader-content">
+        <section id="overview" class="reader-section" aria-labelledby="overview-heading">
+          <h2 id="overview-heading" data-copy="overview">Overview</h2>
+          <div data-topic="overview"></div>
+          <div id="filings" class="filings-card">
+            <h3 data-copy="officialFilings">Official filings</h3>
+            <div id="filing-list"></div>
+            <noscript>
+              <ul>
+                {% for doc in documents|default([]) %}
+                <li><a href="{{ doc.pdf_url }}">{{ doc.title }}</a> · {{ doc.date }}</li>
+                {% endfor %}
+              </ul>
+              <p>Enable JavaScript to use the evidence viewer and search the reviewed passages.</p>
+            </noscript>
+          </div>
+        </section>
+        <section id="issue" class="reader-section" aria-labelledby="issue-heading">
+          <h2 id="issue-heading" data-copy="issue">Issue structure</h2><div data-topic="issue"></div>
+        </section>
+        <section id="proceeds" class="reader-section" aria-labelledby="proceeds-heading">
+          <h2 id="proceeds-heading" data-copy="proceeds">Use of proceeds</h2><div data-topic="proceeds"></div>
+        </section>
+        <section id="financials" class="reader-section" aria-labelledby="financials-heading">
+          <h2 id="financials-heading" data-copy="financials">Financials</h2><div data-topic="financials"></div>
+        </section>
+        <section id="risks" class="reader-section" aria-labelledby="risks-heading">
+          <h2 id="risks-heading" data-copy="risks">Risks &amp; promoters</h2><div data-topic="risks"></div>
+        </section>
+        <section id="additional" class="reader-section" aria-labelledby="additional-heading" hidden>
+          <h2 id="additional-heading" data-copy="additional">More disclosures</h2><div data-topic="additional"></div>
+        </section>
+        <section id="glossary" class="reader-section" aria-labelledby="glossary-heading" hidden>
+          <h2 id="glossary-heading" data-copy="glossary">Glossary</h2><div id="glossary-list"></div>
+        </section>
+        <section id="ask" class="reader-section ask-section" aria-labelledby="ask-heading">
+          <div class="ask-header">
+            <h2 id="ask-heading" data-copy="ask">Ask the filing</h2>
+            <p data-copy="askIntro">Search the reviewed evidence for this issuer.</p>
+          </div>
+          <form id="ask-form">
+            <fieldset class="mode-selector" aria-describedby="mode-help">
+              <legend data-copy="mode">Search mode</legend>
+              <label><input type="radio" name="mode" value="keyword" checked><span data-copy="keyword">Keyword</span></label>
+              <label><input type="radio" name="mode" value="semantic" id="semantic-option" disabled><span data-copy="semantic">Semantic</span></label>
+            </fieldset>
+            <p id="mode-help" class="mode-help" data-copy="keywordOnly">Keyword mode matches filing text. Semantic mode is unavailable.</p>
+            <label class="question-label" for="question" data-copy="question">Your question</label>
+            <textarea id="question" name="question" rows="3" required autocomplete="off" spellcheck="false" aria-describedby="question-count" data-copy-placeholder="questionPlaceholder" placeholder="What does the filing say about the offer?"></textarea>
+            <div class="form-bottom">
+              <span id="question-count" class="question-count">0 / 400</span>
+              <button class="button button-primary" type="submit" id="ask-submit" disabled><span data-copy="submit">Search filing</span><span aria-hidden="true">↗</span></button>
+            </div>
+            <p id="ask-status" class="inline-status" role="status"></p>
+          </form>
+          <div id="transcript" class="transcript" hidden>
+            <div class="transcript-head">
+              <div><h3 data-copy="transcript">This session</h3><p data-copy="transcriptNote">The last four turns are kept in this tab until reload.</p></div>
+              <button type="button" id="clear-transcript" class="text-button" data-copy="clear">Clear</button>
+            </div>
+            <ol id="turns" class="turns"></ol>
+          </div>
+        </section>
+      </div>
+      <aside class="evidence-rail" aria-labelledby="rail-heading">
+        <h2 id="rail-heading" data-copy="sourceEvidence">Source evidence</h2>
+        <p id="rail-empty" data-copy="evidenceHelp">Select a source beside a disclosure or answer to see the excerpt, filing date, and page here.</p>
+        <div class="rail-destination" id="rail-destination"></div>
+      </aside>
+      <dialog class="evidence-dialog" id="evidence-dialog" aria-labelledby="panel-heading">
+        <div id="dialog-destination"></div>
+      </dialog>
+      <div id="evidence-panel" class="evidence-panel" hidden>
+        <div class="panel-heading">
+          <h2 id="panel-heading" tabindex="-1" data-copy="sourceEvidence">Source evidence</h2>
+          <button type="button" class="icon-button" id="evidence-close" aria-label="Close evidence" data-copy-label="closeEvidence">×</button>
+        </div>
+        <div id="panel-body"></div>
+        <p class="sr-only" role="status" id="panel-status"></p>
+      </div>
+    </div>
+  </div>
+</main>
+{% endblock %}
+{% block data %}
+{% if ipo is defined %}
+{% set approved_summaries = summaries|default([])|selectattr('review_status', 'equalto', 'approved')|list %}
+{% set approved_facts = facts|default([])|selectattr('review_status', 'equalto', 'approved')|list %}
+{% set approved_terms = terms|default([])|selectattr('review_status', 'equalto', 'approved')|list %}
+<script type="application/json" id="reader-data">{{ {'release_id': release_id|default(''), 'ipo': ipo, 'documents': documents|default([]), 'summaries': approved_summaries, 'facts': approved_facts, 'terms': approved_terms, 'readiness': readiness|default({})}|tojson }}</script>
+{% endif %}
+{% endblock %}

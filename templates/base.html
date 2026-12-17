@@ -1,0 +1,40 @@
+{% set current_locale = locale|default('en', true) %}
+{% set language = 'hi-Latn' if current_locale == 'hinglish' else current_locale %}
+<!doctype html>
+<html lang="{{ language }}">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>{% block title %}BharatIPO · Filing explorer{% endblock %}</title>
+  <meta name="description" content="Explore historical Indian IPO filings, read reviewed explanations, and open the source pages.">
+  <link rel="stylesheet" href="/static/reader.css">
+  <script type="module" src="/static/reader.js"></script>
+</head>
+<body data-page="{% block page %}{% endblock %}" data-locale="{{ current_locale }}">
+  <a class="skip-link" href="#main" data-copy="skip">Skip to content</a>
+  <header class="site-header">
+    <div class="shell header-inner">
+      <a class="brand" href="/{% if current_locale != 'en' %}?locale={{ current_locale }}{% endif %}" data-explorer-link>
+        <span class="brand-mark" aria-hidden="true"><span></span></span>
+        <span>BharatIPO</span>
+      </a>
+      <div class="header-actions">
+        <a class="header-explorer" href="/{% if current_locale != 'en' %}?locale={{ current_locale }}{% endif %}" data-explorer-link data-copy="explorer">IPO explorer</a>
+        <div class="locale-picker" role="group" aria-label="Reading language" data-copy-label="language">
+          <button type="button" lang="en" data-locale-choice="en" aria-pressed="{{ 'true' if current_locale == 'en' else 'false' }}" title="English">EN</button>
+          <button type="button" lang="hi" data-locale-choice="hi" aria-pressed="{{ 'true' if current_locale == 'hi' else 'false' }}">हिंदी</button>
+          <button type="button" lang="hi-Latn" data-locale-choice="hinglish" aria-pressed="{{ 'true' if current_locale == 'hinglish' else 'false' }}">Hinglish</button>
+        </div>
+      </div>
+    </div>
+  </header>
+  {% block content %}{% endblock %}
+  <footer class="site-footer">
+    <div class="shell footer-inner">
+      <span class="footer-brand">BharatIPO</span>
+      <span data-copy="footer">Historical filings for research and education.</span>
+    </div>
+  </footer>
+  {% block data %}{% endblock %}
+</body>
+</html>

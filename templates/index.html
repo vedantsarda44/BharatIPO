@@ -1,0 +1,63 @@
+{% extends "base.html" %}
+{% block page %}explorer{% endblock %}
+{% block content %}
+<main id="main" tabindex="-1" class="shell explorer">
+  <section class="explorer-hero" aria-labelledby="explorer-heading">
+    <div class="hero-copy">
+      <p class="eyebrow hero-eyebrow" data-copy="archive">INDIAN IPO ARCHIVE</p>
+      <h1 id="explorer-heading" data-copy="explorerTitle">Read the filing.<br>Follow the evidence.</h1>
+      <p data-copy="explorerIntro">Explore historical IPOs, understand the offer, and check the original filing page behind each figure.</p>
+      <a class="hero-link" href="#issuers"><span data-copy="browse">Browse issuers</span><span aria-hidden="true">↓</span></a>
+    </div>
+    <div class="hero-art" aria-hidden="true">
+      <div class="art-outline"></div>
+      <div class="paper paper-behind"></div>
+      <div class="paper paper-front">
+        <div class="paper-tab"></div><div class="paper-heading"></div><div class="paper-rule"></div>
+        <div class="paper-lines"></div><div class="paper-highlight"></div><div class="paper-lines paper-lines-short"></div>
+      </div>
+      <div class="art-cross art-cross-top"></div><div class="art-cross art-cross-bottom"></div>
+    </div>
+  </section>
+  <section id="issuers" class="collection" aria-labelledby="issuers-heading">
+    <div class="collection-head">
+      <div>
+        <h2 id="issuers-heading" data-copy="issuerList">Issuer filings</h2>
+        <p data-copy="issuerListIntro">Choose an issuer to see which parts of its filing are covered.</p>
+      </div>
+      <div class="search-field" hidden id="issuer-search-field">
+        <label for="issuer-search" class="sr-only" data-copy="issuerSearch">Search issuers</label>
+        <span class="search-icon" aria-hidden="true"></span>
+        <input type="search" id="issuer-search" placeholder="Search issuers" data-copy-placeholder="issuerSearch" autocomplete="off">
+      </div>
+    </div>
+    <p id="explorer-status" class="inline-status" role="status"></p>
+    <ul id="issuer-list" class="issuer-list">
+      {% for issuer in ipos|default([]) %}
+      <li>
+        <a class="issuer-card" href="/ipo/{{ issuer.id|urlencode }}{% if current_locale != 'en' %}?locale={{ current_locale }}{% endif %}">
+          <span class="issuer-monogram" aria-hidden="true">{{ issuer.name[:1] }}</span>
+          <div class="issuer-card-main">
+            <h3>{{ issuer.name }}</h3>
+            {% if issuer.coverage %}
+            <div class="chip-list">{% for topic in issuer.coverage %}<span class="chip">{{ topic }}</span>{% endfor %}</div>
+            {% endif %}
+          </div>
+          <div class="issuer-card-action">
+            {% if issuer.issuer_status == 'historical' %}<span class="chip chip-warm" data-copy="historical">Historical</span>{% endif %}
+            <span class="open-label" data-copy="openFiling">Open filing</span><span class="card-arrow" aria-hidden="true">↗</span>
+          </div>
+        </a>
+      </li>
+      {% endfor %}
+    </ul>
+    <p class="archive-note"><span class="notice-dot" aria-hidden="true"></span><span data-copy="historicalNote">These records describe past offers. Check each filing’s publication date when using its figures.</span></p>
+    <noscript><p>The interactive reader uses JavaScript. Issuers listed here can still be opened.</p></noscript>
+  </section>
+</main>
+{% endblock %}
+{% block data %}
+{% if ipos is defined %}
+<script type="application/json" id="reader-data">{{ {'release_id': release_id|default(''), 'items': ipos}|tojson }}</script>
+{% endif %}
+{% endblock %}
