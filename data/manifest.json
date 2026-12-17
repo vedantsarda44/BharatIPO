@@ -1,0 +1,9 @@
+{
+  "schema_version": 1,
+  "release_id": "initial-empty",
+  "content_file": "content.json",
+  "content_sha256": null,
+  "last_verified": null,
+  "source_note": "No issuer is marked covered until its records, source references, and localized copy pass review."
+}
+
