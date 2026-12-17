@@ -1,0 +1,532 @@
+{
+  "checked_at": "2026-12-17T13:36:39.208191+00:00",
+  "status": "completed",
+  "split": "multilingual-exploration-v1",
+  "purpose": "Exploratory cross-lingual retrieval check using Marathi, Gujarati, Tamil and Bengali questions against English Swiggy prospectus evidence. This is not a native-speaker-reviewed benchmark. This set was used to inform deterministic topic-matching changes, so its final results are development evidence, not held out. It is not a test of localized answer summaries.",
+  "release_id": "swiggy-prospectus-2024-v1",
+  "content_hash": "9a2379dcfb3d73f31331ec14510d592dcc4accd12a2636f00d5b31e3ba8c616d",
+  "model": "param2-embedding",
+  "provider_host": "api-3cf4b59f.bharatgen.com",
+  "query_count": 12,
+  "semantic_calls": 12,
+  "provider_successes": 12,
+  "provider_failures": [],
+  "languages": [
+    "Bengali",
+    "Gujarati",
+    "Marathi",
+    "Tamil"
+  ],
+  "overall": {
+    "semantic": {
+      "n": 12,
+      "recall_at_3": 0.7333,
+      "hit_at_1": 0.6667,
+      "mrr_at_3": 0.7778
+    },
+    "keyword": {
+      "n": 12,
+      "recall_at_3": 0.4167,
+      "hit_at_1": 0.4167,
+      "mrr_at_3": 0.4167
+    }
+  },
+  "by_language": {
+    "Bengali": {
+      "semantic": {
+        "n": 3,
+        "recall_at_3": 0.7333,
+        "hit_at_1": 0.6667,
+        "mrr_at_3": 0.7778
+      },
+      "keyword": {
+        "n": 3,
+        "recall_at_3": 0.3333,
+        "hit_at_1": 0.3333,
+        "mrr_at_3": 0.3333
+      }
+    },
+    "Gujarati": {
+      "semantic": {
+        "n": 3,
+        "recall_at_3": 0.7333,
+        "hit_at_1": 0.6667,
+        "mrr_at_3": 0.7778
+      },
+      "keyword": {
+        "n": 3,
+        "recall_at_3": 0.3333,
+        "hit_at_1": 0.3333,
+        "mrr_at_3": 0.3333
+      }
+    },
+    "Marathi": {
+      "semantic": {
+        "n": 3,
+        "recall_at_3": 0.7333,
+        "hit_at_1": 0.6667,
+        "mrr_at_3": 0.7778
+      },
+      "keyword": {
+        "n": 3,
+        "recall_at_3": 0.3333,
+        "hit_at_1": 0.3333,
+        "mrr_at_3": 0.3333
+      }
+    },
+    "Tamil": {
+      "semantic": {
+        "n": 3,
+        "recall_at_3": 0.7333,
+        "hit_at_1": 0.6667,
+        "mrr_at_3": 0.7778
+      },
+      "keyword": {
+        "n": 3,
+        "recall_at_3": 0.6667,
+        "hit_at_1": 0.6667,
+        "mrr_at_3": 0.6667
+      }
+    }
+  },
+  "citation_validity": {
+    "valid_responses": 12,
+    "responses_with_citations": 12
+  },
+  "queries": [
+    {
+      "id": "mr_use",
+      "query_language": "Marathi",
+      "topic": "use_of_proceeds",
+      "question": "स्विगीच्या IPO मध्ये नवीन शेअर्समधून मिळालेली रक्कम कोणत्या कामांसाठी वापरणार होते?",
+      "response_locale": "en",
+      "gold_passage_ids": [
+        "swiggy-allocation-scootsy-repayment",
+        "swiggy-allocation-dark-stores",
+        "swiggy-allocation-technology",
+        "swiggy-allocation-marketing",
+        "swiggy-allocation-acquisitions-and-gcp"
+      ],
+      "semantic": {
+        "passage_ids": [
+          "swiggy-scootsy-repayment-method",
+          "swiggy-allocation-deployment-total",
+          "swiggy-allocation-acquisitions-and-gcp"
+        ],
+        "outcome": "related_evidence",
+        "answer_text": null,
+        "call_count": 1,
+        "latency_ms": 2231.9,
+        "citation_valid": true,
+        "citation_ids": [
+          "swiggy-allocation-acquisitions-and-gcp",
+          "swiggy-allocation-dark-store-leases",
+          "swiggy-allocation-dark-store-setup",
+          "swiggy-allocation-dark-stores",
+          "swiggy-allocation-deployment-total",
+          "swiggy-allocation-marketing",
+          "swiggy-allocation-scootsy-repayment",
+          "swiggy-allocation-technology",
+          "swiggy-scootsy-repayment-method"
+        ]
+      },
+      "keyword": {
+        "passage_ids": [],
+        "outcome": "abstain",
+        "answer_text": null,
+        "call_count": 0,
+        "latency_ms": 4.9
+      }
+    },
+    {
+      "id": "mr_debt",
+      "query_language": "Marathi",
+      "topic": "debt",
+      "question": "३० सप्टेंबर २०२४ रोजी स्विगीचे एकत्रित थकित कर्ज किती होते?",
+      "response_locale": "en",
+      "gold_passage_ids": [
+        "swiggy-consolidated-borrowings"
+      ],
+      "semantic": {
+        "passage_ids": [
+          "swiggy-consolidated-borrowings"
+        ],
+        "outcome": "answer",
+        "answer_text": "As of 30 September 2024, Swiggy reported ₹2,584.31 million of consolidated outstanding borrowings and ₹5,334.79 million of sanctioned facilities. The sanctioned figure included fund-based and non-fund-based facilities. These are historical prospectus figures, not a statement of current debt.",
+        "call_count": 1,
+        "latency_ms": 1637.6,
+        "citation_valid": true,
+        "citation_ids": [
+          "swiggy-consolidated-borrowings"
+        ]
+      },
+      "keyword": {
+        "passage_ids": [],
+        "outcome": "abstain",
+        "answer_text": null,
+        "call_count": 0,
+        "latency_ms": 6.2
+      }
+    },
+    {
+      "id": "mr_ofs",
+      "query_language": "Marathi",
+      "topic": "offer",
+      "question": "OFS मधून मिळालेली रक्कम कंपनीला मिळाली की शेअर्स विकणाऱ्या भागधारकांना?",
+      "response_locale": "en",
+      "gold_passage_ids": [
+        "swiggy-ofs-proceeds"
+      ],
+      "semantic": {
+        "passage_ids": [
+          "swiggy-ofs-proceeds"
+        ],
+        "outcome": "answer",
+        "answer_text": "The ₹68,284.27 million Offer for Sale comprised existing shares sold by shareholders. The proceeds, after each seller’s share of offer expenses and applicable taxes, went to those selling shareholders. The OFS did not provide proceeds to Swiggy. The amount was subject to finalisation of the Basis of Allotment.",
+        "call_count": 1,
+        "latency_ms": 2147.6,
+        "citation_valid": true,
+        "citation_ids": [
+          "swiggy-ofs-proceeds"
+        ]
+      },
+      "keyword": {
+        "passage_ids": [
+          "swiggy-ofs-proceeds"
+        ],
+        "outcome": "answer",
+        "answer_text": "The ₹68,284.27 million Offer for Sale comprised existing shares sold by shareholders. The proceeds, after each seller’s share of offer expenses and applicable taxes, went to those selling shareholders. The OFS did not provide proceeds to Swiggy. The amount was subject to finalisation of the Basis of Allotment.",
+        "call_count": 0,
+        "latency_ms": 17.8
+      }
+    },
+    {
+      "id": "gu_use",
+      "query_language": "Gujarati",
+      "topic": "use_of_proceeds",
+      "question": "સ્વિગીના IPOમાં નવા શેરથી મળેલી રકમ કયા કામોમાં વાપરવાની હતી?",
+      "response_locale": "en",
+      "gold_passage_ids": [
+        "swiggy-allocation-scootsy-repayment",
+        "swiggy-allocation-dark-stores",
+        "swiggy-allocation-technology",
+        "swiggy-allocation-marketing",
+        "swiggy-allocation-acquisitions-and-gcp"
+      ],
+      "semantic": {
+        "passage_ids": [
+          "swiggy-scootsy-repayment-method",
+          "swiggy-allocation-deployment-total",
+          "swiggy-allocation-acquisitions-and-gcp"
+        ],
+        "outcome": "related_evidence",
+        "answer_text": null,
+        "call_count": 1,
+        "latency_ms": 2038.5,
+        "citation_valid": true,
+        "citation_ids": [
+          "swiggy-allocation-acquisitions-and-gcp",
+          "swiggy-allocation-dark-store-leases",
+          "swiggy-allocation-dark-store-setup",
+          "swiggy-allocation-dark-stores",
+          "swiggy-allocation-deployment-total",
+          "swiggy-allocation-marketing",
+          "swiggy-allocation-scootsy-repayment",
+          "swiggy-allocation-technology",
+          "swiggy-scootsy-repayment-method"
+        ]
+      },
+      "keyword": {
+        "passage_ids": [],
+        "outcome": "abstain",
+        "answer_text": null,
+        "call_count": 0,
+        "latency_ms": 4.8
+      }
+    },
+    {
+      "id": "gu_debt",
+      "query_language": "Gujarati",
+      "topic": "debt",
+      "question": "30 સપ્ટેમ્બર 2024ના રોજ સ્વિગીનું એકીકૃત બાકી દેવું કેટલું હતું?",
+      "response_locale": "en",
+      "gold_passage_ids": [
+        "swiggy-consolidated-borrowings"
+      ],
+      "semantic": {
+        "passage_ids": [
+          "swiggy-consolidated-borrowings"
+        ],
+        "outcome": "answer",
+        "answer_text": "As of 30 September 2024, Swiggy reported ₹2,584.31 million of consolidated outstanding borrowings and ₹5,334.79 million of sanctioned facilities. The sanctioned figure included fund-based and non-fund-based facilities. These are historical prospectus figures, not a statement of current debt.",
+        "call_count": 1,
+        "latency_ms": 1424.0,
+        "citation_valid": true,
+        "citation_ids": [
+          "swiggy-consolidated-borrowings"
+        ]
+      },
+      "keyword": {
+        "passage_ids": [
+          "swiggy-consolidated-borrowings"
+        ],
+        "outcome": "answer",
+        "answer_text": "As of 30 September 2024, Swiggy reported ₹2,584.31 million of consolidated outstanding borrowings and ₹5,334.79 million of sanctioned facilities. The sanctioned figure included fund-based and non-fund-based facilities. These are historical prospectus figures, not a statement of current debt.",
+        "call_count": 0,
+        "latency_ms": 20.9
+      }
+    },
+    {
+      "id": "gu_ofs",
+      "query_language": "Gujarati",
+      "topic": "offer",
+      "question": "OFSમાંથી મળેલી રકમ કંપનીને મળી હતી કે શેર વેચનાર શેરધારકોને?",
+      "response_locale": "en",
+      "gold_passage_ids": [
+        "swiggy-ofs-proceeds"
+      ],
+      "semantic": {
+        "passage_ids": [
+          "swiggy-ofs-proceeds"
+        ],
+        "outcome": "answer",
+        "answer_text": "The ₹68,284.27 million Offer for Sale comprised existing shares sold by shareholders. The proceeds, after each seller’s share of offer expenses and applicable taxes, went to those selling shareholders. The OFS did not provide proceeds to Swiggy. The amount was subject to finalisation of the Basis of Allotment.",
+        "call_count": 1,
+        "latency_ms": 1368.9,
+        "citation_valid": true,
+        "citation_ids": [
+          "swiggy-ofs-proceeds"
+        ]
+      },
+      "keyword": {
+        "passage_ids": [],
+        "outcome": "abstain",
+        "answer_text": null,
+        "call_count": 0,
+        "latency_ms": 6.7
+      }
+    },
+    {
+      "id": "ta_use",
+      "query_language": "Tamil",
+      "topic": "use_of_proceeds",
+      "question": "ஸ்விக்கியின் IPOவில் புதிய பங்குகள் மூலம் கிடைத்த தொகையை எந்த நோக்கங்களுக்குப் பயன்படுத்த திட்டமிட்டனர்?",
+      "response_locale": "en",
+      "gold_passage_ids": [
+        "swiggy-allocation-scootsy-repayment",
+        "swiggy-allocation-dark-stores",
+        "swiggy-allocation-technology",
+        "swiggy-allocation-marketing",
+        "swiggy-allocation-acquisitions-and-gcp"
+      ],
+      "semantic": {
+        "passage_ids": [
+          "swiggy-scootsy-repayment-method",
+          "swiggy-allocation-deployment-total",
+          "swiggy-allocation-acquisitions-and-gcp"
+        ],
+        "outcome": "related_evidence",
+        "answer_text": null,
+        "call_count": 1,
+        "latency_ms": 1580.1,
+        "citation_valid": true,
+        "citation_ids": [
+          "swiggy-allocation-acquisitions-and-gcp",
+          "swiggy-allocation-dark-store-leases",
+          "swiggy-allocation-dark-store-setup",
+          "swiggy-allocation-dark-stores",
+          "swiggy-allocation-deployment-total",
+          "swiggy-allocation-marketing",
+          "swiggy-allocation-scootsy-repayment",
+          "swiggy-allocation-technology",
+          "swiggy-scootsy-repayment-method"
+        ]
+      },
+      "keyword": {
+        "passage_ids": [],
+        "outcome": "abstain",
+        "answer_text": null,
+        "call_count": 0,
+        "latency_ms": 6.7
+      }
+    },
+    {
+      "id": "ta_debt",
+      "query_language": "Tamil",
+      "topic": "debt",
+      "question": "2024 செப்டம்பர் 30 அன்று ஸ்விக்கியின் ஒருங்கிணைந்த நிலுவைக் கடன் எவ்வளவு?",
+      "response_locale": "en",
+      "gold_passage_ids": [
+        "swiggy-consolidated-borrowings"
+      ],
+      "semantic": {
+        "passage_ids": [
+          "swiggy-consolidated-borrowings"
+        ],
+        "outcome": "answer",
+        "answer_text": "As of 30 September 2024, Swiggy reported ₹2,584.31 million of consolidated outstanding borrowings and ₹5,334.79 million of sanctioned facilities. The sanctioned figure included fund-based and non-fund-based facilities. These are historical prospectus figures, not a statement of current debt.",
+        "call_count": 1,
+        "latency_ms": 2137.1,
+        "citation_valid": true,
+        "citation_ids": [
+          "swiggy-consolidated-borrowings"
+        ]
+      },
+      "keyword": {
+        "passage_ids": [
+          "swiggy-consolidated-borrowings"
+        ],
+        "outcome": "answer",
+        "answer_text": "As of 30 September 2024, Swiggy reported ₹2,584.31 million of consolidated outstanding borrowings and ₹5,334.79 million of sanctioned facilities. The sanctioned figure included fund-based and non-fund-based facilities. These are historical prospectus figures, not a statement of current debt.",
+        "call_count": 0,
+        "latency_ms": 19.4
+      }
+    },
+    {
+      "id": "ta_ofs",
+      "query_language": "Tamil",
+      "topic": "offer",
+      "question": "OFS மூலம் கிடைத்த தொகை நிறுவனத்துக்கா அல்லது பங்குகளை விற்ற பங்குதாரர்களுக்கா சென்றது?",
+      "response_locale": "en",
+      "gold_passage_ids": [
+        "swiggy-ofs-proceeds"
+      ],
+      "semantic": {
+        "passage_ids": [
+          "swiggy-ofs-proceeds"
+        ],
+        "outcome": "answer",
+        "answer_text": "The ₹68,284.27 million Offer for Sale comprised existing shares sold by shareholders. The proceeds, after each seller’s share of offer expenses and applicable taxes, went to those selling shareholders. The OFS did not provide proceeds to Swiggy. The amount was subject to finalisation of the Basis of Allotment.",
+        "call_count": 1,
+        "latency_ms": 1362.3,
+        "citation_valid": true,
+        "citation_ids": [
+          "swiggy-ofs-proceeds"
+        ]
+      },
+      "keyword": {
+        "passage_ids": [
+          "swiggy-ofs-proceeds"
+        ],
+        "outcome": "answer",
+        "answer_text": "The ₹68,284.27 million Offer for Sale comprised existing shares sold by shareholders. The proceeds, after each seller’s share of offer expenses and applicable taxes, went to those selling shareholders. The OFS did not provide proceeds to Swiggy. The amount was subject to finalisation of the Basis of Allotment.",
+        "call_count": 0,
+        "latency_ms": 19.9
+      }
+    },
+    {
+      "id": "bn_use",
+      "query_language": "Bengali",
+      "topic": "use_of_proceeds",
+      "question": "সুইগির আইপিওতে নতুন শেয়ার থেকে পাওয়া অর্থ কোন কোন কাজে ব্যবহারের পরিকল্পনা ছিল?",
+      "response_locale": "en",
+      "gold_passage_ids": [
+        "swiggy-allocation-scootsy-repayment",
+        "swiggy-allocation-dark-stores",
+        "swiggy-allocation-technology",
+        "swiggy-allocation-marketing",
+        "swiggy-allocation-acquisitions-and-gcp"
+      ],
+      "semantic": {
+        "passage_ids": [
+          "swiggy-scootsy-repayment-method",
+          "swiggy-allocation-deployment-total",
+          "swiggy-allocation-acquisitions-and-gcp"
+        ],
+        "outcome": "related_evidence",
+        "answer_text": null,
+        "call_count": 1,
+        "latency_ms": 1418.7,
+        "citation_valid": true,
+        "citation_ids": [
+          "swiggy-allocation-acquisitions-and-gcp",
+          "swiggy-allocation-dark-store-leases",
+          "swiggy-allocation-dark-store-setup",
+          "swiggy-allocation-dark-stores",
+          "swiggy-allocation-deployment-total",
+          "swiggy-allocation-marketing",
+          "swiggy-allocation-scootsy-repayment",
+          "swiggy-allocation-technology",
+          "swiggy-scootsy-repayment-method"
+        ]
+      },
+      "keyword": {
+        "passage_ids": [],
+        "outcome": "abstain",
+        "answer_text": null,
+        "call_count": 0,
+        "latency_ms": 5.4
+      }
+    },
+    {
+      "id": "bn_debt",
+      "query_language": "Bengali",
+      "topic": "debt",
+      "question": "২০২৪ সালের ৩০ সেপ্টেম্বর সুইগির সমন্বিত বকেয়া ঋণ কত ছিল?",
+      "response_locale": "en",
+      "gold_passage_ids": [
+        "swiggy-consolidated-borrowings"
+      ],
+      "semantic": {
+        "passage_ids": [
+          "swiggy-consolidated-borrowings"
+        ],
+        "outcome": "answer",
+        "answer_text": "As of 30 September 2024, Swiggy reported ₹2,584.31 million of consolidated outstanding borrowings and ₹5,334.79 million of sanctioned facilities. The sanctioned figure included fund-based and non-fund-based facilities. These are historical prospectus figures, not a statement of current debt.",
+        "call_count": 1,
+        "latency_ms": 1571.1,
+        "citation_valid": true,
+        "citation_ids": [
+          "swiggy-consolidated-borrowings"
+        ]
+      },
+      "keyword": {
+        "passage_ids": [],
+        "outcome": "abstain",
+        "answer_text": null,
+        "call_count": 0,
+        "latency_ms": 14.0
+      }
+    },
+    {
+      "id": "bn_ofs",
+      "query_language": "Bengali",
+      "topic": "offer",
+      "question": "OFS থেকে পাওয়া অর্থ কোম্পানির কাছে গেছে, নাকি শেয়ার বিক্রি করা শেয়ারহোল্ডারদের কাছে?",
+      "response_locale": "en",
+      "gold_passage_ids": [
+        "swiggy-ofs-proceeds"
+      ],
+      "semantic": {
+        "passage_ids": [
+          "swiggy-ofs-proceeds"
+        ],
+        "outcome": "answer",
+        "answer_text": "The ₹68,284.27 million Offer for Sale comprised existing shares sold by shareholders. The proceeds, after each seller’s share of offer expenses and applicable taxes, went to those selling shareholders. The OFS did not provide proceeds to Swiggy. The amount was subject to finalisation of the Basis of Allotment.",
+        "call_count": 1,
+        "latency_ms": 1582.2,
+        "citation_valid": true,
+        "citation_ids": [
+          "swiggy-ofs-proceeds"
+        ]
+      },
+      "keyword": {
+        "passage_ids": [
+          "swiggy-ofs-proceeds"
+        ],
+        "outcome": "answer",
+        "answer_text": "The ₹68,284.27 million Offer for Sale comprised existing shares sold by shareholders. The proceeds, after each seller’s share of offer expenses and applicable taxes, went to those selling shareholders. The OFS did not provide proceeds to Swiggy. The amount was subject to finalisation of the Basis of Allotment.",
+        "call_count": 0,
+        "latency_ms": 20.5
+      }
+    }
+  ],
+  "limitations": [
+    "Small, exploratory, single-issuer sample with 3 to 3 questions per language.",
+    "Question wording and relevance labels have not been reviewed by native speakers.",
+    "This tests retrieval of English prospectus evidence from four additional query languages. It does not establish localized answer-copy support.",
+    "The response locale is English because Hindi and Hinglish summaries remain unreviewed drafts and these four locales have no approved summaries.",
+    "Relevance labels identify prospectus passage IDs; they do not measure factual answer quality.",
+    "This set informed deterministic topic-matching changes. Its results are development evidence, not a held-out estimate."
+  ]
+}

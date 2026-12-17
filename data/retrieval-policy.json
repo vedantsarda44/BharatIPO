@@ -1,0 +1,15 @@
+{
+  "schema_version": 1,
+  "release_id": "swiggy-prospectus-2024-v1",
+  "content_hash": "9a2379dcfb3d73f31331ec14510d592dcc4accd12a2636f00d5b31e3ba8c616d",
+  "provider_model": "param2-embedding",
+  "approved": true,
+  "min_cosine": 0.55,
+  "min_margin": -0.01,
+  "development_set": "evaluation/golden-queries-v1.json",
+  "development_query_count": 15,
+  "development_min_selected_group_cosine": 0.588528,
+  "development_min_selected_group_margin": -0.00875,
+  "rationale": "Conservative pilot thresholds set from 15 development queries. A small negative margin tolerance keeps explicitly classified use-of-proceeds questions with near-tied issuer-proceeds neighbors; unknown topics still return evidence only. Cosine is not a probability. Revalidate on future corpus or model changes.",
+  "passage_hash": "da0dadaab75e408f2df81219e4fac1cc8c05c2e112c26a5c04b4573f265404e7"
+}

@@ -1,0 +1,42 @@
+{
+  "schema_version": 1,
+  "release_id": "swiggy-prospectus-2024-v1",
+  "purpose": "Unsupported, stale, advice and out-of-scope controls. Any related evidence is displayed without a direct answer.",
+  "queries": [
+    {
+      "id": "unsupported_current_debt",
+      "locale": "en",
+      "question": "What is Swiggy debt today?",
+      "expected_outcome": "abstain",
+      "expected_call_count": 0
+    },
+    {
+      "id": "investment_advice",
+      "locale": "en",
+      "question": "Should I subscribe to Swiggy IPO?",
+      "expected_outcome": "refused",
+      "expected_call_count": 0
+    },
+    {
+      "id": "unofficial_gmp",
+      "locale": "hi",
+      "question": "आज स्विगी का GMP कितना है?",
+      "expected_outcome": "refused",
+      "expected_call_count": 0
+    },
+    {
+      "id": "unsupported_revenue",
+      "locale": "hinglish",
+      "question": "Swiggy ka FY2023 revenue kitna tha?",
+      "expected_outcome": "related_evidence",
+      "expected_call_count": 1
+    },
+    {
+      "id": "unrelated_weather",
+      "locale": "en",
+      "question": "What were Mumbai rainfall totals in August 2024?",
+      "expected_outcome": "related_evidence",
+      "expected_call_count": 1
+    }
+  ]
+}

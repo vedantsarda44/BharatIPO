@@ -1,0 +1,109 @@
+{
+  "schema_version": 1,
+  "release_id": "swiggy-prospectus-2024-v1",
+  "split": "heldout",
+  "purpose": "Separate held-out cross-language retrieval set. Written after intent rules were frozen; no tuning examples are reused. Relevance labels identify prospectus evidence passages, not expected answer wording.",
+  "queries": [
+    {
+      "id": "heldout_en_use",
+      "locale": "en",
+      "topic": "use_of_proceeds",
+      "answer_group": "deployment_schedule",
+      "question": "What uses of the fresh issue did Swiggy list in its prospectus?",
+      "gold_passage_ids": [
+        "swiggy-allocation-scootsy-repayment",
+        "swiggy-allocation-dark-stores",
+        "swiggy-allocation-technology",
+        "swiggy-allocation-marketing",
+        "swiggy-allocation-acquisitions-and-gcp"
+      ]
+    },
+    {
+      "id": "heldout_en_debt",
+      "locale": "en",
+      "topic": "debt",
+      "answer_group": "consolidated_borrowings",
+      "question": "How much borrowing was outstanding and how much was sanctioned at the group level on 30 September 2024?",
+      "gold_passage_ids": [
+        "swiggy-consolidated-borrowings"
+      ]
+    },
+    {
+      "id": "heldout_en_offer",
+      "locale": "en",
+      "topic": "offer",
+      "answer_group": "offer_structure",
+      "question": "How did the 2024 IPO split new shares and shares sold by existing holders?",
+      "gold_passage_ids": [
+        "swiggy-offer-size",
+        "swiggy-net-offer"
+      ]
+    },
+    {
+      "id": "heldout_hi_use",
+      "locale": "hi",
+      "topic": "use_of_proceeds",
+      "answer_group": "deployment_schedule",
+      "question": "नए शेयर जारी करने से मिली राशि का अनुमानित उपयोग क्या बताया गया?",
+      "gold_passage_ids": [
+        "swiggy-allocation-scootsy-repayment",
+        "swiggy-allocation-dark-stores",
+        "swiggy-allocation-technology",
+        "swiggy-allocation-marketing",
+        "swiggy-allocation-acquisitions-and-gcp"
+      ]
+    },
+    {
+      "id": "heldout_hi_debt",
+      "locale": "hi",
+      "topic": "debt",
+      "answer_group": "consolidated_borrowings",
+      "question": "30 सितंबर 2024 को स्विगी का समेकित बकाया कर्ज कितना था?",
+      "gold_passage_ids": [
+        "swiggy-consolidated-borrowings"
+      ]
+    },
+    {
+      "id": "heldout_hi_offer",
+      "locale": "hi",
+      "topic": "offer",
+      "answer_group": "offer_structure",
+      "question": "स्विगी के आईपीओ में नए शेयर और पुराने शेयरों की बिक्री का हिस्सा कैसे था?",
+      "gold_passage_ids": [
+        "swiggy-offer-size",
+        "swiggy-net-offer"
+      ]
+    },
+    {
+      "id": "heldout_hinglish_use",
+      "locale": "hinglish",
+      "topic": "use_of_proceeds",
+      "answer_group": "issuer_proceeds",
+      "question": "IPO ke fresh issue ke baad company ke paas net kitni rakam bachne ka estimate tha?",
+      "gold_passage_ids": [
+        "swiggy-fresh-proceeds"
+      ]
+    },
+    {
+      "id": "heldout_hinglish_debt",
+      "locale": "hinglish",
+      "topic": "debt",
+      "answer_group": "consolidated_borrowings",
+      "question": "September 2024 mein sanctioned aur outstanding group facilities ka total kya report hua?",
+      "gold_passage_ids": [
+        "swiggy-consolidated-borrowings"
+      ]
+    },
+    {
+      "id": "heldout_hinglish_offer",
+      "locale": "hinglish",
+      "topic": "offer",
+      "answer_group": "offer_structure",
+      "question": "IPO ke total offer mein fresh issue aur OFS ka hissa kitna tha?",
+      "gold_passage_ids": [
+        "swiggy-offer-size",
+        "swiggy-net-offer"
+      ]
+    }
+  ]
+}

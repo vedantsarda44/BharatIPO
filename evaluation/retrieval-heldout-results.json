@@ -1,0 +1,382 @@
+{
+  "checked_at": "2026-12-17T07:30:57.881531+00:00",
+  "status": "completed",
+  "split": "heldout",
+  "purpose": "Separate held-out cross-language retrieval set. Written after intent rules were frozen; no tuning examples are reused. Relevance labels identify prospectus evidence passages, not expected answer wording.",
+  "release_id": "swiggy-prospectus-2024-v1",
+  "content_hash": "9a2379dcfb3d73f31331ec14510d592dcc4accd12a2636f00d5b31e3ba8c616d",
+  "model": "param2-embedding",
+  "provider_host": "api-3cf4b59f.bharatgen.com",
+  "query_count": 9,
+  "semantic_calls": 9,
+  "languages": [
+    "English",
+    "Hindi",
+    "Hinglish"
+  ],
+  "overall": {
+    "semantic": {
+      "n": 9,
+      "recall_at_3": 0.8222,
+      "hit_at_1": 0.5556,
+      "mrr_at_3": 0.7593
+    },
+    "keyword": {
+      "n": 9,
+      "recall_at_3": 0.6889,
+      "hit_at_1": 0.7778,
+      "mrr_at_3": 0.7778
+    }
+  },
+  "by_locale": {
+    "en": {
+      "semantic": {
+        "n": 3,
+        "recall_at_3": 0.7333,
+        "hit_at_1": 0.3333,
+        "mrr_at_3": 0.6111
+      },
+      "keyword": {
+        "n": 3,
+        "recall_at_3": 0.7333,
+        "hit_at_1": 1.0,
+        "mrr_at_3": 1.0
+      }
+    },
+    "hi": {
+      "semantic": {
+        "n": 3,
+        "recall_at_3": 0.7333,
+        "hit_at_1": 0.6667,
+        "mrr_at_3": 0.8333
+      },
+      "keyword": {
+        "n": 3,
+        "recall_at_3": 0.3333,
+        "hit_at_1": 0.3333,
+        "mrr_at_3": 0.3333
+      }
+    },
+    "hinglish": {
+      "semantic": {
+        "n": 3,
+        "recall_at_3": 1.0,
+        "hit_at_1": 0.6667,
+        "mrr_at_3": 0.8333
+      },
+      "keyword": {
+        "n": 3,
+        "recall_at_3": 1.0,
+        "hit_at_1": 1.0,
+        "mrr_at_3": 1.0
+      }
+    }
+  },
+  "citation_validity": {
+    "valid_responses": 9,
+    "responses_with_citations": 9,
+    "note": "Each returned citation is checked against an approved passage, document, official PDF URL, and one-based PDF page."
+  },
+  "queries": [
+    {
+      "id": "heldout_en_use",
+      "locale": "en",
+      "topic": "use_of_proceeds",
+      "question": "What uses of the fresh issue did Swiggy list in its prospectus?",
+      "gold_passage_ids": [
+        "swiggy-allocation-scootsy-repayment",
+        "swiggy-allocation-dark-stores",
+        "swiggy-allocation-technology",
+        "swiggy-allocation-marketing",
+        "swiggy-allocation-acquisitions-and-gcp"
+      ],
+      "semantic": {
+        "passage_ids": [
+          "swiggy-scootsy-repayment-method",
+          "swiggy-allocation-deployment-total",
+          "swiggy-allocation-scootsy-repayment"
+        ],
+        "outcome": "related_evidence",
+        "call_count": 1,
+        "latency_ms": 1124.9,
+        "citation_valid": true,
+        "citation_count": 9,
+        "selected_group_cosine": 0.6162351965904236,
+        "selected_group_margin": -0.03224349021911621,
+        "candidate_group_count": 3
+      },
+      "keyword": {
+        "passage_ids": [
+          "swiggy-allocation-scootsy-repayment",
+          "swiggy-scootsy-repayment-method",
+          "swiggy-allocation-dark-store-leases"
+        ],
+        "outcome": "answer",
+        "call_count": 0,
+        "latency_ms": 20.4
+      }
+    },
+    {
+      "id": "heldout_en_debt",
+      "locale": "en",
+      "topic": "debt",
+      "question": "How much borrowing was outstanding and how much was sanctioned at the group level on 30 September 2024?",
+      "gold_passage_ids": [
+        "swiggy-consolidated-borrowings"
+      ],
+      "semantic": {
+        "passage_ids": [
+          "swiggy-consolidated-borrowings"
+        ],
+        "outcome": "answer",
+        "call_count": 1,
+        "latency_ms": 656.3,
+        "citation_valid": true,
+        "citation_count": 1,
+        "selected_group_cosine": 0.7155967354774475,
+        "selected_group_margin": 0.7155967354774475,
+        "candidate_group_count": 1
+      },
+      "keyword": {
+        "passage_ids": [
+          "swiggy-consolidated-borrowings"
+        ],
+        "outcome": "answer",
+        "call_count": 0,
+        "latency_ms": 6.6
+      }
+    },
+    {
+      "id": "heldout_en_offer",
+      "locale": "en",
+      "topic": "offer",
+      "question": "How did the 2024 IPO split new shares and shares sold by existing holders?",
+      "gold_passage_ids": [
+        "swiggy-offer-size",
+        "swiggy-net-offer"
+      ],
+      "semantic": {
+        "passage_ids": [
+          "swiggy-offer-price",
+          "swiggy-offer-size",
+          "swiggy-net-offer"
+        ],
+        "outcome": "answer",
+        "call_count": 1,
+        "latency_ms": 908.2,
+        "citation_valid": true,
+        "citation_count": 3,
+        "selected_group_cosine": 0.6861581802368164,
+        "selected_group_margin": 0.08642411231994629,
+        "candidate_group_count": 2
+      },
+      "keyword": {
+        "passage_ids": [
+          "swiggy-offer-size",
+          "swiggy-net-offer",
+          "swiggy-offer-price"
+        ],
+        "outcome": "answer",
+        "call_count": 0,
+        "latency_ms": 6.8
+      }
+    },
+    {
+      "id": "heldout_hi_use",
+      "locale": "hi",
+      "topic": "use_of_proceeds",
+      "question": "नए शेयर जारी करने से मिली राशि का अनुमानित उपयोग क्या बताया गया?",
+      "gold_passage_ids": [
+        "swiggy-allocation-scootsy-repayment",
+        "swiggy-allocation-dark-stores",
+        "swiggy-allocation-technology",
+        "swiggy-allocation-marketing",
+        "swiggy-allocation-acquisitions-and-gcp"
+      ],
+      "semantic": {
+        "passage_ids": [
+          "swiggy-allocation-deployment-total",
+          "swiggy-allocation-acquisitions-and-gcp",
+          "swiggy-scootsy-repayment-method"
+        ],
+        "outcome": "related_evidence",
+        "call_count": 1,
+        "latency_ms": 847.7,
+        "citation_valid": true,
+        "citation_count": 9,
+        "selected_group_cosine": 0.6233687400817871,
+        "selected_group_margin": -0.05752837657928467,
+        "candidate_group_count": 3
+      },
+      "keyword": {
+        "passage_ids": [],
+        "outcome": "abstain",
+        "call_count": 0,
+        "latency_ms": 3.4
+      }
+    },
+    {
+      "id": "heldout_hi_debt",
+      "locale": "hi",
+      "topic": "debt",
+      "question": "30 सितंबर 2024 को स्विगी का समेकित बकाया कर्ज कितना था?",
+      "gold_passage_ids": [
+        "swiggy-consolidated-borrowings"
+      ],
+      "semantic": {
+        "passage_ids": [
+          "swiggy-consolidated-borrowings"
+        ],
+        "outcome": "related_evidence",
+        "call_count": 1,
+        "latency_ms": 944.8,
+        "citation_valid": true,
+        "citation_count": 1,
+        "selected_group_cosine": 0.7932403087615967,
+        "selected_group_margin": 0.7932403087615967,
+        "candidate_group_count": 1
+      },
+      "keyword": {
+        "passage_ids": [
+          "swiggy-consolidated-borrowings"
+        ],
+        "outcome": "related_evidence",
+        "call_count": 0,
+        "latency_ms": 12.0
+      }
+    },
+    {
+      "id": "heldout_hi_offer",
+      "locale": "hi",
+      "topic": "offer",
+      "question": "स्विगी के आईपीओ में नए शेयर और पुराने शेयरों की बिक्री का हिस्सा कैसे था?",
+      "gold_passage_ids": [
+        "swiggy-offer-size",
+        "swiggy-net-offer"
+      ],
+      "semantic": {
+        "passage_ids": [
+          "swiggy-offer-size",
+          "swiggy-offer-price",
+          "swiggy-net-offer"
+        ],
+        "outcome": "related_evidence",
+        "call_count": 1,
+        "latency_ms": 1040.2,
+        "citation_valid": true,
+        "citation_count": 3,
+        "selected_group_cosine": 0.6976214051246643,
+        "selected_group_margin": 0.03172558546066284,
+        "candidate_group_count": 2
+      },
+      "keyword": {
+        "passage_ids": [],
+        "outcome": "abstain",
+        "call_count": 0,
+        "latency_ms": 5.6
+      }
+    },
+    {
+      "id": "heldout_hinglish_use",
+      "locale": "hinglish",
+      "topic": "use_of_proceeds",
+      "question": "IPO ke fresh issue ke baad company ke paas net kitni rakam bachne ka estimate tha?",
+      "gold_passage_ids": [
+        "swiggy-fresh-proceeds"
+      ],
+      "semantic": {
+        "passage_ids": [
+          "swiggy-fresh-proceeds"
+        ],
+        "outcome": "related_evidence",
+        "call_count": 1,
+        "latency_ms": 771.3,
+        "citation_valid": true,
+        "citation_count": 1,
+        "selected_group_cosine": 0.6716989278793335,
+        "selected_group_margin": 0.07993322610855103,
+        "candidate_group_count": 3
+      },
+      "keyword": {
+        "passage_ids": [
+          "swiggy-fresh-proceeds"
+        ],
+        "outcome": "related_evidence",
+        "call_count": 0,
+        "latency_ms": 4.5
+      }
+    },
+    {
+      "id": "heldout_hinglish_debt",
+      "locale": "hinglish",
+      "topic": "debt",
+      "question": "September 2024 mein sanctioned aur outstanding group facilities ka total kya report hua?",
+      "gold_passage_ids": [
+        "swiggy-consolidated-borrowings"
+      ],
+      "semantic": {
+        "passage_ids": [
+          "swiggy-consolidated-borrowings"
+        ],
+        "outcome": "related_evidence",
+        "call_count": 1,
+        "latency_ms": 815.8,
+        "citation_valid": true,
+        "citation_count": 1,
+        "selected_group_cosine": 0.6413556337356567,
+        "selected_group_margin": 0.6413556337356567,
+        "candidate_group_count": 1
+      },
+      "keyword": {
+        "passage_ids": [
+          "swiggy-consolidated-borrowings"
+        ],
+        "outcome": "related_evidence",
+        "call_count": 0,
+        "latency_ms": 4.8
+      }
+    },
+    {
+      "id": "heldout_hinglish_offer",
+      "locale": "hinglish",
+      "topic": "offer",
+      "question": "IPO ke total offer mein fresh issue aur OFS ka hissa kitna tha?",
+      "gold_passage_ids": [
+        "swiggy-offer-size",
+        "swiggy-net-offer"
+      ],
+      "semantic": {
+        "passage_ids": [
+          "swiggy-offer-price",
+          "swiggy-offer-size",
+          "swiggy-net-offer"
+        ],
+        "outcome": "related_evidence",
+        "call_count": 1,
+        "latency_ms": 771.4,
+        "citation_valid": true,
+        "citation_count": 3,
+        "selected_group_cosine": 0.6305249929428101,
+        "selected_group_margin": -0.04465359449386597,
+        "candidate_group_count": 2
+      },
+      "keyword": {
+        "passage_ids": [
+          "swiggy-offer-size",
+          "swiggy-offer-price",
+          "swiggy-net-offer"
+        ],
+        "outcome": "related_evidence",
+        "call_count": 0,
+        "latency_ms": 5.6
+      }
+    }
+  ],
+  "limitations": [
+    "Small single-issuer pilot set, not a broad benchmark.",
+    "Relevance labels are manually assigned prospectus passage IDs.",
+    "Hindi and Hinglish query performance is tested, while Hindi and Hinglish answer summaries remain draft pending human language review.",
+    "Cosine similarity is a ranking score, not a probability."
+  ],
+  "answer_policy": "Semantic responses remain evidence-only until separately calibrated; no answer accuracy is inferred from retrieval metrics."
+}

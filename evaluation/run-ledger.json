@@ -1,0 +1,166 @@
+{
+  "checked_at": "2026-12-17T13:45:38.104744+00:00",
+  "provider": {
+    "model": "param2-embedding",
+    "host": "api-3cf4b59f.bharatgen.com",
+    "auth": "Bearer key from ignored local .env",
+    "redirects_followed": false,
+    "retries": 0
+  },
+  "total_http_requests": 107,
+  "successful_http_200": 105,
+  "failed_http_403": 2,
+  "stages": [
+    {
+      "stage": "connectivity diagnostics",
+      "http_requests": 4,
+      "successes": 2,
+      "failures": 2,
+      "failure_detail": "Both initial requests received Cloudflare 1010 because the default Python User-Agent was blocked. A descriptive User-Agent fixed the problem."
+    },
+    {
+      "stage": "approved evidence index",
+      "http_requests": 27,
+      "successes": 27,
+      "passages": 27,
+      "input_count_per_request": 1,
+      "dimension": 2048,
+      "artifact": "data/param2-index.npz (ignored, local only)"
+    },
+    {
+      "stage": "semantic smoke checks",
+      "http_requests": 4,
+      "successes": 4,
+      "result_file": "evaluation/semantic-smoke.json"
+    },
+    {
+      "stage": "development retrieval pilot",
+      "http_requests": 15,
+      "successes": 15,
+      "result_file": "evaluation/retrieval-development_pilot-results.json"
+    },
+    {
+      "stage": "held-out retrieval evaluation",
+      "http_requests": 9,
+      "successes": 9,
+      "result_file": "evaluation/retrieval-heldout-results.json"
+    },
+    {
+      "stage": "negative query controls",
+      "http_requests": 2,
+      "successes": 2,
+      "no_call_refusals_or_abstentions": 3,
+      "result_file": "evaluation/negative-results-v1.json"
+    },
+    {
+      "stage": "post-original-cutoff smoke check",
+      "http_requests": 1,
+      "successes": 1,
+      "dimensions": 2048,
+      "unit_norm": 1.0,
+      "result_file": "evaluation/provider-smoke-after-original-cutoff.json"
+    },
+    {
+      "stage": "initial four-language baseline before deterministic topic hints",
+      "http_requests": 12,
+      "successes": 12,
+      "questions_per_language": 3,
+      "languages": [
+        "Marathi",
+        "Gujarati",
+        "Tamil",
+        "Bengali"
+      ],
+      "observed_metrics": {
+        "semantic": {
+          "n": 12,
+          "recall_at_3": 0.6667,
+          "hit_at_1": 0.6667,
+          "mrr_at_3": 0.6667
+        },
+        "keyword": {
+          "n": 12,
+          "recall_at_3": 0.4167,
+          "hit_at_1": 0.25,
+          "mrr_at_3": 0.3333
+        },
+        "citation_validity": {
+          "valid_responses": 12,
+          "responses_with_citations": 12
+        }
+      },
+      "artifact_note": "Initial detailed rows were superseded by an output-path mistake during evaluation integration. The final pre-change aggregate metrics are retained here. Correctly separated post-change v1 and v2 result files are linked in evaluation/README.md."
+    },
+    {
+      "stage": "live application Tamil query and citation inspection",
+      "http_requests": 1,
+      "successes": 1,
+      "result_file": "evaluation/ui-smoke-2026-12-17.json"
+    },
+    {
+      "stage": "four-language development rerun after deterministic topic hints",
+      "http_requests": 12,
+      "successes": 12,
+      "questions_per_language": 3,
+      "languages": [
+        "Marathi",
+        "Gujarati",
+        "Tamil",
+        "Bengali"
+      ],
+      "metrics": {
+        "semantic": {
+          "n": 12,
+          "recall_at_3": 0.7333,
+          "hit_at_1": 0.6667,
+          "mrr_at_3": 0.7778
+        },
+        "keyword": {
+          "n": 12,
+          "recall_at_3": 0.4167,
+          "hit_at_1": 0.4167,
+          "mrr_at_3": 0.4167
+        },
+        "citation_validity": {
+          "valid_responses": 12,
+          "responses_with_citations": 12
+        }
+      },
+      "result_file": "evaluation/multilingual-exploration-v1-results.json"
+    },
+    {
+      "stage": "four-language post-change exploration v2",
+      "http_requests": 20,
+      "successes": 20,
+      "questions_per_language": 5,
+      "languages": [
+        "Marathi",
+        "Gujarati",
+        "Tamil",
+        "Bengali"
+      ],
+      "metrics": {
+        "semantic": {
+          "n": 20,
+          "recall_at_3": 0.83,
+          "hit_at_1": 0.8,
+          "mrr_at_3": 0.85
+        },
+        "keyword": {
+          "n": 20,
+          "recall_at_3": 0.15,
+          "hit_at_1": 0.15,
+          "mrr_at_3": 0.15
+        },
+        "citation_validity": {
+          "valid_responses": 20,
+          "responses_with_citations": 20
+        }
+      },
+      "result_file": "evaluation/multilingual-exploration-v2-results.json"
+    }
+  ],
+  "account_rate_limit_claims": null,
+  "ledger_contains_secret_or_query_vectors": false,
+  "local_env_file_ignored_by_git": true
+}

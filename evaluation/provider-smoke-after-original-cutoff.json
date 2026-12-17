@@ -1,0 +1,14 @@
+{
+  "purpose": "single post-original-cutoff Param 2 connectivity check",
+  "model": "param2-embedding",
+  "endpoint_host": "api-3cf4b59f.bharatgen.com",
+  "cutoff_override_for_smoke_only": "2026-12-17T21:00:00+05:30",
+  "request_started_utc": "2026-12-17T13:20:21.140213+00:00",
+  "request_started_ist": "2026-12-17T18:50:21.140213+05:30",
+  "secret_recorded": false,
+  "result": "success",
+  "dimensions": 2048,
+  "unit_norm": 1.0,
+  "request_finished_utc": "2026-12-17T13:20:23.721927+00:00",
+  "request_finished_ist": "2026-12-17T18:50:23.721927+05:30"
+}

@@ -71,9 +71,13 @@ export function startWorkspace(bootstrap, initialLocale) {
   const navigation = [...document.querySelectorAll(".section-nav a")];
   function activeSection() {
     let active = navigation[0];
+      const stickyBottom = window.matchMedia("(min-width: 72rem)").matches
+        ? 0
+        : read("section-bar")?.getBoundingClientRect().bottom ?? 0;
+    const threshold = Math.max(132, stickyBottom + 24);
     for (const link of navigation) {
       const section = read(link.hash.slice(1));
-      if (section.getBoundingClientRect().top <= 132) active = link;
+      if (section.getBoundingClientRect().top <= threshold) active = link;
     }
     for (const link of navigation) {
       if (link === active) link.setAttribute("aria-current", "location");

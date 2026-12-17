@@ -1,0 +1,16 @@
+{
+  "checked_at_ist": "2026-12-17T18:52:00+05:30",
+  "flow": "browser UI semantic search, result render, open evidence panel",
+  "query_language": "Tamil",
+  "response_locale": "English",
+  "query": "2024 செப்டம்பர் 30 அன்று ஸ்விக்கியின் ஒருங்கிணைந்த நிலுவைக் கடன் எவ்வளவு?",
+  "semantic_api_calls": 1,
+  "outcome": "related_evidence",
+  "evidence_passage_id": "swiggy-consolidated-borrowings",
+  "filing_pdf_page": 397,
+  "filing_printed_page": 392,
+  "evidence_panel_opened": true,
+  "citation_verified_against_release": true,
+  "api_key_or_vector_recorded": false,
+  "note": "Tamil was used as a retrieval probe. English is the selected response locale because only English summary groups are approved. The response showed the dated prospectus passage and citation without an approved localized summary."
+}

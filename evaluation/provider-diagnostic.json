@@ -1,0 +1,42 @@
+{
+  "checked_at": "2026-12-17T06:58:27+00:00",
+  "status": "connected",
+  "model": "param2-embedding",
+  "endpoint_host": "api-3cf4b59f.bharatgen.com",
+  "calls": 4,
+  "http_status": 200,
+  "dimensions": 2048,
+  "all_finite": true,
+  "unit_norm": true,
+  "user_agent": "BharatIPO/1.0 (Param API client)",
+  "attempts": [
+    {
+      "http_status": 403,
+      "latency_ms": 465.8,
+      "user_agent": "Python urllib default"
+    },
+    {
+      "http_status": 403,
+      "latency_ms": 663.9,
+      "cloudflare_error_code": 1010,
+      "user_agent": "Python urllib default"
+    },
+    {
+      "http_status": 200,
+      "latency_ms": 1348.5,
+      "dimensions": 2048,
+      "user_agent": "BharatIPO/1.0 (Param API client)",
+      "client": "standard-library diagnostic"
+    },
+    {
+      "http_status": 200,
+      "dimensions": 2048,
+      "all_finite": true,
+      "unit_norm": true,
+      "client": "BharatIPO ParamClient"
+    }
+  ],
+  "resolution": "Cloudflare blocked the default Python client signature with error 1010. Adding a descriptive User-Agent resolved the block. The actual BharatIPO ParamClient then returned and normalized a valid 2,048-dimensional embedding.",
+  "diagnostic_persisted_secret_or_vector": false,
+  "local_env_key_gitignored": true
+}

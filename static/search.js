@@ -193,7 +193,7 @@ function turnView({ question, locale: askedIn, result }, locale, evidence, onCho
 
   if (result.outcome === "clarify") {
     const prompt = element("p", result.clarification?.question || copy("clarificationDefault", locale), "turn-text");
-    if (result.clarification?.question) prompt.lang = "en";
+    if (result.clarification?.question) prompt.lang = languages[askedIn];
     body.append(prompt);
     const choices = element("div", null, "clarification-choices");
     for (const choice of list(result.clarification?.choices)) {

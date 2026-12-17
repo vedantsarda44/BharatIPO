@@ -1,0 +1,762 @@
+{
+  "checked_at": "2026-12-17T13:34:31.987223+00:00",
+  "status": "completed",
+  "split": "multilingual-exploration-v2",
+  "purpose": "Exploratory post-change check of Marathi, Gujarati, Tamil and Bengali queries after adding deterministic multilingual topic and numeral matching. This is not a native-speaker-reviewed benchmark and is not a test of localized answer summaries.",
+  "release_id": "swiggy-prospectus-2024-v1",
+  "content_hash": "9a2379dcfb3d73f31331ec14510d592dcc4accd12a2636f00d5b31e3ba8c616d",
+  "model": "param2-embedding",
+  "provider_host": "api-3cf4b59f.bharatgen.com",
+  "query_count": 20,
+  "semantic_calls": 20,
+  "provider_successes": 20,
+  "provider_failures": [],
+  "languages": [
+    "Bengali",
+    "Gujarati",
+    "Marathi",
+    "Tamil"
+  ],
+  "overall": {
+    "semantic": {
+      "n": 20,
+      "recall_at_3": 0.83,
+      "hit_at_1": 0.8,
+      "mrr_at_3": 0.85
+    },
+    "keyword": {
+      "n": 20,
+      "recall_at_3": 0.15,
+      "hit_at_1": 0.15,
+      "mrr_at_3": 0.15
+    }
+  },
+  "by_language": {
+    "Bengali": {
+      "semantic": {
+        "n": 5,
+        "recall_at_3": 0.84,
+        "hit_at_1": 0.8,
+        "mrr_at_3": 0.8667
+      },
+      "keyword": {
+        "n": 5,
+        "recall_at_3": 0.2,
+        "hit_at_1": 0.2,
+        "mrr_at_3": 0.2
+      }
+    },
+    "Gujarati": {
+      "semantic": {
+        "n": 5,
+        "recall_at_3": 0.8,
+        "hit_at_1": 0.8,
+        "mrr_at_3": 0.8
+      },
+      "keyword": {
+        "n": 5,
+        "recall_at_3": 0.0,
+        "hit_at_1": 0.0,
+        "mrr_at_3": 0.0
+      }
+    },
+    "Marathi": {
+      "semantic": {
+        "n": 5,
+        "recall_at_3": 0.84,
+        "hit_at_1": 0.8,
+        "mrr_at_3": 0.8667
+      },
+      "keyword": {
+        "n": 5,
+        "recall_at_3": 0.0,
+        "hit_at_1": 0.0,
+        "mrr_at_3": 0.0
+      }
+    },
+    "Tamil": {
+      "semantic": {
+        "n": 5,
+        "recall_at_3": 0.84,
+        "hit_at_1": 0.8,
+        "mrr_at_3": 0.8667
+      },
+      "keyword": {
+        "n": 5,
+        "recall_at_3": 0.4,
+        "hit_at_1": 0.4,
+        "mrr_at_3": 0.4
+      }
+    }
+  },
+  "citation_validity": {
+    "valid_responses": 20,
+    "responses_with_citations": 20
+  },
+  "queries": [
+    {
+      "id": "mr_v2_use",
+      "query_language": "Marathi",
+      "topic": "use_of_proceeds",
+      "question": "प्रॉस्पेक्टसमध्ये नव्या शेअर इश्यूतून मिळणारी रक्कम कुठे वापरण्याची योजना होती?",
+      "response_locale": "en",
+      "gold_passage_ids": [
+        "swiggy-allocation-scootsy-repayment",
+        "swiggy-allocation-dark-stores",
+        "swiggy-allocation-technology",
+        "swiggy-allocation-marketing",
+        "swiggy-allocation-acquisitions-and-gcp"
+      ],
+      "semantic": {
+        "passage_ids": [
+          "swiggy-allocation-deployment-total",
+          "swiggy-scootsy-repayment-method",
+          "swiggy-allocation-acquisitions-and-gcp"
+        ],
+        "outcome": "related_evidence",
+        "answer_text": null,
+        "call_count": 1,
+        "latency_ms": 2178.9,
+        "citation_valid": true,
+        "citation_ids": [
+          "swiggy-allocation-acquisitions-and-gcp",
+          "swiggy-allocation-dark-store-leases",
+          "swiggy-allocation-dark-store-setup",
+          "swiggy-allocation-dark-stores",
+          "swiggy-allocation-deployment-total",
+          "swiggy-allocation-marketing",
+          "swiggy-allocation-scootsy-repayment",
+          "swiggy-allocation-technology",
+          "swiggy-scootsy-repayment-method"
+        ]
+      },
+      "keyword": {
+        "passage_ids": [],
+        "outcome": "abstain",
+        "answer_text": null,
+        "call_count": 0,
+        "latency_ms": 7.3
+      }
+    },
+    {
+      "id": "mr_v2_debt",
+      "query_language": "Marathi",
+      "topic": "debt",
+      "question": "३० सप्टेंबर २०२४ रोजी स्विगीचे एकत्रित कर्ज किती बाकी होते?",
+      "response_locale": "en",
+      "gold_passage_ids": [
+        "swiggy-consolidated-borrowings"
+      ],
+      "semantic": {
+        "passage_ids": [
+          "swiggy-consolidated-borrowings"
+        ],
+        "outcome": "answer",
+        "answer_text": "As of 30 September 2024, Swiggy reported ₹2,584.31 million of consolidated outstanding borrowings and ₹5,334.79 million of sanctioned facilities. The sanctioned figure included fund-based and non-fund-based facilities. These are historical prospectus figures, not a statement of current debt.",
+        "call_count": 1,
+        "latency_ms": 1689.5,
+        "citation_valid": true,
+        "citation_ids": [
+          "swiggy-consolidated-borrowings"
+        ]
+      },
+      "keyword": {
+        "passage_ids": [],
+        "outcome": "abstain",
+        "answer_text": null,
+        "call_count": 0,
+        "latency_ms": 4.8
+      }
+    },
+    {
+      "id": "mr_v2_ofs",
+      "query_language": "Marathi",
+      "topic": "offer",
+      "question": "ऑफर फॉर सेलमधून आलेली रक्कम स्विगीला मिळणार होती की विक्रेते भागधारकांना?",
+      "response_locale": "en",
+      "gold_passage_ids": [
+        "swiggy-ofs-proceeds"
+      ],
+      "semantic": {
+        "passage_ids": [
+          "swiggy-ofs-proceeds",
+          "swiggy-offer-size",
+          "swiggy-scootsy-repayment-method"
+        ],
+        "outcome": "related_evidence",
+        "answer_text": null,
+        "call_count": 1,
+        "latency_ms": 2985.2,
+        "citation_valid": true,
+        "citation_ids": [
+          "swiggy-ofs-proceeds"
+        ]
+      },
+      "keyword": {
+        "passage_ids": [],
+        "outcome": "abstain",
+        "answer_text": null,
+        "call_count": 0,
+        "latency_ms": 7.7
+      }
+    },
+    {
+      "id": "mr_v2_risk",
+      "query_language": "Marathi",
+      "topic": "risks",
+      "question": "वितरण भागीदारांना परवडणाऱ्या खर्चात भरती करून टिकवणे हा कोणता धोका होता?",
+      "response_locale": "en",
+      "gold_passage_ids": [
+        "swiggy-risk-delivery-partners"
+      ],
+      "semantic": {
+        "passage_ids": [
+          "swiggy-risk-delivery-partners"
+        ],
+        "outcome": "answer",
+        "answer_text": "The prospectus identified Swiggy’s ability to recruit and retain delivery partners at manageable cost as a risk to its operations and financial performance.",
+        "call_count": 1,
+        "latency_ms": 2255.4,
+        "citation_valid": true,
+        "citation_ids": [
+          "swiggy-risk-delivery-partners"
+        ]
+      },
+      "keyword": {
+        "passage_ids": [],
+        "outcome": "abstain",
+        "answer_text": null,
+        "call_count": 0,
+        "latency_ms": 9.7
+      }
+    },
+    {
+      "id": "mr_v2_business",
+      "query_language": "Marathi",
+      "topic": "business",
+      "question": "प्रॉस्पेक्टसनुसार स्विगीच्या अॅपमध्ये कोणत्या सेवा होत्या?",
+      "response_locale": "en",
+      "gold_passage_ids": [
+        "swiggy-business-overview"
+      ],
+      "semantic": {
+        "passage_ids": [
+          "swiggy-business-overview"
+        ],
+        "outcome": "answer",
+        "answer_text": "The November 2024 prospectus described Swiggy’s app as combining restaurant meal delivery with Instamart grocery and household-goods delivery. It also described Dineout restaurant reservations, event bookings and other services. This is the business description in that historical filing.",
+        "call_count": 1,
+        "latency_ms": 1478.6,
+        "citation_valid": true,
+        "citation_ids": [
+          "swiggy-business-overview"
+        ]
+      },
+      "keyword": {
+        "passage_ids": [],
+        "outcome": "abstain",
+        "answer_text": null,
+        "call_count": 0,
+        "latency_ms": 8.1
+      }
+    },
+    {
+      "id": "gu_v2_use",
+      "query_language": "Gujarati",
+      "topic": "use_of_proceeds",
+      "question": "પ્રોસ્પેક્ટસમાં નવા શેર ઇશ્યૂની રકમ કયા ઉપયોગ માટે રાખવામાં આવી હતી?",
+      "response_locale": "en",
+      "gold_passage_ids": [
+        "swiggy-allocation-scootsy-repayment",
+        "swiggy-allocation-dark-stores",
+        "swiggy-allocation-technology",
+        "swiggy-allocation-marketing",
+        "swiggy-allocation-acquisitions-and-gcp"
+      ],
+      "semantic": {
+        "passage_ids": [
+          "swiggy-fresh-proceeds",
+          "swiggy-offer-size",
+          "swiggy-deployment-caps"
+        ],
+        "outcome": "related_evidence",
+        "answer_text": null,
+        "call_count": 1,
+        "latency_ms": 1554.5,
+        "citation_valid": true,
+        "citation_ids": [
+          "swiggy-fresh-proceeds"
+        ]
+      },
+      "keyword": {
+        "passage_ids": [],
+        "outcome": "abstain",
+        "answer_text": null,
+        "call_count": 0,
+        "latency_ms": 6.0
+      }
+    },
+    {
+      "id": "gu_v2_debt",
+      "query_language": "Gujarati",
+      "topic": "debt",
+      "question": "૩૦ સપ્ટેમ્બર ૨૦૨૪એ સ્વિગીનું એકીકૃત બાકી દેવું કેટલું હતું?",
+      "response_locale": "en",
+      "gold_passage_ids": [
+        "swiggy-consolidated-borrowings"
+      ],
+      "semantic": {
+        "passage_ids": [
+          "swiggy-consolidated-borrowings"
+        ],
+        "outcome": "answer",
+        "answer_text": "As of 30 September 2024, Swiggy reported ₹2,584.31 million of consolidated outstanding borrowings and ₹5,334.79 million of sanctioned facilities. The sanctioned figure included fund-based and non-fund-based facilities. These are historical prospectus figures, not a statement of current debt.",
+        "call_count": 1,
+        "latency_ms": 2823.5,
+        "citation_valid": true,
+        "citation_ids": [
+          "swiggy-consolidated-borrowings"
+        ]
+      },
+      "keyword": {
+        "passage_ids": [],
+        "outcome": "abstain",
+        "answer_text": null,
+        "call_count": 0,
+        "latency_ms": 11.6
+      }
+    },
+    {
+      "id": "gu_v2_ofs",
+      "query_language": "Gujarati",
+      "topic": "offer",
+      "question": "OFSમાં હાલના શેર વેચવાથી મળેલી રકમ કોને મળવાની હતી?",
+      "response_locale": "en",
+      "gold_passage_ids": [
+        "swiggy-ofs-proceeds"
+      ],
+      "semantic": {
+        "passage_ids": [
+          "swiggy-ofs-proceeds"
+        ],
+        "outcome": "answer",
+        "answer_text": "The ₹68,284.27 million Offer for Sale comprised existing shares sold by shareholders. The proceeds, after each seller’s share of offer expenses and applicable taxes, went to those selling shareholders. The OFS did not provide proceeds to Swiggy. The amount was subject to finalisation of the Basis of Allotment.",
+        "call_count": 1,
+        "latency_ms": 2011.9,
+        "citation_valid": true,
+        "citation_ids": [
+          "swiggy-ofs-proceeds"
+        ]
+      },
+      "keyword": {
+        "passage_ids": [],
+        "outcome": "abstain",
+        "answer_text": null,
+        "call_count": 0,
+        "latency_ms": 8.7
+      }
+    },
+    {
+      "id": "gu_v2_risk",
+      "query_language": "Gujarati",
+      "topic": "risks",
+      "question": "વાજબી ખર્ચે ડિલિવરી ભાગીદારોને ભરતી કરવી અને જાળવી રાખવા અંગે શું જોખમ હતું?",
+      "response_locale": "en",
+      "gold_passage_ids": [
+        "swiggy-risk-delivery-partners"
+      ],
+      "semantic": {
+        "passage_ids": [
+          "swiggy-risk-delivery-partners"
+        ],
+        "outcome": "answer",
+        "answer_text": "The prospectus identified Swiggy’s ability to recruit and retain delivery partners at manageable cost as a risk to its operations and financial performance.",
+        "call_count": 1,
+        "latency_ms": 1446.1,
+        "citation_valid": true,
+        "citation_ids": [
+          "swiggy-risk-delivery-partners"
+        ]
+      },
+      "keyword": {
+        "passage_ids": [],
+        "outcome": "abstain",
+        "answer_text": null,
+        "call_count": 0,
+        "latency_ms": 7.0
+      }
+    },
+    {
+      "id": "gu_v2_business",
+      "query_language": "Gujarati",
+      "topic": "business",
+      "question": "પ્રોસ્પેક્ટસ મુજબ સ્વિગીની એપમાં કઈ સેવાઓ ઉપલબ્ધ હતી?",
+      "response_locale": "en",
+      "gold_passage_ids": [
+        "swiggy-business-overview"
+      ],
+      "semantic": {
+        "passage_ids": [
+          "swiggy-business-overview"
+        ],
+        "outcome": "answer",
+        "answer_text": "The November 2024 prospectus described Swiggy’s app as combining restaurant meal delivery with Instamart grocery and household-goods delivery. It also described Dineout restaurant reservations, event bookings and other services. This is the business description in that historical filing.",
+        "call_count": 1,
+        "latency_ms": 1867.1,
+        "citation_valid": true,
+        "citation_ids": [
+          "swiggy-business-overview"
+        ]
+      },
+      "keyword": {
+        "passage_ids": [],
+        "outcome": "abstain",
+        "answer_text": null,
+        "call_count": 0,
+        "latency_ms": 11.6
+      }
+    },
+    {
+      "id": "ta_v2_use",
+      "query_language": "Tamil",
+      "topic": "use_of_proceeds",
+      "question": "புதிய பங்கு வெளியீட்டில் கிடைக்கும் தொகையை எந்தப் பயன்பாட்டிற்கு ஒதுக்கத் திட்டமிட்டனர்?",
+      "response_locale": "en",
+      "gold_passage_ids": [
+        "swiggy-allocation-scootsy-repayment",
+        "swiggy-allocation-dark-stores",
+        "swiggy-allocation-technology",
+        "swiggy-allocation-marketing",
+        "swiggy-allocation-acquisitions-and-gcp"
+      ],
+      "semantic": {
+        "passage_ids": [
+          "swiggy-allocation-deployment-total",
+          "swiggy-scootsy-repayment-method",
+          "swiggy-allocation-acquisitions-and-gcp"
+        ],
+        "outcome": "related_evidence",
+        "answer_text": null,
+        "call_count": 1,
+        "latency_ms": 1751.1,
+        "citation_valid": true,
+        "citation_ids": [
+          "swiggy-allocation-acquisitions-and-gcp",
+          "swiggy-allocation-dark-store-leases",
+          "swiggy-allocation-dark-store-setup",
+          "swiggy-allocation-dark-stores",
+          "swiggy-allocation-deployment-total",
+          "swiggy-allocation-marketing",
+          "swiggy-allocation-scootsy-repayment",
+          "swiggy-allocation-technology",
+          "swiggy-scootsy-repayment-method"
+        ]
+      },
+      "keyword": {
+        "passage_ids": [],
+        "outcome": "abstain",
+        "answer_text": null,
+        "call_count": 0,
+        "latency_ms": 10.6
+      }
+    },
+    {
+      "id": "ta_v2_debt",
+      "query_language": "Tamil",
+      "topic": "debt",
+      "question": "2024 செப்டம்பர் 30 அன்று ஸ்விக்கியின் ஒருங்கிணைந்த நிலுவைக் கடன் எவ்வளவு?",
+      "response_locale": "en",
+      "gold_passage_ids": [
+        "swiggy-consolidated-borrowings"
+      ],
+      "semantic": {
+        "passage_ids": [
+          "swiggy-consolidated-borrowings"
+        ],
+        "outcome": "answer",
+        "answer_text": "As of 30 September 2024, Swiggy reported ₹2,584.31 million of consolidated outstanding borrowings and ₹5,334.79 million of sanctioned facilities. The sanctioned figure included fund-based and non-fund-based facilities. These are historical prospectus figures, not a statement of current debt.",
+        "call_count": 1,
+        "latency_ms": 2326.4,
+        "citation_valid": true,
+        "citation_ids": [
+          "swiggy-consolidated-borrowings"
+        ]
+      },
+      "keyword": {
+        "passage_ids": [
+          "swiggy-consolidated-borrowings"
+        ],
+        "outcome": "answer",
+        "answer_text": "As of 30 September 2024, Swiggy reported ₹2,584.31 million of consolidated outstanding borrowings and ₹5,334.79 million of sanctioned facilities. The sanctioned figure included fund-based and non-fund-based facilities. These are historical prospectus figures, not a statement of current debt.",
+        "call_count": 0,
+        "latency_ms": 20.4
+      }
+    },
+    {
+      "id": "ta_v2_ofs",
+      "query_language": "Tamil",
+      "topic": "offer",
+      "question": "OFS மூலம் விற்கப்பட்ட பங்குகளுக்கான தொகை யாருக்குச் சென்றது?",
+      "response_locale": "en",
+      "gold_passage_ids": [
+        "swiggy-ofs-proceeds"
+      ],
+      "semantic": {
+        "passage_ids": [
+          "swiggy-ofs-proceeds"
+        ],
+        "outcome": "answer",
+        "answer_text": "The ₹68,284.27 million Offer for Sale comprised existing shares sold by shareholders. The proceeds, after each seller’s share of offer expenses and applicable taxes, went to those selling shareholders. The OFS did not provide proceeds to Swiggy. The amount was subject to finalisation of the Basis of Allotment.",
+        "call_count": 1,
+        "latency_ms": 1390.8,
+        "citation_valid": true,
+        "citation_ids": [
+          "swiggy-ofs-proceeds"
+        ]
+      },
+      "keyword": {
+        "passage_ids": [
+          "swiggy-ofs-proceeds"
+        ],
+        "outcome": "answer",
+        "answer_text": "The ₹68,284.27 million Offer for Sale comprised existing shares sold by shareholders. The proceeds, after each seller’s share of offer expenses and applicable taxes, went to those selling shareholders. The OFS did not provide proceeds to Swiggy. The amount was subject to finalisation of the Basis of Allotment.",
+        "call_count": 0,
+        "latency_ms": 29.3
+      }
+    },
+    {
+      "id": "ta_v2_risk",
+      "query_language": "Tamil",
+      "topic": "risks",
+      "question": "நியாயமான செலவில் டெலிவரி கூட்டாளர்களை சேர்த்து தொடர்ந்து வைத்திருப்பது குறித்து என்ன ஆபத்து இருந்தது?",
+      "response_locale": "en",
+      "gold_passage_ids": [
+        "swiggy-risk-delivery-partners"
+      ],
+      "semantic": {
+        "passage_ids": [
+          "swiggy-risk-delivery-partners"
+        ],
+        "outcome": "answer",
+        "answer_text": "The prospectus identified Swiggy’s ability to recruit and retain delivery partners at manageable cost as a risk to its operations and financial performance.",
+        "call_count": 1,
+        "latency_ms": 2852.5,
+        "citation_valid": true,
+        "citation_ids": [
+          "swiggy-risk-delivery-partners"
+        ]
+      },
+      "keyword": {
+        "passage_ids": [],
+        "outcome": "abstain",
+        "answer_text": null,
+        "call_count": 0,
+        "latency_ms": 8.4
+      }
+    },
+    {
+      "id": "ta_v2_business",
+      "query_language": "Tamil",
+      "topic": "business",
+      "question": "ப்ராஸ்பெக்டஸின்படி ஸ்விக்கி செயலியில் என்னென்ன சேவைகள் இருந்தன?",
+      "response_locale": "en",
+      "gold_passage_ids": [
+        "swiggy-business-overview"
+      ],
+      "semantic": {
+        "passage_ids": [
+          "swiggy-business-overview"
+        ],
+        "outcome": "answer",
+        "answer_text": "The November 2024 prospectus described Swiggy’s app as combining restaurant meal delivery with Instamart grocery and household-goods delivery. It also described Dineout restaurant reservations, event bookings and other services. This is the business description in that historical filing.",
+        "call_count": 1,
+        "latency_ms": 2164.1,
+        "citation_valid": true,
+        "citation_ids": [
+          "swiggy-business-overview"
+        ]
+      },
+      "keyword": {
+        "passage_ids": [],
+        "outcome": "abstain",
+        "answer_text": null,
+        "call_count": 0,
+        "latency_ms": 14.3
+      }
+    },
+    {
+      "id": "bn_v2_use",
+      "query_language": "Bengali",
+      "topic": "use_of_proceeds",
+      "question": "নতুন শেয়ার ইস্যু থেকে পাওয়া অর্থ কোন কাজে ব্যবহারের জন্য নির্ধারিত ছিল?",
+      "response_locale": "en",
+      "gold_passage_ids": [
+        "swiggy-allocation-scootsy-repayment",
+        "swiggy-allocation-dark-stores",
+        "swiggy-allocation-technology",
+        "swiggy-allocation-marketing",
+        "swiggy-allocation-acquisitions-and-gcp"
+      ],
+      "semantic": {
+        "passage_ids": [
+          "swiggy-scootsy-repayment-method",
+          "swiggy-allocation-deployment-total",
+          "swiggy-allocation-acquisitions-and-gcp"
+        ],
+        "outcome": "related_evidence",
+        "answer_text": null,
+        "call_count": 1,
+        "latency_ms": 1855.8,
+        "citation_valid": true,
+        "citation_ids": [
+          "swiggy-allocation-acquisitions-and-gcp",
+          "swiggy-allocation-dark-store-leases",
+          "swiggy-allocation-dark-store-setup",
+          "swiggy-allocation-dark-stores",
+          "swiggy-allocation-deployment-total",
+          "swiggy-allocation-marketing",
+          "swiggy-allocation-scootsy-repayment",
+          "swiggy-allocation-technology",
+          "swiggy-scootsy-repayment-method"
+        ]
+      },
+      "keyword": {
+        "passage_ids": [],
+        "outcome": "abstain",
+        "answer_text": null,
+        "call_count": 0,
+        "latency_ms": 12.1
+      }
+    },
+    {
+      "id": "bn_v2_debt",
+      "query_language": "Bengali",
+      "topic": "debt",
+      "question": "২০২৪ সালের ৩০ সেপ্টেম্বর সুইগির সমন্বিত বকেয়া ঋণের পরিমাণ কত ছিল?",
+      "response_locale": "en",
+      "gold_passage_ids": [
+        "swiggy-consolidated-borrowings"
+      ],
+      "semantic": {
+        "passage_ids": [
+          "swiggy-consolidated-borrowings"
+        ],
+        "outcome": "answer",
+        "answer_text": "As of 30 September 2024, Swiggy reported ₹2,584.31 million of consolidated outstanding borrowings and ₹5,334.79 million of sanctioned facilities. The sanctioned figure included fund-based and non-fund-based facilities. These are historical prospectus figures, not a statement of current debt.",
+        "call_count": 1,
+        "latency_ms": 1578.3,
+        "citation_valid": true,
+        "citation_ids": [
+          "swiggy-consolidated-borrowings"
+        ]
+      },
+      "keyword": {
+        "passage_ids": [],
+        "outcome": "abstain",
+        "answer_text": null,
+        "call_count": 0,
+        "latency_ms": 5.3
+      }
+    },
+    {
+      "id": "bn_v2_ofs",
+      "query_language": "Bengali",
+      "topic": "offer",
+      "question": "OFS-এ বিক্রি হওয়া শেয়ারের টাকা কোম্পানিকে, নাকি বিক্রেতাদের দেওয়া হয়েছিল?",
+      "response_locale": "en",
+      "gold_passage_ids": [
+        "swiggy-ofs-proceeds"
+      ],
+      "semantic": {
+        "passage_ids": [
+          "swiggy-ofs-proceeds"
+        ],
+        "outcome": "answer",
+        "answer_text": "The ₹68,284.27 million Offer for Sale comprised existing shares sold by shareholders. The proceeds, after each seller’s share of offer expenses and applicable taxes, went to those selling shareholders. The OFS did not provide proceeds to Swiggy. The amount was subject to finalisation of the Basis of Allotment.",
+        "call_count": 1,
+        "latency_ms": 2479.6,
+        "citation_valid": true,
+        "citation_ids": [
+          "swiggy-ofs-proceeds"
+        ]
+      },
+      "keyword": {
+        "passage_ids": [
+          "swiggy-ofs-proceeds"
+        ],
+        "outcome": "answer",
+        "answer_text": "The ₹68,284.27 million Offer for Sale comprised existing shares sold by shareholders. The proceeds, after each seller’s share of offer expenses and applicable taxes, went to those selling shareholders. The OFS did not provide proceeds to Swiggy. The amount was subject to finalisation of the Basis of Allotment.",
+        "call_count": 0,
+        "latency_ms": 106.4
+      }
+    },
+    {
+      "id": "bn_v2_risk",
+      "query_language": "Bengali",
+      "topic": "risks",
+      "question": "যুক্তিসংগত খরচে ডেলিভারি পার্টনার নিয়োগ ও ধরে রাখার কী ঝুঁকি ছিল?",
+      "response_locale": "en",
+      "gold_passage_ids": [
+        "swiggy-risk-delivery-partners"
+      ],
+      "semantic": {
+        "passage_ids": [
+          "swiggy-risk-delivery-partners"
+        ],
+        "outcome": "answer",
+        "answer_text": "The prospectus identified Swiggy’s ability to recruit and retain delivery partners at manageable cost as a risk to its operations and financial performance.",
+        "call_count": 1,
+        "latency_ms": 1811.1,
+        "citation_valid": true,
+        "citation_ids": [
+          "swiggy-risk-delivery-partners"
+        ]
+      },
+      "keyword": {
+        "passage_ids": [],
+        "outcome": "abstain",
+        "answer_text": null,
+        "call_count": 0,
+        "latency_ms": 7.5
+      }
+    },
+    {
+      "id": "bn_v2_business",
+      "query_language": "Bengali",
+      "topic": "business",
+      "question": "প্রসপেক্টাসে সুইগির অ্যাপে কী কী পরিষেবা ছিল?",
+      "response_locale": "en",
+      "gold_passage_ids": [
+        "swiggy-business-overview"
+      ],
+      "semantic": {
+        "passage_ids": [
+          "swiggy-business-overview"
+        ],
+        "outcome": "answer",
+        "answer_text": "The November 2024 prospectus described Swiggy’s app as combining restaurant meal delivery with Instamart grocery and household-goods delivery. It also described Dineout restaurant reservations, event bookings and other services. This is the business description in that historical filing.",
+        "call_count": 1,
+        "latency_ms": 1359.4,
+        "citation_valid": true,
+        "citation_ids": [
+          "swiggy-business-overview"
+        ]
+      },
+      "keyword": {
+        "passage_ids": [],
+        "outcome": "abstain",
+        "answer_text": null,
+        "call_count": 0,
+        "latency_ms": 4.7
+      }
+    }
+  ],
+  "limitations": [
+    "Small, exploratory, single-issuer sample with five questions per language.",
+    "Question wording and relevance labels have not been reviewed by native speakers.",
+    "This tests retrieval of English prospectus evidence from four additional query languages. It does not establish localized answer-copy support.",
+    "The response locale is English because Hindi and Hinglish summaries remain unreviewed drafts and these four locales have no approved summaries.",
+    "Relevance labels identify prospectus passage IDs; they do not measure factual answer quality.",
+    "This set was not used to change retrieval rules or thresholds during the recorded run."
+  ]
+}

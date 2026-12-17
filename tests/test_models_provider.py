@@ -219,3 +219,13 @@ def test_provider_readiness_expires_at_configured_cutoff(tmp_path, settings_fact
     settings = settings_factory(tmp_path)
     expired = replace(settings, cutoff=datetime.now(timezone.utc) - timedelta(seconds=1))
     assert ParamClient(expired).ready() == (False, "event_access_window_ended")
+
+
+def test_provider_readiness_does_not_assume_expiry_when_cutoff_is_unknown(tmp_path, settings_factory):
+    from dataclasses import replace
+
+    from bharatipo.provider import ParamClient
+
+    settings = settings_factory(tmp_path)
+    unbounded = replace(settings, cutoff=None)
+    assert ParamClient(unbounded).ready() == (True, None)

@@ -1,0 +1,170 @@
+{
+  "schema_version": 1,
+  "release_id": "swiggy-prospectus-2024-v1",
+  "purpose": "Development/pilot set used while iterating on query intent rules and evidence groups. Not held out. Relevance labels identify prospectus passages, not expected answer wording.",
+  "queries": [
+    {
+      "id": "en_use",
+      "locale": "en",
+      "topic": "use_of_proceeds",
+      "answer_group": "deployment_schedule",
+      "question": "Which purposes were included in Swiggy's proposed IPO proceeds plan?",
+      "gold_passage_ids": [
+        "swiggy-allocation-scootsy-repayment",
+        "swiggy-allocation-dark-stores",
+        "swiggy-allocation-technology",
+        "swiggy-allocation-marketing",
+        "swiggy-allocation-acquisitions-and-gcp"
+      ]
+    },
+    {
+      "id": "en_debt",
+      "locale": "en",
+      "topic": "debt",
+      "answer_group": "consolidated_borrowings",
+      "question": "What were Swiggy's consolidated outstanding borrowings on 30 September 2024?",
+      "gold_passage_ids": [
+        "swiggy-consolidated-borrowings"
+      ]
+    },
+    {
+      "id": "en_offer",
+      "locale": "en",
+      "topic": "offer",
+      "answer_group": "offer_for_sale_proceeds",
+      "question": "How much was the OFS and who received its proceeds?",
+      "gold_passage_ids": [
+        "swiggy-ofs-proceeds"
+      ]
+    },
+    {
+      "id": "en_business",
+      "locale": "en",
+      "topic": "business",
+      "answer_group": "business_overview",
+      "question": "What services did Swiggy's app offer according to the prospectus?",
+      "gold_passage_ids": [
+        "swiggy-business-overview"
+      ]
+    },
+    {
+      "id": "en_risk",
+      "locale": "en",
+      "topic": "risks",
+      "answer_group": "delivery_network",
+      "question": "What risk did the prospectus identify around delivery partners?",
+      "gold_passage_ids": [
+        "swiggy-risk-delivery-partners"
+      ]
+    },
+    {
+      "id": "hi_use",
+      "locale": "hi",
+      "topic": "use_of_proceeds",
+      "answer_group": "deployment_schedule",
+      "question": "आईपीओ की नई रकम किन कामों में लगाने की योजना थी?",
+      "gold_passage_ids": [
+        "swiggy-allocation-scootsy-repayment",
+        "swiggy-allocation-dark-stores",
+        "swiggy-allocation-technology",
+        "swiggy-allocation-marketing",
+        "swiggy-allocation-acquisitions-and-gcp"
+      ]
+    },
+    {
+      "id": "hi_debt",
+      "locale": "hi",
+      "topic": "debt",
+      "answer_group": "consolidated_borrowings",
+      "question": "30 सितंबर 2024 को स्विगी का समेकित बकाया उधार कितना था?",
+      "gold_passage_ids": [
+        "swiggy-consolidated-borrowings"
+      ]
+    },
+    {
+      "id": "hi_offer",
+      "locale": "hi",
+      "topic": "offer",
+      "answer_group": "offer_for_sale_proceeds",
+      "question": "OFS में शेयर बेचने वालों के लिए कितनी रकम बताई गई थी?",
+      "gold_passage_ids": [
+        "swiggy-ofs-proceeds"
+      ]
+    },
+    {
+      "id": "hi_business",
+      "locale": "hi",
+      "topic": "business",
+      "answer_group": "business_overview",
+      "question": "प्रॉस्पेक्टस के अनुसार स्विगी ऐप पर कौन-कौन सी सेवाएं थीं?",
+      "gold_passage_ids": [
+        "swiggy-business-overview"
+      ]
+    },
+    {
+      "id": "hi_risk",
+      "locale": "hi",
+      "topic": "risks",
+      "answer_group": "dark_store_operations",
+      "question": "डार्क स्टोर के संचालन से जुड़ा कौन सा जोखिम बताया गया था?",
+      "gold_passage_ids": [
+        "swiggy-risk-dark-store-costs"
+      ]
+    },
+    {
+      "id": "hinglish_use",
+      "locale": "hinglish",
+      "topic": "use_of_proceeds",
+      "answer_group": "deployment_schedule",
+      "question": "Swiggy ne IPO ke fresh paise kin kaamon par kharch karne ka plan diya?",
+      "gold_passage_ids": [
+        "swiggy-allocation-scootsy-repayment",
+        "swiggy-allocation-dark-stores",
+        "swiggy-allocation-technology",
+        "swiggy-allocation-marketing",
+        "swiggy-allocation-acquisitions-and-gcp"
+      ]
+    },
+    {
+      "id": "hinglish_debt",
+      "locale": "hinglish",
+      "topic": "debt",
+      "answer_group": "consolidated_borrowings",
+      "question": "30 September 2024 ko Swiggy ka consolidated outstanding borrowing kitna tha?",
+      "gold_passage_ids": [
+        "swiggy-consolidated-borrowings"
+      ]
+    },
+    {
+      "id": "hinglish_offer",
+      "locale": "hinglish",
+      "topic": "offer",
+      "answer_group": "offer_for_sale_proceeds",
+      "question": "OFS ki kitni rakam selling shareholders ko milni thi?",
+      "gold_passage_ids": [
+        "swiggy-ofs-proceeds"
+      ]
+    },
+    {
+      "id": "hinglish_business",
+      "locale": "hinglish",
+      "topic": "business",
+      "answer_group": "business_overview",
+      "question": "Swiggy app se kaun se business ya services milte the?",
+      "gold_passage_ids": [
+        "swiggy-business-overview"
+      ]
+    },
+    {
+      "id": "hinglish_risk",
+      "locale": "hinglish",
+      "topic": "risks",
+      "answer_group": "delivery_network",
+      "question": "Delivery partners ko recruit aur retain karne ka kya risk tha?",
+      "gold_passage_ids": [
+        "swiggy-risk-delivery-partners"
+      ]
+    }
+  ],
+  "split": "development_pilot"
+}

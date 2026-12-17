@@ -1,0 +1,94 @@
+{
+  "schema_version": 1,
+  "release_id": "swiggy-prospectus-2024-v1",
+  "split": "multilingual-exploration-v1",
+  "purpose": "Exploratory cross-lingual retrieval check using Marathi, Gujarati, Tamil and Bengali questions against English Swiggy prospectus evidence. This is not a native-speaker-reviewed benchmark. This set was used to inform deterministic topic-matching changes, so its final results are development evidence, not held out. It is not a test of localized answer summaries.",
+  "tuning_status": "used",
+  "response_locale": "en",
+  "queries": [
+    {
+      "id": "mr_use",
+      "language": "Marathi",
+      "topic": "use_of_proceeds",
+      "question": "स्विगीच्या IPO मध्ये नवीन शेअर्समधून मिळालेली रक्कम कोणत्या कामांसाठी वापरणार होते?",
+      "gold_passage_ids": ["swiggy-allocation-scootsy-repayment", "swiggy-allocation-dark-stores", "swiggy-allocation-technology", "swiggy-allocation-marketing", "swiggy-allocation-acquisitions-and-gcp"]
+    },
+    {
+      "id": "mr_debt",
+      "language": "Marathi",
+      "topic": "debt",
+      "question": "३० सप्टेंबर २०२४ रोजी स्विगीचे एकत्रित थकित कर्ज किती होते?",
+      "gold_passage_ids": ["swiggy-consolidated-borrowings"]
+    },
+    {
+      "id": "mr_ofs",
+      "language": "Marathi",
+      "topic": "offer",
+      "question": "OFS मधून मिळालेली रक्कम कंपनीला मिळाली की शेअर्स विकणाऱ्या भागधारकांना?",
+      "gold_passage_ids": ["swiggy-ofs-proceeds"]
+    },
+    {
+      "id": "gu_use",
+      "language": "Gujarati",
+      "topic": "use_of_proceeds",
+      "question": "સ્વિગીના IPOમાં નવા શેરથી મળેલી રકમ કયા કામોમાં વાપરવાની હતી?",
+      "gold_passage_ids": ["swiggy-allocation-scootsy-repayment", "swiggy-allocation-dark-stores", "swiggy-allocation-technology", "swiggy-allocation-marketing", "swiggy-allocation-acquisitions-and-gcp"]
+    },
+    {
+      "id": "gu_debt",
+      "language": "Gujarati",
+      "topic": "debt",
+      "question": "30 સપ્ટેમ્બર 2024ના રોજ સ્વિગીનું એકીકૃત બાકી દેવું કેટલું હતું?",
+      "gold_passage_ids": ["swiggy-consolidated-borrowings"]
+    },
+    {
+      "id": "gu_ofs",
+      "language": "Gujarati",
+      "topic": "offer",
+      "question": "OFSમાંથી મળેલી રકમ કંપનીને મળી હતી કે શેર વેચનાર શેરધારકોને?",
+      "gold_passage_ids": ["swiggy-ofs-proceeds"]
+    },
+    {
+      "id": "ta_use",
+      "language": "Tamil",
+      "topic": "use_of_proceeds",
+      "question": "ஸ்விக்கியின் IPOவில் புதிய பங்குகள் மூலம் கிடைத்த தொகையை எந்த நோக்கங்களுக்குப் பயன்படுத்த திட்டமிட்டனர்?",
+      "gold_passage_ids": ["swiggy-allocation-scootsy-repayment", "swiggy-allocation-dark-stores", "swiggy-allocation-technology", "swiggy-allocation-marketing", "swiggy-allocation-acquisitions-and-gcp"]
+    },
+    {
+      "id": "ta_debt",
+      "language": "Tamil",
+      "topic": "debt",
+      "question": "2024 செப்டம்பர் 30 அன்று ஸ்விக்கியின் ஒருங்கிணைந்த நிலுவைக் கடன் எவ்வளவு?",
+      "gold_passage_ids": ["swiggy-consolidated-borrowings"]
+    },
+    {
+      "id": "ta_ofs",
+      "language": "Tamil",
+      "topic": "offer",
+      "question": "OFS மூலம் கிடைத்த தொகை நிறுவனத்துக்கா அல்லது பங்குகளை விற்ற பங்குதாரர்களுக்கா சென்றது?",
+      "gold_passage_ids": ["swiggy-ofs-proceeds"]
+    },
+    {
+      "id": "bn_use",
+      "language": "Bengali",
+      "topic": "use_of_proceeds",
+      "question": "সুইগির আইপিওতে নতুন শেয়ার থেকে পাওয়া অর্থ কোন কোন কাজে ব্যবহারের পরিকল্পনা ছিল?",
+      "gold_passage_ids": ["swiggy-allocation-scootsy-repayment", "swiggy-allocation-dark-stores", "swiggy-allocation-technology", "swiggy-allocation-marketing", "swiggy-allocation-acquisitions-and-gcp"]
+    },
+    {
+      "id": "bn_debt",
+      "language": "Bengali",
+      "topic": "debt",
+      "question": "২০২৪ সালের ৩০ সেপ্টেম্বর সুইগির সমন্বিত বকেয়া ঋণ কত ছিল?",
+      "gold_passage_ids": ["swiggy-consolidated-borrowings"]
+    },
+    {
+      "id": "bn_ofs",
+      "language": "Bengali",
+      "topic": "offer",
+      "question": "OFS থেকে পাওয়া অর্থ কোম্পানির কাছে গেছে, নাকি শেয়ার বিক্রি করা শেয়ারহোল্ডারদের কাছে?",
+      "gold_passage_ids": ["swiggy-ofs-proceeds"]
+    }
+  ]
+}

@@ -1,0 +1,64 @@
+{
+  "checked_at": "2026-12-17T07:33:33+00:00",
+  "release_id": "swiggy-prospectus-2024-v1",
+  "model": "param2-embedding",
+  "provider_host": "api-3cf4b59f.bharatgen.com",
+  "calls": 4,
+  "all_http_statuses": 200,
+  "results": [
+    {
+      "locale": "hi",
+      "question": "आईपीओ से मिलने वाली रकम का कंपनी क्या उपयोग करेगी?",
+      "phase": "before Unicode topic-classification fix",
+      "outcome": "related_evidence",
+      "call_count": 1,
+      "retrieved_passage_ids": [
+        "swiggy-deployment-surplus",
+        "swiggy-offer-price",
+        "swiggy-deployment-caps"
+      ],
+      "note": "Classifier did not recognize this Hindi phrasing. This failure motivated preserving Devanagari combining marks and was not used as a quality success."
+    },
+    {
+      "locale": "hinglish",
+      "question": "Swiggy ka consolidated outstanding borrowing kitna tha September 2024 mein?",
+      "phase": "smoke",
+      "outcome": "related_evidence",
+      "call_count": 1,
+      "retrieved_passage_ids": [
+        "swiggy-consolidated-borrowings"
+      ],
+      "printed_pages": [
+        "392"
+      ]
+    },
+    {
+      "locale": "hinglish",
+      "question": "Fresh issue se company ko net kitni rakam milegi?",
+      "phase": "smoke",
+      "outcome": "related_evidence",
+      "call_count": 1,
+      "retrieved_passage_ids": [
+        "swiggy-fresh-proceeds"
+      ],
+      "printed_pages": [
+        "142"
+      ]
+    },
+    {
+      "locale": "hi",
+      "question": "आईपीओ से मिलने वाली रकम का कंपनी क्या उपयोग करेगी?",
+      "phase": "after Unicode/topic fix",
+      "outcome": "related_evidence",
+      "call_count": 1,
+      "retrieved_passage_ids": [
+        "swiggy-allocation-deployment-total",
+        "swiggy-allocation-acquisitions-and-gcp",
+        "swiggy-scootsy-repayment-method"
+      ],
+      "printed_page": "143",
+      "pdf_page": 148
+    }
+  ],
+  "note": "These semantic smoke requests ran before the confidence policy was calibrated, so they returned evidence only. No embedding vectors or credentials were stored."
+}

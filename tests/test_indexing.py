@@ -6,7 +6,7 @@ import numpy as np
 import pytest
 
 
-def _write_index(settings, store, *, content_hash=None, vectors=None):
+def _write_index(settings, store, *, content_hash=None, vectors=None, text_hashes=None):
     from bharatipo.provider import HOST, MODEL
 
     passages = store.passages_for_index()
@@ -15,11 +15,12 @@ def _write_index(settings, store, *, content_hash=None, vectors=None):
         "schema_version": 1,
         "release_id": store.release_id,
         "content_hash": content_hash if content_hash is not None else store.content_hash,
+        "passage_hash": store.passage_hash,
         "model": MODEL,
         "provider_host": HOST,
         "dimension": int(matrix.shape[1]),
         "passage_ids": [p["id"] for p in passages],
-        "text_hashes": [p["text_hash"] for p in passages],
+        "text_hashes": text_hashes if text_hashes is not None else [p["text_hash"] for p in passages],
         "created_at": "2026-12-17T08:00:00Z",
         "calls": len(passages),
     }
@@ -51,14 +52,28 @@ def test_index_loads_only_matching_release_and_ranks_cosine(corpus_factory, sett
     assert ranked[-1][0]["id"] == "p-other-ipo"
 
 
-def test_index_rejects_content_hash_mismatch(corpus_factory, settings_factory, tmp_path):
+def test_index_reuses_vectors_when_non_passage_content_hash_changes(corpus_factory, settings_factory, tmp_path):
     from bharatipo.indexing import EmbeddingIndex
 
     store = corpus_factory()
     settings = settings_factory(tmp_path)
     _write_index(settings, store, content_hash="0" * 64)
 
-    with pytest.raises(ValueError, match="does not match"):
+    index = EmbeddingIndex(settings, store)
+    assert index.vectors is not None
+
+
+def test_index_rejects_changed_passage_text_hash(corpus_factory, settings_factory, tmp_path):
+    from bharatipo.indexing import EmbeddingIndex
+
+    store = corpus_factory()
+    settings = settings_factory(tmp_path)
+    passages = store.passages_for_index()
+    hashes = [p["text_hash"] for p in passages]
+    hashes[0] = "0" * 64
+    _write_index(settings, store, text_hashes=hashes)
+
+    with pytest.raises(ValueError, match="approved passage set"):
         EmbeddingIndex(settings, store)
 
 

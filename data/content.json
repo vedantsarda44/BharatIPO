@@ -1,0 +1,2809 @@
+{
+  "schema_version": 1,
+  "release_id": "swiggy-prospectus-2024-v1",
+  "updated_at": "2026-12-17",
+  "ipos": [
+    {
+      "id": "swiggy",
+      "name": "Swiggy Limited",
+      "issuer_status": "historical",
+      "coverage": [
+        "business",
+        "promoters",
+        "offer",
+        "use_of_proceeds",
+        "debt",
+        "risks"
+      ],
+      "document_ids": [
+        "swiggy-prospectus-2024-11-08"
+      ]
+    }
+  ],
+  "documents": [
+    {
+      "id": "swiggy-prospectus-2024-11-08",
+      "ipo_id": "swiggy",
+      "type": "prospectus",
+      "date": "2024-11-08",
+      "title": "Swiggy Limited – Prospectus dated November 8, 2024",
+      "listing_url": "https://www.sebi.gov.in/filings/public-issues/nov-2024/swiggy-limited-prospectus_88320.html",
+      "pdf_url": "https://www.sebi.gov.in/sebi_data/attachdocs/nov-2024/1731315962150.pdf",
+      "page_count": 541,
+      "sha256": "47b7de87fdc6fabec6da252b0ab7cae3e42c00cde7017818fc2d9f999679498c"
+    }
+  ],
+  "passages": [
+    {
+      "id": "swiggy-offer-size",
+      "ipo_id": "swiggy",
+      "document_id": "swiggy-prospectus-2024-11-08",
+      "section": "The Offer",
+      "printed_page": 71,
+      "pdf_page": 76,
+      "language": "en",
+      "topic": "offer",
+      "answer_group": "offer_structure",
+      "subject": "Swiggy Limited",
+      "basis": "historical IPO offer",
+      "period_end": "2024-11-08",
+      "text": "Search paraphrase: Swiggy's 2024 offer covered 290,494,914 equity shares and ₹113,274.27 million in total. The fresh issue accounted for 115,407,051 new equity shares and ₹44,990.00 million. Selling shareholders offered 175,087,863 existing shares for ₹68,284.27 million. The prospectus marked figures for finalisation of the Basis of Allotment and disclosed a ₹25 discount per share for eligible employee reservation bids.",
+      "review_status": "approved"
+    },
+    {
+      "id": "swiggy-net-offer",
+      "ipo_id": "swiggy",
+      "document_id": "swiggy-prospectus-2024-11-08",
+      "section": "The Offer",
+      "printed_page": 71,
+      "pdf_page": 76,
+      "language": "en",
+      "topic": "offer",
+      "answer_group": "offer_structure",
+      "subject": "Swiggy Limited",
+      "basis": "historical IPO offer",
+      "period_end": "2024-11-08",
+      "text": "Search paraphrase: The employee reservation covered 750,000 equity shares and ₹273.75 million. After excluding the reservation, the Net Offer covered 289,744,914 shares and ₹113,000.52 million, subject to finalisation of the Basis of Allotment.",
+      "review_status": "approved"
+    },
+    {
+      "id": "swiggy-offer-price",
+      "ipo_id": "swiggy",
+      "document_id": "swiggy-prospectus-2024-11-08",
+      "section": "Summary of the Offer Document",
+      "printed_page": 17,
+      "pdf_page": 22,
+      "language": "en",
+      "topic": "offer",
+      "answer_group": "offer_structure",
+      "subject": "Swiggy Limited",
+      "basis": "historical IPO offer",
+      "period_end": "2024-11-08",
+      "text": "Search paraphrase: The 2024 IPO offer price was ₹390 per equity share, including a ₹389 premium. Eligible employee reservation bids were offered a ₹25 per share discount.",
+      "review_status": "approved"
+    },
+    {
+      "id": "swiggy-fresh-proceeds",
+      "ipo_id": "swiggy",
+      "document_id": "swiggy-prospectus-2024-11-08",
+      "section": "Objects of the Offer",
+      "printed_page": 142,
+      "pdf_page": 147,
+      "language": "en",
+      "topic": "use_of_proceeds",
+      "answer_group": "issuer_proceeds",
+      "subject": "Swiggy Limited",
+      "basis": "fresh issue",
+      "period_end": "2024-11-08",
+      "text": "Search paraphrase: The prospectus estimated gross fresh issue proceeds of ₹44,990.00 million, fresh issue expenses of ₹1,400.18 million, and issuer net proceeds of ₹43,589.82 million after those expenses.",
+      "review_status": "approved"
+    },
+    {
+      "id": "swiggy-ofs-proceeds",
+      "ipo_id": "swiggy",
+      "document_id": "swiggy-prospectus-2024-11-08",
+      "section": "Objects of the Offer",
+      "printed_page": 142,
+      "pdf_page": 147,
+      "language": "en",
+      "topic": "offer",
+      "answer_group": "offer_for_sale_proceeds",
+      "subject": "Swiggy Limited selling shareholders",
+      "basis": "offer for sale",
+      "period_end": "2024-11-08",
+      "text": "Search paraphrase: The Offer for Sale was for 175,087,863 shares totalling ₹68,284.27 million, subject to finalisation of the Basis of Allotment. Each seller was entitled to its share of proceeds after its offer expenses and applicable taxes. The filing allocated no OFS proceeds to Swiggy and excluded the OFS from issuer Net Proceeds.",
+      "review_status": "approved"
+    },
+    {
+      "id": "swiggy-allocation-scootsy-repayment",
+      "ipo_id": "swiggy",
+      "document_id": "swiggy-prospectus-2024-11-08",
+      "section": "Objects of the Offer",
+      "printed_page": 143,
+      "pdf_page": 148,
+      "language": "en",
+      "topic": "use_of_proceeds",
+      "answer_group": "deployment_schedule",
+      "subject": "Scootsy Logistics Private Limited",
+      "basis": "proposed use of issuer net proceeds",
+      "period_end": "2024-11-08",
+      "text": "Search paraphrase: Repayment or prepayment of Scootsy borrowings was budgeted at ₹1,648.00 million, with estimated deployment of FY2025 ₹1,648.00 million. The table shows dashes in FY2026 through FY2028.",
+      "review_status": "approved"
+    },
+    {
+      "id": "swiggy-allocation-dark-stores",
+      "ipo_id": "swiggy",
+      "document_id": "swiggy-prospectus-2024-11-08",
+      "section": "Objects of the Offer",
+      "printed_page": 143,
+      "pdf_page": 148,
+      "language": "en",
+      "topic": "use_of_proceeds",
+      "answer_group": "deployment_schedule",
+      "subject": "Scootsy Logistics Private Limited",
+      "basis": "proposed use of issuer net proceeds",
+      "period_end": "2024-11-08",
+      "text": "Search paraphrase: Quick Commerce Dark Store expansion and lease or licence payments through Scootsy was budgeted at ₹11,787.00 million, with estimated deployment of FY2025 ₹750.00 million, FY2026 ₹3,677.00 million, FY2027 ₹4,058.00 million, FY2028 ₹3,302.00 million.",
+      "review_status": "approved"
+    },
+    {
+      "id": "swiggy-allocation-technology",
+      "ipo_id": "swiggy",
+      "document_id": "swiggy-prospectus-2024-11-08",
+      "section": "Objects of the Offer",
+      "printed_page": 143,
+      "pdf_page": 148,
+      "language": "en",
+      "topic": "use_of_proceeds",
+      "answer_group": "deployment_schedule",
+      "subject": "Swiggy Limited",
+      "basis": "proposed use of issuer net proceeds",
+      "period_end": "2024-11-08",
+      "text": "Search paraphrase: Technology and cloud infrastructure was budgeted at ₹7,034.00 million, with estimated deployment of FY2025 ₹355.00 million, FY2026 ₹2,177.00 million, FY2027 ₹2,418.00 million, FY2028 ₹2,084.00 million.",
+      "review_status": "approved"
+    },
+    {
+      "id": "swiggy-allocation-marketing",
+      "ipo_id": "swiggy",
+      "document_id": "swiggy-prospectus-2024-11-08",
+      "section": "Objects of the Offer",
+      "printed_page": 143,
+      "pdf_page": 148,
+      "language": "en",
+      "topic": "use_of_proceeds",
+      "answer_group": "deployment_schedule",
+      "subject": "Swiggy Limited",
+      "basis": "proposed use of issuer net proceeds",
+      "period_end": "2024-11-08",
+      "text": "Search paraphrase: Brand marketing and business promotion across segments was budgeted at ₹11,153.00 million, with estimated deployment of FY2025 ₹615.00 million, FY2026 ₹3,319.00 million, FY2027 ₹3,590.00 million, FY2028 ₹3,629.00 million.",
+      "review_status": "approved"
+    },
+    {
+      "id": "swiggy-allocation-acquisitions-and-gcp",
+      "ipo_id": "swiggy",
+      "document_id": "swiggy-prospectus-2024-11-08",
+      "section": "Objects of the Offer",
+      "printed_page": 143,
+      "pdf_page": 148,
+      "language": "en",
+      "topic": "use_of_proceeds",
+      "answer_group": "deployment_schedule",
+      "subject": "Swiggy Limited",
+      "basis": "proposed use of issuer net proceeds",
+      "period_end": "2024-11-08",
+      "text": "Search paraphrase: Unidentified acquisitions and general corporate purposes combined was budgeted at ₹11,967.82 million, with estimated deployment of FY2025 ₹598.54 million, FY2026 ₹8,976.18 million, FY2027 ₹1,795.63 million, FY2028 ₹597.47 million.",
+      "review_status": "approved"
+    },
+    {
+      "id": "swiggy-allocation-dark-store-setup",
+      "ipo_id": "swiggy",
+      "document_id": "swiggy-prospectus-2024-11-08",
+      "section": "Objects of the Offer",
+      "printed_page": 143,
+      "pdf_page": 148,
+      "language": "en",
+      "topic": "use_of_proceeds",
+      "answer_group": "deployment_schedule",
+      "subject": "Scootsy Logistics Private Limited",
+      "basis": "proposed use of issuer net proceeds",
+      "period_end": "2024-11-08",
+      "text": "Search paraphrase: Setting up new Dark Stores, within the Dark Store allocation was budgeted at ₹7,554.00 million, with estimated deployment of FY2025 ₹453.00 million, FY2026 ₹2,428.00 million, FY2027 ₹2,747.00 million, FY2028 ₹1,926.00 million.",
+      "review_status": "approved"
+    },
+    {
+      "id": "swiggy-allocation-dark-store-leases",
+      "ipo_id": "swiggy",
+      "document_id": "swiggy-prospectus-2024-11-08",
+      "section": "Objects of the Offer",
+      "printed_page": 143,
+      "pdf_page": 148,
+      "language": "en",
+      "topic": "use_of_proceeds",
+      "answer_group": "deployment_schedule",
+      "subject": "Scootsy Logistics Private Limited",
+      "basis": "proposed use of issuer net proceeds",
+      "period_end": "2024-11-08",
+      "text": "Search paraphrase: Dark Store lease or licence payments, within the Dark Store allocation was budgeted at ₹4,233.00 million, with estimated deployment of FY2025 ₹297.00 million, FY2026 ₹1,249.00 million, FY2027 ₹1,311.00 million, FY2028 ₹1,376.00 million.",
+      "review_status": "approved"
+    },
+    {
+      "id": "swiggy-allocation-deployment-total",
+      "ipo_id": "swiggy",
+      "document_id": "swiggy-prospectus-2024-11-08",
+      "section": "Objects of the Offer",
+      "printed_page": 143,
+      "pdf_page": 148,
+      "language": "en",
+      "topic": "use_of_proceeds",
+      "answer_group": "deployment_schedule",
+      "subject": "Swiggy Limited",
+      "basis": "proposed use of issuer net proceeds",
+      "period_end": "2024-11-08",
+      "text": "Search paraphrase: Total proposed deployment of issuer net proceeds was budgeted at ₹43,589.82 million, with estimated deployment of FY2025 ₹3,966.54 million, FY2026 ₹18,149.18 million, FY2027 ₹11,861.63 million, FY2028 ₹9,612.47 million.",
+      "review_status": "approved"
+    },
+    {
+      "id": "swiggy-deployment-caps",
+      "ipo_id": "swiggy",
+      "document_id": "swiggy-prospectus-2024-11-08",
+      "section": "Objects of the Offer",
+      "printed_page": 143,
+      "pdf_page": 148,
+      "language": "en",
+      "topic": "use_of_proceeds",
+      "answer_group": "deployment_conditions",
+      "subject": "Swiggy Limited",
+      "basis": "cap on gross fresh issue proceeds",
+      "period_end": "2024-11-08",
+      "text": "Search paraphrase: Unidentified acquisitions and general corporate purposes were each capped at 25% of gross fresh issue proceeds. The two uses together were capped at 35% of gross fresh issue proceeds.",
+      "review_status": "approved"
+    },
+    {
+      "id": "swiggy-deployment-caveats",
+      "ipo_id": "swiggy",
+      "document_id": "swiggy-prospectus-2024-11-08",
+      "section": "Objects of the Offer",
+      "printed_page": 144,
+      "pdf_page": 149,
+      "language": "en",
+      "topic": "use_of_proceeds",
+      "answer_group": "deployment_conditions",
+      "subject": "Swiggy Limited",
+      "basis": "proposed use of issuer net proceeds",
+      "period_end": "2024-11-08",
+      "text": "Search paraphrase: Timing and spending depended on business and market conditions, regulation, Dark Store sites, vendor prices, Scootsy's funding and borrowings, and acquisition opportunities. Swiggy could adjust timing and amounts under applicable law and carry unused scheduled amounts into the next fiscal year. If deployment moved past FY2028, changing the objects required shareholder approval. Swiggy based its plans on management estimates and supporting records. No bank or financial institution had appraised the plans.",
+      "review_status": "approved"
+    },
+    {
+      "id": "swiggy-deployment-surplus",
+      "ipo_id": "swiggy",
+      "document_id": "swiggy-prospectus-2024-11-08",
+      "section": "Objects of the Offer",
+      "printed_page": 144,
+      "pdf_page": 149,
+      "language": "en",
+      "topic": "use_of_proceeds",
+      "answer_group": "deployment_conditions",
+      "subject": "Swiggy Limited",
+      "basis": "proposed use of issuer net proceeds",
+      "period_end": "2024-11-08",
+      "text": "Search paraphrase: Swiggy could reallocate any surplus among the disclosed uses subject to the caps on acquisitions and general corporate purposes. For a shortfall, Swiggy could explore using internal accruals or taking on new borrowing.",
+      "review_status": "approved"
+    },
+    {
+      "id": "swiggy-scootsy-repayment-method",
+      "ipo_id": "swiggy",
+      "document_id": "swiggy-prospectus-2024-11-08",
+      "section": "Objects of the Offer",
+      "printed_page": 144,
+      "pdf_page": 149,
+      "language": "en",
+      "topic": "use_of_proceeds",
+      "answer_group": "deployment_schedule",
+      "subject": "Scootsy Logistics Private Limited",
+      "basis": "proposed use of issuer net proceeds",
+      "period_end": "2024-11-08",
+      "text": "Search paraphrase: Swiggy proposed putting up to ₹1,648.00 million into Scootsy Logistics Private Limited as equity to repay or prepay some or all of that subsidiary's borrowings, in full or in part. Scootsy's balances could change through repayment, refinancing or new facilities.",
+      "review_status": "approved"
+    },
+    {
+      "id": "swiggy-consolidated-borrowings",
+      "ipo_id": "swiggy",
+      "document_id": "swiggy-prospectus-2024-11-08",
+      "section": "Financial Indebtedness",
+      "printed_page": 392,
+      "pdf_page": 397,
+      "language": "en",
+      "topic": "debt",
+      "answer_group": "consolidated_borrowings",
+      "subject": "Swiggy Limited",
+      "basis": "consolidated",
+      "period_end": "2024-09-30",
+      "text": "Search paraphrase: On 30 September 2024 Swiggy's consolidated outstanding borrowings were ₹2,584.31 million. The sanctioned total was ₹5,334.79 million and included fund-based and non-fund-based facilities. Manian and Rao, Chartered Accountants, certified the table on 28 October 2024.",
+      "review_status": "approved"
+    },
+    {
+      "id": "swiggy-borrowings-breakdown",
+      "ipo_id": "swiggy",
+      "document_id": "swiggy-prospectus-2024-11-08",
+      "section": "Financial Indebtedness",
+      "printed_page": 392,
+      "pdf_page": 397,
+      "language": "en",
+      "topic": "debt",
+      "answer_group": "borrowings_breakdown",
+      "subject": "Swiggy Limited",
+      "basis": "parent and subsidiary detail",
+      "period_end": "2024-09-30",
+      "text": "Search paraphrase: On 30 September 2024 Swiggy Limited's secured working-capital and bank guarantee facilities showed ₹626.09 million sanctioned and ₹1.00 million outstanding. The subsidiaries showed ₹4,708.70 million sanctioned and ₹2,583.31 million outstanding overall. Their term loans accounted for ₹2,993.00 million sanctioned and ₹2,238.11 million outstanding. Their secured working-capital and bank guarantee facilities accounted for ₹1,715.70 million sanctioned and ₹345.20 million outstanding.",
+      "review_status": "approved"
+    },
+    {
+      "id": "swiggy-intercorporate-deposits",
+      "ipo_id": "swiggy",
+      "document_id": "swiggy-prospectus-2024-11-08",
+      "section": "Financial Indebtedness",
+      "printed_page": 392,
+      "pdf_page": 397,
+      "language": "en",
+      "topic": "debt",
+      "answer_group": "consolidation_eliminations",
+      "subject": "Scootsy and Supr",
+      "basis": "consolidation elimination",
+      "period_end": "2024-09-30",
+      "text": "Search paraphrase: The subsidiary borrowing table excludes ₹32,752.80 million in intercorporate deposits that Scootsy and Supr received from Swiggy Limited. These deposits were eliminated on consolidation of the group financial statements.",
+      "review_status": "approved"
+    },
+    {
+      "id": "swiggy-business-overview",
+      "ipo_id": "swiggy",
+      "document_id": "swiggy-prospectus-2024-11-08",
+      "section": "Our Business",
+      "printed_page": 204,
+      "pdf_page": 209,
+      "language": "en",
+      "topic": "business",
+      "answer_group": "business_overview",
+      "subject": "Swiggy Limited",
+      "basis": "issuer description",
+      "period_end": "2024-11-08",
+      "text": "Search paraphrase: Swiggy's app combined restaurant meal delivery with Instamart for grocery and household goods, using delivery partners. Other services in the filing included Dineout restaurant reservations, SteppinOut event bookings, Genie pickup and drop-off, and Swiggy Minis for hyperlocal shopping.",
+      "review_status": "approved"
+    },
+    {
+      "id": "swiggy-promoter-status",
+      "ipo_id": "swiggy",
+      "document_id": "swiggy-prospectus-2024-11-08",
+      "section": "Summary of the Offer Document",
+      "printed_page": 17,
+      "pdf_page": 22,
+      "language": "en",
+      "topic": "promoters",
+      "answer_group": "promoter_status",
+      "subject": "Swiggy Limited",
+      "basis": "issuer disclosure",
+      "period_end": "2024-11-08",
+      "text": "Search paraphrase: The prospectus states that Swiggy had no identifiable promoter under the SEBI ICDR Regulations and the Companies Act.",
+      "review_status": "approved"
+    },
+    {
+      "id": "swiggy-risk-losses",
+      "ipo_id": "swiggy",
+      "document_id": "swiggy-prospectus-2024-11-08",
+      "section": "Risk Factors",
+      "printed_page": 33,
+      "pdf_page": 38,
+      "language": "en",
+      "topic": "risks",
+      "answer_group": "profitability",
+      "subject": "Swiggy Limited",
+      "basis": "issuer risk disclosure",
+      "period_end": "2024-11-08",
+      "text": "Search paraphrase: Swiggy reported net losses every year since incorporation and negative operating cash flow. It warned that losses could continue if it failed to grow revenue sufficiently or manage expenses and cash flow.",
+      "review_status": "approved"
+    },
+    {
+      "id": "swiggy-risk-delivery-partners",
+      "ipo_id": "swiggy",
+      "document_id": "swiggy-prospectus-2024-11-08",
+      "section": "Risk Factors",
+      "printed_page": 35,
+      "pdf_page": 40,
+      "language": "en",
+      "topic": "risks",
+      "answer_group": "delivery_network",
+      "subject": "Swiggy Limited",
+      "basis": "issuer risk disclosure",
+      "period_end": "2024-11-08",
+      "text": "Search paraphrase: Swiggy identified the ability to recruit and retain delivery partners at manageable cost as a risk to operations and financial performance.",
+      "review_status": "approved"
+    },
+    {
+      "id": "swiggy-risk-dark-store-costs",
+      "ipo_id": "swiggy",
+      "document_id": "swiggy-prospectus-2024-11-08",
+      "section": "Risk Factors",
+      "printed_page": 37,
+      "pdf_page": 42,
+      "language": "en",
+      "topic": "risks",
+      "answer_group": "dark_store_operations",
+      "subject": "Swiggy Limited",
+      "basis": "issuer risk disclosure",
+      "period_end": "2024-11-08",
+      "text": "Search paraphrase: Quick Commerce depended in part on the size, location and density of Dark Stores. Swiggy warned that failure to manage them cost-effectively could harm operations and financial performance.",
+      "review_status": "approved"
+    },
+    {
+      "id": "swiggy-risk-competition",
+      "ipo_id": "swiggy",
+      "document_id": "swiggy-prospectus-2024-11-08",
+      "section": "Risk Factors",
+      "printed_page": 38,
+      "pdf_page": 43,
+      "language": "en",
+      "topic": "risks",
+      "answer_group": "competition",
+      "subject": "Swiggy Limited",
+      "basis": "issuer risk disclosure",
+      "period_end": "2024-11-08",
+      "text": "Search paraphrase: Swiggy disclosed intense competition and warned of harm to the business and finances if it could not compete effectively. Delivery, merchant and brand partners, and nearly all restaurant partners, could use multiple platforms.",
+      "review_status": "approved"
+    },
+    {
+      "id": "swiggy-risk-funding-estimates",
+      "ipo_id": "swiggy",
+      "document_id": "swiggy-prospectus-2024-11-08",
+      "section": "Risk Factors",
+      "printed_page": 42,
+      "pdf_page": 47,
+      "language": "en",
+      "topic": "risks",
+      "answer_group": "deployment_risk",
+      "subject": "Swiggy Limited",
+      "basis": "issuer risk disclosure",
+      "period_end": "2024-11-08",
+      "text": "Search paraphrase: Swiggy disclosed that its funding and deployment plans were management estimates without independent appraisal by a bank or financial institution. It identified delays and cost overruns as risks to operations and financial performance.",
+      "review_status": "approved"
+    }
+  ],
+  "facts": [
+    {
+      "id": "swiggy-offer-amount",
+      "ipo_id": "swiggy",
+      "metric": "total_offer_amount",
+      "subject": "Swiggy Limited",
+      "value": "113274.27",
+      "raw_unit": "₹ million",
+      "currency": "INR",
+      "basis": "historical IPO offer",
+      "period_end": "2024-11-08",
+      "qualifier": "subject to finalisation of the Basis of Allotment",
+      "note": "Fresh issue plus OFS. The prospectus records an employee discount.",
+      "source_passage_ids": [
+        "swiggy-offer-size"
+      ],
+      "review_status": "approved"
+    },
+    {
+      "id": "swiggy-offer-shares",
+      "ipo_id": "swiggy",
+      "metric": "total_offer_shares",
+      "subject": "Swiggy Limited",
+      "value": "290494914",
+      "raw_unit": "Equity Shares",
+      "currency": null,
+      "basis": "historical IPO offer",
+      "period_end": "2024-11-08",
+      "qualifier": "subject to finalisation of the Basis of Allotment",
+      "note": "Fresh issue plus OFS.",
+      "source_passage_ids": [
+        "swiggy-offer-size"
+      ],
+      "review_status": "approved"
+    },
+    {
+      "id": "swiggy-fresh-shares",
+      "ipo_id": "swiggy",
+      "metric": "fresh_issue_shares",
+      "subject": "Swiggy Limited",
+      "value": "115407051",
+      "raw_unit": "Equity Shares",
+      "currency": null,
+      "basis": "fresh issue",
+      "period_end": "2024-11-08",
+      "qualifier": "subject to finalisation of the Basis of Allotment",
+      "note": "New equity shares.",
+      "source_passage_ids": [
+        "swiggy-offer-size"
+      ],
+      "review_status": "approved"
+    },
+    {
+      "id": "swiggy-ofs-shares",
+      "ipo_id": "swiggy",
+      "metric": "offer_for_sale_shares",
+      "subject": "Swiggy Limited selling shareholders",
+      "value": "175087863",
+      "raw_unit": "Equity Shares",
+      "currency": null,
+      "basis": "offer for sale",
+      "period_end": "2024-11-08",
+      "qualifier": "subject to finalisation of the Basis of Allotment",
+      "note": "Existing shares.",
+      "source_passage_ids": [
+        "swiggy-offer-size",
+        "swiggy-ofs-proceeds"
+      ],
+      "review_status": "approved"
+    },
+    {
+      "id": "swiggy-gross-fresh",
+      "ipo_id": "swiggy",
+      "metric": "gross_fresh_issue_proceeds",
+      "subject": "Swiggy Limited",
+      "value": "44990.00",
+      "raw_unit": "₹ million",
+      "currency": "INR",
+      "basis": "fresh issue",
+      "period_end": "2024-11-08",
+      "qualifier": "estimated; subject to finalisation of the Basis of Allotment",
+      "note": "Gross before fresh issue expenses. The prospectus records an employee discount.",
+      "source_passage_ids": [
+        "swiggy-fresh-proceeds",
+        "swiggy-offer-size"
+      ],
+      "review_status": "approved"
+    },
+    {
+      "id": "swiggy-fresh-expenses",
+      "ipo_id": "swiggy",
+      "metric": "fresh_issue_expenses",
+      "subject": "Swiggy Limited",
+      "value": "1400.18",
+      "raw_unit": "₹ million",
+      "currency": "INR",
+      "basis": "fresh issue",
+      "period_end": "2024-11-08",
+      "qualifier": "estimated deduction",
+      "note": "Amount deducted from gross fresh issue proceeds.",
+      "source_passage_ids": [
+        "swiggy-fresh-proceeds"
+      ],
+      "review_status": "approved"
+    },
+    {
+      "id": "swiggy-issuer-net",
+      "ipo_id": "swiggy",
+      "metric": "net_proceeds",
+      "subject": "Swiggy Limited",
+      "value": "43589.82",
+      "raw_unit": "₹ million",
+      "currency": "INR",
+      "basis": "fresh issue",
+      "period_end": "2024-11-08",
+      "qualifier": "estimated",
+      "note": "Gross fresh issue proceeds less fresh issue expenses. Excludes OFS.",
+      "source_passage_ids": [
+        "swiggy-fresh-proceeds",
+        "swiggy-ofs-proceeds"
+      ],
+      "review_status": "approved"
+    },
+    {
+      "id": "swiggy-ofs-amount",
+      "ipo_id": "swiggy",
+      "metric": "offer_for_sale_amount",
+      "subject": "Swiggy Limited selling shareholders",
+      "value": "68284.27",
+      "raw_unit": "₹ million",
+      "currency": "INR",
+      "basis": "offer for sale",
+      "period_end": "2024-11-08",
+      "qualifier": "subject to finalisation of the Basis of Allotment",
+      "note": "Gross amount for selling shareholders, before their share of offer expenses and applicable taxes.",
+      "source_passage_ids": [
+        "swiggy-ofs-proceeds",
+        "swiggy-offer-size"
+      ],
+      "review_status": "approved"
+    },
+    {
+      "id": "swiggy-employee-reservation-shares",
+      "ipo_id": "swiggy",
+      "metric": "employee_reservation_shares",
+      "subject": "Swiggy Limited",
+      "value": "750000",
+      "raw_unit": "Equity Shares",
+      "currency": null,
+      "basis": "historical IPO offer",
+      "period_end": "2024-11-08",
+      "qualifier": "subject to finalisation of the Basis of Allotment",
+      "note": "Employee reservation portion.",
+      "source_passage_ids": [
+        "swiggy-net-offer"
+      ],
+      "review_status": "approved"
+    },
+    {
+      "id": "swiggy-employee-reservation-amount",
+      "ipo_id": "swiggy",
+      "metric": "employee_reservation_amount",
+      "subject": "Swiggy Limited",
+      "value": "273.75",
+      "raw_unit": "₹ million",
+      "currency": "INR",
+      "basis": "historical IPO offer",
+      "period_end": "2024-11-08",
+      "qualifier": "subject to finalisation of the Basis of Allotment",
+      "note": "Employee reservation portion. Eligible employee bids were offered a ₹25 per share discount.",
+      "source_passage_ids": [
+        "swiggy-net-offer",
+        "swiggy-offer-price"
+      ],
+      "review_status": "approved"
+    },
+    {
+      "id": "swiggy-net-offer-amount",
+      "ipo_id": "swiggy",
+      "metric": "net_offer_amount",
+      "subject": "Swiggy Limited",
+      "value": "113000.52",
+      "raw_unit": "₹ million",
+      "currency": "INR",
+      "basis": "historical IPO offer",
+      "period_end": "2024-11-08",
+      "qualifier": "subject to finalisation of the Basis of Allotment",
+      "note": "Offer amount after excluding the employee reservation.",
+      "source_passage_ids": [
+        "swiggy-net-offer"
+      ],
+      "review_status": "approved"
+    },
+    {
+      "id": "swiggy-net-offer-shares",
+      "ipo_id": "swiggy",
+      "metric": "net_offer_shares",
+      "subject": "Swiggy Limited",
+      "value": "289744914",
+      "raw_unit": "Equity Shares",
+      "currency": null,
+      "basis": "historical IPO offer",
+      "period_end": "2024-11-08",
+      "qualifier": "subject to finalisation of the Basis of Allotment",
+      "note": "Offer shares after excluding the employee reservation.",
+      "source_passage_ids": [
+        "swiggy-net-offer"
+      ],
+      "review_status": "approved"
+    },
+    {
+      "id": "swiggy-offer-price-amount",
+      "ipo_id": "swiggy",
+      "metric": "offer_price",
+      "subject": "Swiggy Limited",
+      "value": "390",
+      "raw_unit": "₹ per Equity Share",
+      "currency": "INR",
+      "basis": "historical IPO offer",
+      "period_end": "2024-11-08",
+      "qualifier": "as disclosed",
+      "note": "Per equity share. Employee reservation discount applies separately.",
+      "source_passage_ids": [
+        "swiggy-offer-price"
+      ],
+      "review_status": "approved"
+    },
+    {
+      "id": "swiggy-employee-discount",
+      "ipo_id": "swiggy",
+      "metric": "employee_discount",
+      "subject": "Swiggy Limited",
+      "value": "25",
+      "raw_unit": "₹ per Equity Share",
+      "currency": "INR",
+      "basis": "historical IPO offer",
+      "period_end": "2024-11-08",
+      "qualifier": "eligible employee reservation bids",
+      "note": "Per equity share.",
+      "source_passage_ids": [
+        "swiggy-offer-price"
+      ],
+      "review_status": "approved"
+    },
+    {
+      "id": "swiggy-scootsy-repayment-total",
+      "ipo_id": "swiggy",
+      "metric": "allocation_amount",
+      "subject": "Scootsy Logistics Private Limited",
+      "value": "1648.00",
+      "raw_unit": "₹ million",
+      "currency": "INR",
+      "basis": "proposed use of issuer net proceeds",
+      "period_end": "2024-11-08",
+      "qualifier": "estimated, up to",
+      "note": "Repayment or prepayment of Scootsy borrowings.",
+      "source_passage_ids": [
+        "swiggy-allocation-scootsy-repayment",
+        "swiggy-scootsy-repayment-method"
+      ],
+      "review_status": "approved"
+    },
+    {
+      "id": "swiggy-scootsy-repayment-fy2025",
+      "ipo_id": "swiggy",
+      "metric": "scheduled_allocation_amount",
+      "subject": "Scootsy Logistics Private Limited",
+      "value": "1648.00",
+      "raw_unit": "₹ million",
+      "currency": "INR",
+      "basis": "proposed use of issuer net proceeds",
+      "period_end": "2025-03-31",
+      "qualifier": "proposed estimate",
+      "note": "Repayment or prepayment of Scootsy borrowings, estimated deployment in Fiscal 2025.",
+      "source_passage_ids": [
+        "swiggy-allocation-scootsy-repayment"
+      ],
+      "review_status": "approved"
+    },
+    {
+      "id": "swiggy-dark-stores-total",
+      "ipo_id": "swiggy",
+      "metric": "allocation_amount",
+      "subject": "Scootsy Logistics Private Limited",
+      "value": "11787.00",
+      "raw_unit": "₹ million",
+      "currency": "INR",
+      "basis": "proposed use of issuer net proceeds",
+      "period_end": "2024-11-08",
+      "qualifier": "proposed estimate",
+      "note": "Quick Commerce Dark Store expansion and lease or licence payments through Scootsy.",
+      "source_passage_ids": [
+        "swiggy-allocation-dark-stores"
+      ],
+      "review_status": "approved"
+    },
+    {
+      "id": "swiggy-dark-stores-fy2025",
+      "ipo_id": "swiggy",
+      "metric": "scheduled_allocation_amount",
+      "subject": "Scootsy Logistics Private Limited",
+      "value": "750.00",
+      "raw_unit": "₹ million",
+      "currency": "INR",
+      "basis": "proposed use of issuer net proceeds",
+      "period_end": "2025-03-31",
+      "qualifier": "proposed estimate",
+      "note": "Quick Commerce Dark Store expansion and lease or licence payments through Scootsy, estimated deployment in Fiscal 2025.",
+      "source_passage_ids": [
+        "swiggy-allocation-dark-stores"
+      ],
+      "review_status": "approved"
+    },
+    {
+      "id": "swiggy-dark-stores-fy2026",
+      "ipo_id": "swiggy",
+      "metric": "scheduled_allocation_amount",
+      "subject": "Scootsy Logistics Private Limited",
+      "value": "3677.00",
+      "raw_unit": "₹ million",
+      "currency": "INR",
+      "basis": "proposed use of issuer net proceeds",
+      "period_end": "2026-03-31",
+      "qualifier": "proposed estimate",
+      "note": "Quick Commerce Dark Store expansion and lease or licence payments through Scootsy, estimated deployment in Fiscal 2026.",
+      "source_passage_ids": [
+        "swiggy-allocation-dark-stores"
+      ],
+      "review_status": "approved"
+    },
+    {
+      "id": "swiggy-dark-stores-fy2027",
+      "ipo_id": "swiggy",
+      "metric": "scheduled_allocation_amount",
+      "subject": "Scootsy Logistics Private Limited",
+      "value": "4058.00",
+      "raw_unit": "₹ million",
+      "currency": "INR",
+      "basis": "proposed use of issuer net proceeds",
+      "period_end": "2027-03-31",
+      "qualifier": "proposed estimate",
+      "note": "Quick Commerce Dark Store expansion and lease or licence payments through Scootsy, estimated deployment in Fiscal 2027.",
+      "source_passage_ids": [
+        "swiggy-allocation-dark-stores"
+      ],
+      "review_status": "approved"
+    },
+    {
+      "id": "swiggy-dark-stores-fy2028",
+      "ipo_id": "swiggy",
+      "metric": "scheduled_allocation_amount",
+      "subject": "Scootsy Logistics Private Limited",
+      "value": "3302.00",
+      "raw_unit": "₹ million",
+      "currency": "INR",
+      "basis": "proposed use of issuer net proceeds",
+      "period_end": "2028-03-31",
+      "qualifier": "proposed estimate",
+      "note": "Quick Commerce Dark Store expansion and lease or licence payments through Scootsy, estimated deployment in Fiscal 2028.",
+      "source_passage_ids": [
+        "swiggy-allocation-dark-stores"
+      ],
+      "review_status": "approved"
+    },
+    {
+      "id": "swiggy-technology-total",
+      "ipo_id": "swiggy",
+      "metric": "allocation_amount",
+      "subject": "Swiggy Limited",
+      "value": "7034.00",
+      "raw_unit": "₹ million",
+      "currency": "INR",
+      "basis": "proposed use of issuer net proceeds",
+      "period_end": "2024-11-08",
+      "qualifier": "proposed estimate",
+      "note": "Technology and cloud infrastructure.",
+      "source_passage_ids": [
+        "swiggy-allocation-technology"
+      ],
+      "review_status": "approved"
+    },
+    {
+      "id": "swiggy-technology-fy2025",
+      "ipo_id": "swiggy",
+      "metric": "scheduled_allocation_amount",
+      "subject": "Swiggy Limited",
+      "value": "355.00",
+      "raw_unit": "₹ million",
+      "currency": "INR",
+      "basis": "proposed use of issuer net proceeds",
+      "period_end": "2025-03-31",
+      "qualifier": "proposed estimate",
+      "note": "Technology and cloud infrastructure, estimated deployment in Fiscal 2025.",
+      "source_passage_ids": [
+        "swiggy-allocation-technology"
+      ],
+      "review_status": "approved"
+    },
+    {
+      "id": "swiggy-technology-fy2026",
+      "ipo_id": "swiggy",
+      "metric": "scheduled_allocation_amount",
+      "subject": "Swiggy Limited",
+      "value": "2177.00",
+      "raw_unit": "₹ million",
+      "currency": "INR",
+      "basis": "proposed use of issuer net proceeds",
+      "period_end": "2026-03-31",
+      "qualifier": "proposed estimate",
+      "note": "Technology and cloud infrastructure, estimated deployment in Fiscal 2026.",
+      "source_passage_ids": [
+        "swiggy-allocation-technology"
+      ],
+      "review_status": "approved"
+    },
+    {
+      "id": "swiggy-technology-fy2027",
+      "ipo_id": "swiggy",
+      "metric": "scheduled_allocation_amount",
+      "subject": "Swiggy Limited",
+      "value": "2418.00",
+      "raw_unit": "₹ million",
+      "currency": "INR",
+      "basis": "proposed use of issuer net proceeds",
+      "period_end": "2027-03-31",
+      "qualifier": "proposed estimate",
+      "note": "Technology and cloud infrastructure, estimated deployment in Fiscal 2027.",
+      "source_passage_ids": [
+        "swiggy-allocation-technology"
+      ],
+      "review_status": "approved"
+    },
+    {
+      "id": "swiggy-technology-fy2028",
+      "ipo_id": "swiggy",
+      "metric": "scheduled_allocation_amount",
+      "subject": "Swiggy Limited",
+      "value": "2084.00",
+      "raw_unit": "₹ million",
+      "currency": "INR",
+      "basis": "proposed use of issuer net proceeds",
+      "period_end": "2028-03-31",
+      "qualifier": "proposed estimate",
+      "note": "Technology and cloud infrastructure, estimated deployment in Fiscal 2028.",
+      "source_passage_ids": [
+        "swiggy-allocation-technology"
+      ],
+      "review_status": "approved"
+    },
+    {
+      "id": "swiggy-marketing-total",
+      "ipo_id": "swiggy",
+      "metric": "allocation_amount",
+      "subject": "Swiggy Limited",
+      "value": "11153.00",
+      "raw_unit": "₹ million",
+      "currency": "INR",
+      "basis": "proposed use of issuer net proceeds",
+      "period_end": "2024-11-08",
+      "qualifier": "proposed estimate",
+      "note": "Brand marketing and business promotion across segments.",
+      "source_passage_ids": [
+        "swiggy-allocation-marketing"
+      ],
+      "review_status": "approved"
+    },
+    {
+      "id": "swiggy-marketing-fy2025",
+      "ipo_id": "swiggy",
+      "metric": "scheduled_allocation_amount",
+      "subject": "Swiggy Limited",
+      "value": "615.00",
+      "raw_unit": "₹ million",
+      "currency": "INR",
+      "basis": "proposed use of issuer net proceeds",
+      "period_end": "2025-03-31",
+      "qualifier": "proposed estimate",
+      "note": "Brand marketing and business promotion across segments, estimated deployment in Fiscal 2025.",
+      "source_passage_ids": [
+        "swiggy-allocation-marketing"
+      ],
+      "review_status": "approved"
+    },
+    {
+      "id": "swiggy-marketing-fy2026",
+      "ipo_id": "swiggy",
+      "metric": "scheduled_allocation_amount",
+      "subject": "Swiggy Limited",
+      "value": "3319.00",
+      "raw_unit": "₹ million",
+      "currency": "INR",
+      "basis": "proposed use of issuer net proceeds",
+      "period_end": "2026-03-31",
+      "qualifier": "proposed estimate",
+      "note": "Brand marketing and business promotion across segments, estimated deployment in Fiscal 2026.",
+      "source_passage_ids": [
+        "swiggy-allocation-marketing"
+      ],
+      "review_status": "approved"
+    },
+    {
+      "id": "swiggy-marketing-fy2027",
+      "ipo_id": "swiggy",
+      "metric": "scheduled_allocation_amount",
+      "subject": "Swiggy Limited",
+      "value": "3590.00",
+      "raw_unit": "₹ million",
+      "currency": "INR",
+      "basis": "proposed use of issuer net proceeds",
+      "period_end": "2027-03-31",
+      "qualifier": "proposed estimate",
+      "note": "Brand marketing and business promotion across segments, estimated deployment in Fiscal 2027.",
+      "source_passage_ids": [
+        "swiggy-allocation-marketing"
+      ],
+      "review_status": "approved"
+    },
+    {
+      "id": "swiggy-marketing-fy2028",
+      "ipo_id": "swiggy",
+      "metric": "scheduled_allocation_amount",
+      "subject": "Swiggy Limited",
+      "value": "3629.00",
+      "raw_unit": "₹ million",
+      "currency": "INR",
+      "basis": "proposed use of issuer net proceeds",
+      "period_end": "2028-03-31",
+      "qualifier": "proposed estimate",
+      "note": "Brand marketing and business promotion across segments, estimated deployment in Fiscal 2028.",
+      "source_passage_ids": [
+        "swiggy-allocation-marketing"
+      ],
+      "review_status": "approved"
+    },
+    {
+      "id": "swiggy-acquisitions-and-gcp-total",
+      "ipo_id": "swiggy",
+      "metric": "allocation_amount",
+      "subject": "Swiggy Limited",
+      "value": "11967.82",
+      "raw_unit": "₹ million",
+      "currency": "INR",
+      "basis": "proposed use of issuer net proceeds",
+      "period_end": "2024-11-08",
+      "qualifier": "proposed estimate",
+      "note": "Unidentified acquisitions and general corporate purposes combined.",
+      "source_passage_ids": [
+        "swiggy-allocation-acquisitions-and-gcp"
+      ],
+      "review_status": "approved"
+    },
+    {
+      "id": "swiggy-acquisitions-and-gcp-fy2025",
+      "ipo_id": "swiggy",
+      "metric": "scheduled_allocation_amount",
+      "subject": "Swiggy Limited",
+      "value": "598.54",
+      "raw_unit": "₹ million",
+      "currency": "INR",
+      "basis": "proposed use of issuer net proceeds",
+      "period_end": "2025-03-31",
+      "qualifier": "proposed estimate",
+      "note": "Unidentified acquisitions and general corporate purposes combined, estimated deployment in Fiscal 2025.",
+      "source_passage_ids": [
+        "swiggy-allocation-acquisitions-and-gcp"
+      ],
+      "review_status": "approved"
+    },
+    {
+      "id": "swiggy-acquisitions-and-gcp-fy2026",
+      "ipo_id": "swiggy",
+      "metric": "scheduled_allocation_amount",
+      "subject": "Swiggy Limited",
+      "value": "8976.18",
+      "raw_unit": "₹ million",
+      "currency": "INR",
+      "basis": "proposed use of issuer net proceeds",
+      "period_end": "2026-03-31",
+      "qualifier": "proposed estimate",
+      "note": "Unidentified acquisitions and general corporate purposes combined, estimated deployment in Fiscal 2026.",
+      "source_passage_ids": [
+        "swiggy-allocation-acquisitions-and-gcp"
+      ],
+      "review_status": "approved"
+    },
+    {
+      "id": "swiggy-acquisitions-and-gcp-fy2027",
+      "ipo_id": "swiggy",
+      "metric": "scheduled_allocation_amount",
+      "subject": "Swiggy Limited",
+      "value": "1795.63",
+      "raw_unit": "₹ million",
+      "currency": "INR",
+      "basis": "proposed use of issuer net proceeds",
+      "period_end": "2027-03-31",
+      "qualifier": "proposed estimate",
+      "note": "Unidentified acquisitions and general corporate purposes combined, estimated deployment in Fiscal 2027.",
+      "source_passage_ids": [
+        "swiggy-allocation-acquisitions-and-gcp"
+      ],
+      "review_status": "approved"
+    },
+    {
+      "id": "swiggy-acquisitions-and-gcp-fy2028",
+      "ipo_id": "swiggy",
+      "metric": "scheduled_allocation_amount",
+      "subject": "Swiggy Limited",
+      "value": "597.47",
+      "raw_unit": "₹ million",
+      "currency": "INR",
+      "basis": "proposed use of issuer net proceeds",
+      "period_end": "2028-03-31",
+      "qualifier": "proposed estimate",
+      "note": "Unidentified acquisitions and general corporate purposes combined, estimated deployment in Fiscal 2028.",
+      "source_passage_ids": [
+        "swiggy-allocation-acquisitions-and-gcp"
+      ],
+      "review_status": "approved"
+    },
+    {
+      "id": "swiggy-dark-store-setup-total",
+      "ipo_id": "swiggy",
+      "metric": "allocation_subtotal",
+      "subject": "Scootsy Logistics Private Limited",
+      "value": "7554.00",
+      "raw_unit": "₹ million",
+      "currency": "INR",
+      "basis": "proposed use of issuer net proceeds",
+      "period_end": "2024-11-08",
+      "qualifier": "proposed estimate",
+      "note": "Setting up new Dark Stores, within the Dark Store allocation.",
+      "source_passage_ids": [
+        "swiggy-allocation-dark-store-setup"
+      ],
+      "review_status": "approved"
+    },
+    {
+      "id": "swiggy-dark-store-setup-fy2025",
+      "ipo_id": "swiggy",
+      "metric": "scheduled_allocation_amount",
+      "subject": "Scootsy Logistics Private Limited",
+      "value": "453.00",
+      "raw_unit": "₹ million",
+      "currency": "INR",
+      "basis": "proposed use of issuer net proceeds",
+      "period_end": "2025-03-31",
+      "qualifier": "proposed estimate",
+      "note": "Setting up new Dark Stores, within the Dark Store allocation, estimated deployment in Fiscal 2025.",
+      "source_passage_ids": [
+        "swiggy-allocation-dark-store-setup"
+      ],
+      "review_status": "approved"
+    },
+    {
+      "id": "swiggy-dark-store-setup-fy2026",
+      "ipo_id": "swiggy",
+      "metric": "scheduled_allocation_amount",
+      "subject": "Scootsy Logistics Private Limited",
+      "value": "2428.00",
+      "raw_unit": "₹ million",
+      "currency": "INR",
+      "basis": "proposed use of issuer net proceeds",
+      "period_end": "2026-03-31",
+      "qualifier": "proposed estimate",
+      "note": "Setting up new Dark Stores, within the Dark Store allocation, estimated deployment in Fiscal 2026.",
+      "source_passage_ids": [
+        "swiggy-allocation-dark-store-setup"
+      ],
+      "review_status": "approved"
+    },
+    {
+      "id": "swiggy-dark-store-setup-fy2027",
+      "ipo_id": "swiggy",
+      "metric": "scheduled_allocation_amount",
+      "subject": "Scootsy Logistics Private Limited",
+      "value": "2747.00",
+      "raw_unit": "₹ million",
+      "currency": "INR",
+      "basis": "proposed use of issuer net proceeds",
+      "period_end": "2027-03-31",
+      "qualifier": "proposed estimate",
+      "note": "Setting up new Dark Stores, within the Dark Store allocation, estimated deployment in Fiscal 2027.",
+      "source_passage_ids": [
+        "swiggy-allocation-dark-store-setup"
+      ],
+      "review_status": "approved"
+    },
+    {
+      "id": "swiggy-dark-store-setup-fy2028",
+      "ipo_id": "swiggy",
+      "metric": "scheduled_allocation_amount",
+      "subject": "Scootsy Logistics Private Limited",
+      "value": "1926.00",
+      "raw_unit": "₹ million",
+      "currency": "INR",
+      "basis": "proposed use of issuer net proceeds",
+      "period_end": "2028-03-31",
+      "qualifier": "proposed estimate",
+      "note": "Setting up new Dark Stores, within the Dark Store allocation, estimated deployment in Fiscal 2028.",
+      "source_passage_ids": [
+        "swiggy-allocation-dark-store-setup"
+      ],
+      "review_status": "approved"
+    },
+    {
+      "id": "swiggy-dark-store-leases-total",
+      "ipo_id": "swiggy",
+      "metric": "allocation_subtotal",
+      "subject": "Scootsy Logistics Private Limited",
+      "value": "4233.00",
+      "raw_unit": "₹ million",
+      "currency": "INR",
+      "basis": "proposed use of issuer net proceeds",
+      "period_end": "2024-11-08",
+      "qualifier": "proposed estimate",
+      "note": "Dark Store lease or licence payments, within the Dark Store allocation.",
+      "source_passage_ids": [
+        "swiggy-allocation-dark-store-leases"
+      ],
+      "review_status": "approved"
+    },
+    {
+      "id": "swiggy-dark-store-leases-fy2025",
+      "ipo_id": "swiggy",
+      "metric": "scheduled_allocation_amount",
+      "subject": "Scootsy Logistics Private Limited",
+      "value": "297.00",
+      "raw_unit": "₹ million",
+      "currency": "INR",
+      "basis": "proposed use of issuer net proceeds",
+      "period_end": "2025-03-31",
+      "qualifier": "proposed estimate",
+      "note": "Dark Store lease or licence payments, within the Dark Store allocation, estimated deployment in Fiscal 2025.",
+      "source_passage_ids": [
+        "swiggy-allocation-dark-store-leases"
+      ],
+      "review_status": "approved"
+    },
+    {
+      "id": "swiggy-dark-store-leases-fy2026",
+      "ipo_id": "swiggy",
+      "metric": "scheduled_allocation_amount",
+      "subject": "Scootsy Logistics Private Limited",
+      "value": "1249.00",
+      "raw_unit": "₹ million",
+      "currency": "INR",
+      "basis": "proposed use of issuer net proceeds",
+      "period_end": "2026-03-31",
+      "qualifier": "proposed estimate",
+      "note": "Dark Store lease or licence payments, within the Dark Store allocation, estimated deployment in Fiscal 2026.",
+      "source_passage_ids": [
+        "swiggy-allocation-dark-store-leases"
+      ],
+      "review_status": "approved"
+    },
+    {
+      "id": "swiggy-dark-store-leases-fy2027",
+      "ipo_id": "swiggy",
+      "metric": "scheduled_allocation_amount",
+      "subject": "Scootsy Logistics Private Limited",
+      "value": "1311.00",
+      "raw_unit": "₹ million",
+      "currency": "INR",
+      "basis": "proposed use of issuer net proceeds",
+      "period_end": "2027-03-31",
+      "qualifier": "proposed estimate",
+      "note": "Dark Store lease or licence payments, within the Dark Store allocation, estimated deployment in Fiscal 2027.",
+      "source_passage_ids": [
+        "swiggy-allocation-dark-store-leases"
+      ],
+      "review_status": "approved"
+    },
+    {
+      "id": "swiggy-dark-store-leases-fy2028",
+      "ipo_id": "swiggy",
+      "metric": "scheduled_allocation_amount",
+      "subject": "Scootsy Logistics Private Limited",
+      "value": "1376.00",
+      "raw_unit": "₹ million",
+      "currency": "INR",
+      "basis": "proposed use of issuer net proceeds",
+      "period_end": "2028-03-31",
+      "qualifier": "proposed estimate",
+      "note": "Dark Store lease or licence payments, within the Dark Store allocation, estimated deployment in Fiscal 2028.",
+      "source_passage_ids": [
+        "swiggy-allocation-dark-store-leases"
+      ],
+      "review_status": "approved"
+    },
+    {
+      "id": "swiggy-deployment-total-total",
+      "ipo_id": "swiggy",
+      "metric": "allocation_total",
+      "subject": "Swiggy Limited",
+      "value": "43589.82",
+      "raw_unit": "₹ million",
+      "currency": "INR",
+      "basis": "proposed use of issuer net proceeds",
+      "period_end": "2024-11-08",
+      "qualifier": "proposed estimate",
+      "note": "Total proposed deployment of issuer net proceeds.",
+      "source_passage_ids": [
+        "swiggy-allocation-deployment-total"
+      ],
+      "review_status": "approved"
+    },
+    {
+      "id": "swiggy-deployment-total-fy2025",
+      "ipo_id": "swiggy",
+      "metric": "scheduled_allocation_amount",
+      "subject": "Swiggy Limited",
+      "value": "3966.54",
+      "raw_unit": "₹ million",
+      "currency": "INR",
+      "basis": "proposed use of issuer net proceeds",
+      "period_end": "2025-03-31",
+      "qualifier": "proposed estimate",
+      "note": "Total proposed deployment of issuer net proceeds, estimated deployment in Fiscal 2025.",
+      "source_passage_ids": [
+        "swiggy-allocation-deployment-total"
+      ],
+      "review_status": "approved"
+    },
+    {
+      "id": "swiggy-deployment-total-fy2026",
+      "ipo_id": "swiggy",
+      "metric": "scheduled_allocation_amount",
+      "subject": "Swiggy Limited",
+      "value": "18149.18",
+      "raw_unit": "₹ million",
+      "currency": "INR",
+      "basis": "proposed use of issuer net proceeds",
+      "period_end": "2026-03-31",
+      "qualifier": "proposed estimate",
+      "note": "Total proposed deployment of issuer net proceeds, estimated deployment in Fiscal 2026.",
+      "source_passage_ids": [
+        "swiggy-allocation-deployment-total"
+      ],
+      "review_status": "approved"
+    },
+    {
+      "id": "swiggy-deployment-total-fy2027",
+      "ipo_id": "swiggy",
+      "metric": "scheduled_allocation_amount",
+      "subject": "Swiggy Limited",
+      "value": "11861.63",
+      "raw_unit": "₹ million",
+      "currency": "INR",
+      "basis": "proposed use of issuer net proceeds",
+      "period_end": "2027-03-31",
+      "qualifier": "proposed estimate",
+      "note": "Total proposed deployment of issuer net proceeds, estimated deployment in Fiscal 2027.",
+      "source_passage_ids": [
+        "swiggy-allocation-deployment-total"
+      ],
+      "review_status": "approved"
+    },
+    {
+      "id": "swiggy-deployment-total-fy2028",
+      "ipo_id": "swiggy",
+      "metric": "scheduled_allocation_amount",
+      "subject": "Swiggy Limited",
+      "value": "9612.47",
+      "raw_unit": "₹ million",
+      "currency": "INR",
+      "basis": "proposed use of issuer net proceeds",
+      "period_end": "2028-03-31",
+      "qualifier": "proposed estimate",
+      "note": "Total proposed deployment of issuer net proceeds, estimated deployment in Fiscal 2028.",
+      "source_passage_ids": [
+        "swiggy-allocation-deployment-total"
+      ],
+      "review_status": "approved"
+    },
+    {
+      "id": "swiggy-acquisitions-cap",
+      "ipo_id": "swiggy",
+      "metric": "deployment_cap",
+      "subject": "Swiggy Limited",
+      "value": "25",
+      "raw_unit": "%",
+      "currency": null,
+      "basis": "cap on gross fresh issue proceeds",
+      "period_end": "2024-11-08",
+      "qualifier": "maximum",
+      "note": "Unidentified acquisitions.",
+      "source_passage_ids": [
+        "swiggy-deployment-caps"
+      ],
+      "review_status": "approved"
+    },
+    {
+      "id": "swiggy-gcp-cap",
+      "ipo_id": "swiggy",
+      "metric": "deployment_cap",
+      "subject": "Swiggy Limited",
+      "value": "25",
+      "raw_unit": "%",
+      "currency": null,
+      "basis": "cap on gross fresh issue proceeds",
+      "period_end": "2024-11-08",
+      "qualifier": "maximum",
+      "note": "General corporate purposes.",
+      "source_passage_ids": [
+        "swiggy-deployment-caps"
+      ],
+      "review_status": "approved"
+    },
+    {
+      "id": "swiggy-combined-cap",
+      "ipo_id": "swiggy",
+      "metric": "deployment_cap",
+      "subject": "Swiggy Limited",
+      "value": "35",
+      "raw_unit": "%",
+      "currency": null,
+      "basis": "cap on gross fresh issue proceeds",
+      "period_end": "2024-11-08",
+      "qualifier": "maximum",
+      "note": "Unidentified acquisitions plus general corporate purposes.",
+      "source_passage_ids": [
+        "swiggy-deployment-caps"
+      ],
+      "review_status": "approved"
+    },
+    {
+      "id": "swiggy-consolidated-sanctioned",
+      "ipo_id": "swiggy",
+      "metric": "sanctioned_facilities",
+      "subject": "Swiggy Limited",
+      "value": "5334.79",
+      "raw_unit": "₹ million",
+      "currency": "INR",
+      "basis": "consolidated",
+      "period_end": "2024-09-30",
+      "qualifier": "sanctioned amount",
+      "note": "Swiggy and subsidiaries, excluding deposits eliminated on consolidation. The table's sanctioned column includes fund-based and non-fund-based facilities.",
+      "source_passage_ids": [
+        "swiggy-consolidated-borrowings",
+        "swiggy-intercorporate-deposits"
+      ],
+      "review_status": "approved"
+    },
+    {
+      "id": "swiggy-consolidated-outstanding",
+      "ipo_id": "swiggy",
+      "metric": "outstanding_borrowings",
+      "subject": "Swiggy Limited",
+      "value": "2584.31",
+      "raw_unit": "₹ million",
+      "currency": "INR",
+      "basis": "consolidated",
+      "period_end": "2024-09-30",
+      "qualifier": "outstanding amount",
+      "note": "Swiggy and subsidiaries, excluding deposits eliminated on consolidation.",
+      "source_passage_ids": [
+        "swiggy-consolidated-borrowings",
+        "swiggy-intercorporate-deposits"
+      ],
+      "review_status": "approved"
+    },
+    {
+      "id": "swiggy-parent-sanctioned",
+      "ipo_id": "swiggy",
+      "metric": "sanctioned_facilities",
+      "subject": "Swiggy Limited",
+      "value": "626.09",
+      "raw_unit": "₹ million",
+      "currency": "INR",
+      "basis": "issuer only",
+      "period_end": "2024-09-30",
+      "qualifier": "sanctioned amount",
+      "note": "Issuer secured working-capital and bank guarantee facilities. The table's sanctioned column includes fund-based and non-fund-based facilities.",
+      "source_passage_ids": [
+        "swiggy-borrowings-breakdown"
+      ],
+      "review_status": "approved"
+    },
+    {
+      "id": "swiggy-parent-outstanding",
+      "ipo_id": "swiggy",
+      "metric": "outstanding_borrowings",
+      "subject": "Swiggy Limited",
+      "value": "1.00",
+      "raw_unit": "₹ million",
+      "currency": "INR",
+      "basis": "issuer only",
+      "period_end": "2024-09-30",
+      "qualifier": "outstanding amount",
+      "note": "Issuer secured working-capital and bank guarantee facilities.",
+      "source_passage_ids": [
+        "swiggy-borrowings-breakdown"
+      ],
+      "review_status": "approved"
+    },
+    {
+      "id": "swiggy-subsidiaries-sanctioned",
+      "ipo_id": "swiggy",
+      "metric": "sanctioned_facilities",
+      "subject": "Swiggy Limited subsidiaries",
+      "value": "4708.70",
+      "raw_unit": "₹ million",
+      "currency": "INR",
+      "basis": "subsidiaries only",
+      "period_end": "2024-09-30",
+      "qualifier": "sanctioned amount",
+      "note": "Subsidiary secured borrowings, excluding deposits eliminated on consolidation. The table's sanctioned column includes fund-based and non-fund-based facilities.",
+      "source_passage_ids": [
+        "swiggy-borrowings-breakdown",
+        "swiggy-intercorporate-deposits"
+      ],
+      "review_status": "approved"
+    },
+    {
+      "id": "swiggy-subsidiaries-outstanding",
+      "ipo_id": "swiggy",
+      "metric": "outstanding_borrowings",
+      "subject": "Swiggy Limited subsidiaries",
+      "value": "2583.31",
+      "raw_unit": "₹ million",
+      "currency": "INR",
+      "basis": "subsidiaries only",
+      "period_end": "2024-09-30",
+      "qualifier": "outstanding amount",
+      "note": "Subsidiary secured borrowings, excluding deposits eliminated on consolidation.",
+      "source_passage_ids": [
+        "swiggy-borrowings-breakdown",
+        "swiggy-intercorporate-deposits"
+      ],
+      "review_status": "approved"
+    },
+    {
+      "id": "swiggy-subsidiary-term-loans-sanctioned",
+      "ipo_id": "swiggy",
+      "metric": "sanctioned_facilities",
+      "subject": "Swiggy Limited subsidiaries",
+      "value": "2993.00",
+      "raw_unit": "₹ million",
+      "currency": "INR",
+      "basis": "subsidiaries only",
+      "period_end": "2024-09-30",
+      "qualifier": "sanctioned amount",
+      "note": "Subsidiary secured term loans. The table's sanctioned column includes fund-based and non-fund-based facilities.",
+      "source_passage_ids": [
+        "swiggy-borrowings-breakdown"
+      ],
+      "review_status": "approved"
+    },
+    {
+      "id": "swiggy-subsidiary-term-loans-outstanding",
+      "ipo_id": "swiggy",
+      "metric": "outstanding_borrowings",
+      "subject": "Swiggy Limited subsidiaries",
+      "value": "2238.11",
+      "raw_unit": "₹ million",
+      "currency": "INR",
+      "basis": "subsidiaries only",
+      "period_end": "2024-09-30",
+      "qualifier": "outstanding amount",
+      "note": "Subsidiary secured term loans.",
+      "source_passage_ids": [
+        "swiggy-borrowings-breakdown"
+      ],
+      "review_status": "approved"
+    },
+    {
+      "id": "swiggy-subsidiary-working-capital-sanctioned",
+      "ipo_id": "swiggy",
+      "metric": "sanctioned_facilities",
+      "subject": "Swiggy Limited subsidiaries",
+      "value": "1715.70",
+      "raw_unit": "₹ million",
+      "currency": "INR",
+      "basis": "subsidiaries only",
+      "period_end": "2024-09-30",
+      "qualifier": "sanctioned amount",
+      "note": "Subsidiary secured working-capital and bank guarantee facilities. The table's sanctioned column includes fund-based and non-fund-based facilities.",
+      "source_passage_ids": [
+        "swiggy-borrowings-breakdown"
+      ],
+      "review_status": "approved"
+    },
+    {
+      "id": "swiggy-subsidiary-working-capital-outstanding",
+      "ipo_id": "swiggy",
+      "metric": "outstanding_borrowings",
+      "subject": "Swiggy Limited subsidiaries",
+      "value": "345.20",
+      "raw_unit": "₹ million",
+      "currency": "INR",
+      "basis": "subsidiaries only",
+      "period_end": "2024-09-30",
+      "qualifier": "outstanding amount",
+      "note": "Subsidiary secured working-capital and bank guarantee facilities.",
+      "source_passage_ids": [
+        "swiggy-borrowings-breakdown"
+      ],
+      "review_status": "approved"
+    },
+    {
+      "id": "swiggy-intercorporate-deposit-amount",
+      "ipo_id": "swiggy",
+      "metric": "intercorporate_deposits",
+      "subject": "Scootsy and Supr",
+      "value": "32752.80",
+      "raw_unit": "₹ million",
+      "currency": "INR",
+      "basis": "consolidation elimination",
+      "period_end": "2024-09-30",
+      "qualifier": "excluded from consolidated borrowings",
+      "note": "Deposits received from Swiggy Limited and eliminated on consolidation.",
+      "source_passage_ids": [
+        "swiggy-intercorporate-deposits"
+      ],
+      "review_status": "approved"
+    },
+    {
+      "id": "swiggy-business-description",
+      "ipo_id": "swiggy",
+      "metric": "business_description",
+      "subject": "Swiggy Limited",
+      "value": null,
+      "raw_unit": null,
+      "currency": null,
+      "basis": "issuer description",
+      "period_end": "2024-11-08",
+      "qualifier": "as disclosed",
+      "note": "Food delivery, Instamart grocery and household goods, Dineout, SteppinOut, Genie and Swiggy Minis.",
+      "source_passage_ids": [
+        "swiggy-business-overview"
+      ],
+      "review_status": "approved"
+    },
+    {
+      "id": "swiggy-promoter-disclosure",
+      "ipo_id": "swiggy",
+      "metric": "promoter_status",
+      "subject": "Swiggy Limited",
+      "value": null,
+      "raw_unit": null,
+      "currency": null,
+      "basis": "issuer disclosure",
+      "period_end": "2024-11-08",
+      "qualifier": "as disclosed",
+      "note": "No identifiable promoter under the SEBI ICDR Regulations and the Companies Act.",
+      "source_passage_ids": [
+        "swiggy-promoter-status"
+      ],
+      "review_status": "approved"
+    },
+    {
+      "id": "swiggy-risk-disclosure-losses",
+      "ipo_id": "swiggy",
+      "metric": "risk_losses",
+      "subject": "Swiggy Limited",
+      "value": null,
+      "raw_unit": null,
+      "currency": null,
+      "basis": "issuer risk disclosure",
+      "period_end": "2024-11-08",
+      "qualifier": "selected issuer-identified risk",
+      "note": "Swiggy reported net losses every year since incorporation and negative operating cash flow. It warned that losses could continue if it failed to grow revenue sufficiently or manage expenses and cash flow.",
+      "source_passage_ids": [
+        "swiggy-risk-losses"
+      ],
+      "review_status": "approved"
+    },
+    {
+      "id": "swiggy-risk-disclosure-delivery-partners",
+      "ipo_id": "swiggy",
+      "metric": "risk_delivery_partners",
+      "subject": "Swiggy Limited",
+      "value": null,
+      "raw_unit": null,
+      "currency": null,
+      "basis": "issuer risk disclosure",
+      "period_end": "2024-11-08",
+      "qualifier": "selected issuer-identified risk",
+      "note": "Swiggy identified the ability to recruit and retain delivery partners at manageable cost as a risk to operations and financial performance.",
+      "source_passage_ids": [
+        "swiggy-risk-delivery-partners"
+      ],
+      "review_status": "approved"
+    },
+    {
+      "id": "swiggy-risk-disclosure-dark-store-costs",
+      "ipo_id": "swiggy",
+      "metric": "risk_dark_store_costs",
+      "subject": "Swiggy Limited",
+      "value": null,
+      "raw_unit": null,
+      "currency": null,
+      "basis": "issuer risk disclosure",
+      "period_end": "2024-11-08",
+      "qualifier": "selected issuer-identified risk",
+      "note": "Quick Commerce depended in part on the size, location and density of Dark Stores. Swiggy warned that failure to manage them cost-effectively could harm operations and financial performance.",
+      "source_passage_ids": [
+        "swiggy-risk-dark-store-costs"
+      ],
+      "review_status": "approved"
+    },
+    {
+      "id": "swiggy-risk-disclosure-competition",
+      "ipo_id": "swiggy",
+      "metric": "risk_competition",
+      "subject": "Swiggy Limited",
+      "value": null,
+      "raw_unit": null,
+      "currency": null,
+      "basis": "issuer risk disclosure",
+      "period_end": "2024-11-08",
+      "qualifier": "selected issuer-identified risk",
+      "note": "Swiggy disclosed intense competition and warned of harm to the business and finances if it could not compete effectively. Delivery, merchant and brand partners, and nearly all restaurant partners, could use multiple platforms.",
+      "source_passage_ids": [
+        "swiggy-risk-competition"
+      ],
+      "review_status": "approved"
+    },
+    {
+      "id": "swiggy-risk-disclosure-funding-estimates",
+      "ipo_id": "swiggy",
+      "metric": "risk_funding_estimates",
+      "subject": "Swiggy Limited",
+      "value": null,
+      "raw_unit": null,
+      "currency": null,
+      "basis": "issuer risk disclosure",
+      "period_end": "2024-11-08",
+      "qualifier": "selected issuer-identified risk",
+      "note": "Swiggy disclosed that its funding and deployment plans were management estimates without independent appraisal by a bank or financial institution. It identified delays and cost overruns as risks to operations and financial performance.",
+      "source_passage_ids": [
+        "swiggy-risk-funding-estimates"
+      ],
+      "review_status": "approved"
+    }
+  ],
+  "summaries": [
+    {
+      "ipo_id": "swiggy",
+      "locale": "en",
+      "topic": "overview",
+      "text": "Swiggy’s November 2024 IPO filing described meal delivery, Instamart grocery and household-item delivery, and Dineout reservations. It said no promoter was identified for Swiggy.\n\nThe IPO totaled ₹113,274.27 million. New shares worth ₹44,990.00 million were expected to bring Swiggy ₹43,589.82 million after estimated issue costs of ₹1,400.18 million. Existing shareholders sold ₹68,284.27 million in shares. After their costs and taxes, that money went to them, not Swiggy. Final amounts could change when shares were allotted.\n\nFrom FY2025 through FY2028, Swiggy planned to use the new-share proceeds for Scootsy loan repayment (up to ₹1,648.00 million), Dark Stores and related leases (₹11,787.00 million), technology (₹7,034.00 million), marketing (₹11,153.00 million), and acquisitions plus company needs (₹11,967.82 million combined). The plan could change.\n\nAt 30 September 2024, the group had ₹2,584.31 million in borrowings and ₹5,334.79 million in credit facilities approved by lenders. The filing flagged ongoing losses, the business using more cash than it generated, delivery-partner and Dark Store costs, and competition.",
+      "review_status": "approved",
+      "source_passage_ids": [
+        "swiggy-business-overview",
+        "swiggy-promoter-status",
+        "swiggy-offer-size",
+        "swiggy-fresh-proceeds",
+        "swiggy-ofs-proceeds",
+        "swiggy-allocation-scootsy-repayment",
+        "swiggy-scootsy-repayment-method",
+        "swiggy-allocation-dark-stores",
+        "swiggy-allocation-technology",
+        "swiggy-allocation-marketing",
+        "swiggy-allocation-acquisitions-and-gcp",
+        "swiggy-deployment-caveats",
+        "swiggy-consolidated-borrowings",
+        "swiggy-risk-losses",
+        "swiggy-risk-delivery-partners",
+        "swiggy-risk-dark-store-costs",
+        "swiggy-risk-competition"
+      ],
+      "fact_ids": [
+        "swiggy-business-description",
+        "swiggy-promoter-disclosure",
+        "swiggy-offer-amount",
+        "swiggy-gross-fresh",
+        "swiggy-fresh-expenses",
+        "swiggy-issuer-net",
+        "swiggy-ofs-amount",
+        "swiggy-scootsy-repayment-total",
+        "swiggy-dark-stores-total",
+        "swiggy-technology-total",
+        "swiggy-marketing-total",
+        "swiggy-acquisitions-and-gcp-total",
+        "swiggy-consolidated-outstanding",
+        "swiggy-consolidated-sanctioned",
+        "swiggy-risk-disclosure-losses",
+        "swiggy-risk-disclosure-delivery-partners",
+        "swiggy-risk-disclosure-dark-store-costs",
+        "swiggy-risk-disclosure-competition"
+      ]
+    },
+    {
+      "ipo_id": "swiggy",
+      "locale": "en",
+      "topic": "offer_structure",
+      "text": "Swiggy’s November 2024 IPO price was ₹390 per share. The offer total was ₹113,274.27 million, including ₹44,990.00 million from new shares and ₹68,284.27 million from existing shares sold by shareholders. ₹273.75 million was reserved for employee bids. After excluding that amount, the Net Offer was ₹113,000.52 million. Final offer figures were subject to the share allotment process. Eligible employee bids got ₹25 off per share.",
+      "review_status": "approved",
+      "source_passage_ids": [
+        "swiggy-offer-size",
+        "swiggy-net-offer",
+        "swiggy-offer-price"
+      ],
+      "fact_ids": [
+        "swiggy-offer-amount",
+        "swiggy-offer-shares",
+        "swiggy-fresh-shares",
+        "swiggy-ofs-shares",
+        "swiggy-employee-reservation-shares",
+        "swiggy-employee-reservation-amount",
+        "swiggy-net-offer-amount",
+        "swiggy-net-offer-shares",
+        "swiggy-offer-price-amount",
+        "swiggy-employee-discount"
+      ]
+    },
+    {
+      "ipo_id": "swiggy",
+      "locale": "en",
+      "topic": "issuer_proceeds",
+      "text": "The IPO filing estimated ₹44,990.00 million from new shares before expenses. Estimated issue costs were ₹1,400.18 million, leaving ₹43,589.82 million for Swiggy after costs. These are historical estimates from the 2024 offer.",
+      "review_status": "approved",
+      "source_passage_ids": [
+        "swiggy-fresh-proceeds"
+      ],
+      "fact_ids": [
+        "swiggy-gross-fresh",
+        "swiggy-fresh-expenses",
+        "swiggy-issuer-net"
+      ]
+    },
+    {
+      "ipo_id": "swiggy",
+      "locale": "en",
+      "topic": "offer_for_sale_proceeds",
+      "text": "Existing shareholders put ₹68,284.27 million worth of shares up for sale through the Offer for Sale. This amount was before each seller’s share of offer costs and applicable taxes. After those costs and taxes, the money went to the sellers. Swiggy received none of it. The final amount depended on share allotment.",
+      "review_status": "approved",
+      "source_passage_ids": [
+        "swiggy-ofs-proceeds"
+      ],
+      "fact_ids": [
+        "swiggy-ofs-amount",
+        "swiggy-ofs-shares"
+      ]
+    },
+    {
+      "ipo_id": "swiggy",
+      "locale": "en",
+      "topic": "deployment_schedule",
+      "text": "Swiggy’s IPO filing estimated ₹43,589.82 million in net proceeds after new-share issue costs. For FY2025 through FY2028, it proposed using up to ₹1,648.00 million to repay or pay off early Scootsy loans, ₹11,787.00 million for quick-commerce Dark Store expansion and lease or licence payments, ₹7,034.00 million for technology and cloud infrastructure, ₹11,153.00 million for marketing and promotion, and ₹11,967.82 million combined for acquisitions not yet identified and other company-wide purposes. The Dark Store total includes ₹7,554.00 million for setting up new stores and ₹4,233.00 million for leases or licences. These two amounts are already included in the Dark Store total. The year-by-year plan was an estimate.",
+      "review_status": "approved",
+      "source_passage_ids": [
+        "swiggy-allocation-scootsy-repayment",
+        "swiggy-allocation-dark-stores",
+        "swiggy-allocation-technology",
+        "swiggy-allocation-marketing",
+        "swiggy-allocation-acquisitions-and-gcp",
+        "swiggy-allocation-dark-store-setup",
+        "swiggy-allocation-dark-store-leases",
+        "swiggy-allocation-deployment-total",
+        "swiggy-scootsy-repayment-method"
+      ],
+      "fact_ids": [
+        "swiggy-scootsy-repayment-total",
+        "swiggy-dark-stores-total",
+        "swiggy-technology-total",
+        "swiggy-marketing-total",
+        "swiggy-acquisitions-and-gcp-total",
+        "swiggy-dark-store-setup-total",
+        "swiggy-dark-store-leases-total",
+        "swiggy-deployment-total-total"
+      ]
+    },
+    {
+      "ipo_id": "swiggy",
+      "locale": "en",
+      "topic": "deployment_conditions",
+      "text": "Swiggy said spending dates and amounts could shift with business or market conditions, regulation, Dark Store locations, vendor prices, Scootsy’s funding and loans, and acquisition opportunities. It could move extra funds between planned uses within the stated limits. Spending on acquisitions not yet identified and other company-wide purposes was capped at 25% of the money raised from new shares before costs for each use, and 35% combined. If a planned use needed more money, Swiggy could consider using funds generated in its business or borrowing more. These plans were estimates, not guarantees.",
+      "review_status": "approved",
+      "source_passage_ids": [
+        "swiggy-deployment-caps",
+        "swiggy-deployment-caveats",
+        "swiggy-deployment-surplus"
+      ],
+      "fact_ids": [
+        "swiggy-acquisitions-cap",
+        "swiggy-gcp-cap",
+        "swiggy-combined-cap"
+      ]
+    },
+    {
+      "ipo_id": "swiggy",
+      "locale": "en",
+      "topic": "consolidated_borrowings",
+      "text": "As of 30 September 2024, Swiggy and its subsidiaries reported ₹2,584.31 million in borrowings still outstanding and ₹5,334.79 million in lender-approved credit facilities. The facilities included both cash-based and non-cash facilities. These are historical figures from the 2024 IPO filing, not Swiggy’s current debt.",
+      "review_status": "approved",
+      "source_passage_ids": [
+        "swiggy-consolidated-borrowings"
+      ],
+      "fact_ids": [
+        "swiggy-consolidated-outstanding",
+        "swiggy-consolidated-sanctioned"
+      ]
+    },
+    {
+      "ipo_id": "swiggy",
+      "locale": "en",
+      "topic": "borrowings_breakdown",
+      "text": "As of 30 September 2024, Swiggy Limited’s company-level table showed ₹626.09 million in lender-approved facilities and ₹1.00 million in borrowings outstanding. Its subsidiaries showed ₹4,708.70 million in approved facilities and ₹2,583.31 million outstanding. Together, these figures match the group totals of ₹5,334.79 million in approved facilities and ₹2,584.31 million in borrowings outstanding.",
+      "review_status": "approved",
+      "source_passage_ids": [
+        "swiggy-borrowings-breakdown"
+      ],
+      "fact_ids": [
+        "swiggy-parent-sanctioned",
+        "swiggy-parent-outstanding",
+        "swiggy-subsidiaries-sanctioned",
+        "swiggy-subsidiaries-outstanding"
+      ]
+    },
+    {
+      "ipo_id": "swiggy",
+      "locale": "en",
+      "topic": "consolidation_eliminations",
+      "text": "The subsidiary borrowing table excludes ₹32,752.80 million in deposits that Scootsy and Supr received from Swiggy Limited. The group removes deposits between its own companies when it combines the accounts, so they are not included in the ₹2,584.31 million of group borrowings reported as of 30 September 2024.",
+      "review_status": "approved",
+      "source_passage_ids": [
+        "swiggy-intercorporate-deposits"
+      ],
+      "fact_ids": [
+        "swiggy-intercorporate-deposit-amount"
+      ]
+    },
+    {
+      "ipo_id": "swiggy",
+      "locale": "en",
+      "topic": "business_overview",
+      "text": "Swiggy’s November 2024 IPO filing described meal delivery and Instamart grocery and household-item delivery through its app. It also listed Dineout restaurant reservations, SteppinOut event bookings, Genie pickup and drop-off, and Swiggy Minis local shopping. This describes the business at the time of that filing.",
+      "review_status": "approved",
+      "source_passage_ids": [
+        "swiggy-business-overview"
+      ],
+      "fact_ids": [
+        "swiggy-business-description"
+      ]
+    },
+    {
+      "ipo_id": "swiggy",
+      "locale": "en",
+      "topic": "promoter_status",
+      "text": "The November 2024 filing said no person or group was identified as Swiggy’s promoter.",
+      "review_status": "approved",
+      "source_passage_ids": [
+        "swiggy-promoter-status"
+      ],
+      "fact_ids": [
+        "swiggy-promoter-disclosure"
+      ]
+    },
+    {
+      "ipo_id": "swiggy",
+      "locale": "en",
+      "topic": "profitability",
+      "text": "Swiggy said it had lost money every year since it was founded and that its operations used more cash than they brought in. It warned losses could continue if revenue did not grow enough or if Swiggy failed to manage expenses and cash flow.",
+      "review_status": "approved",
+      "source_passage_ids": [
+        "swiggy-risk-losses"
+      ],
+      "fact_ids": [
+        "swiggy-risk-disclosure-losses"
+      ]
+    },
+    {
+      "ipo_id": "swiggy",
+      "locale": "en",
+      "topic": "delivery_network",
+      "text": "Swiggy warned that it might struggle to find and keep delivery partners at a manageable cost. That could hurt how the business operates and its financial results.",
+      "review_status": "approved",
+      "source_passage_ids": [
+        "swiggy-risk-delivery-partners"
+      ],
+      "fact_ids": [
+        "swiggy-risk-disclosure-delivery-partners"
+      ]
+    },
+    {
+      "ipo_id": "swiggy",
+      "locale": "en",
+      "topic": "dark_store_operations",
+      "text": "Swiggy’s quick-commerce business depended partly on how many Dark Stores it had in each area, how large they were, and where they were located. If it could not run them cost-effectively, its operations and financial results could suffer.",
+      "review_status": "approved",
+      "source_passage_ids": [
+        "swiggy-risk-dark-store-costs"
+      ],
+      "fact_ids": [
+        "swiggy-risk-disclosure-dark-store-costs"
+      ]
+    },
+    {
+      "ipo_id": "swiggy",
+      "locale": "en",
+      "topic": "competition",
+      "text": "Swiggy warned that strong competition could hurt its business and finances if it could not compete effectively. Delivery partners, merchants, brands and nearly all restaurant partners could work with multiple platforms.",
+      "review_status": "approved",
+      "source_passage_ids": [
+        "swiggy-risk-competition"
+      ],
+      "fact_ids": [
+        "swiggy-risk-disclosure-competition"
+      ]
+    },
+    {
+      "ipo_id": "swiggy",
+      "locale": "en",
+      "topic": "deployment_risk",
+      "text": "Swiggy’s funding and spending plans were management estimates that no bank or financial institution had independently assessed. It warned that delays and cost overruns could hurt its operations and financial results.",
+      "review_status": "approved",
+      "source_passage_ids": [
+        "swiggy-risk-funding-estimates"
+      ],
+      "fact_ids": [
+        "swiggy-risk-disclosure-funding-estimates"
+      ]
+    },
+    {
+      "ipo_id": "swiggy",
+      "locale": "hi",
+      "topic": "overview",
+      "text": "नवंबर 2024 की फाइलिंग में Swiggy app से रेस्तरां का खाना और Instamart से किराना व घर का सामान पहुँचाने, और Dineout से टेबल बुक करने का ज़िक्र था। फाइलिंग में किसी व्यक्ति या समूह को Swiggy का प्रमोटर नहीं बताया गया था।\n\nकुल IPO ₹113,274.27 मिलियन का था। नए शेयर ₹44,990.00 मिलियन के थे। ₹1,400.18 मिलियन अनुमानित खर्च के बाद Swiggy को ₹43,589.82 मिलियन मिलने का अनुमान था। पुराने शेयरधारकों ने ₹68,284.27 मिलियन के शेयर बेचे। खर्च/टैक्स के बाद पैसा उन्हें मिला, Swiggy को नहीं। अंतिम allotment के बाद रकम बदल सकती थी।\n\nFY2025–FY2028 की अनुमानित योजना में Scootsy कर्ज़ चुकाने/पहले चुकाने के लिए ₹1,648.00 मिलियन तक, Dark Store विस्तार/लीज़-लाइसेंस के लिए ₹11,787.00 मिलियन, टेक/क्लाउड ₹7,034.00 मिलियन, मार्केटिंग ₹11,153.00 मिलियन, और किस कंपनी को खरीदना है यह तय न होने व सामान्य खर्च के लिए कुल ₹11,967.82 मिलियन थे। योजना बदल सकती थी।\n\n30 सितंबर 2024 को समूह का ₹2,584.31 मिलियन कर्ज़ बकाया था और कर्ज़दाताओं की ₹5,334.79 मिलियन की सुविधाएँ मंज़ूर थीं। जोखिमों में लगातार घाटा, कामकाज से जितनी नकदी आई, उससे ज़्यादा खर्च, डिलीवरी पार्टनर/Dark Store की लागत और प्रतिस्पर्धा शामिल थी।",
+      "review_status": "approved",
+      "source_passage_ids": [
+        "swiggy-business-overview",
+        "swiggy-promoter-status",
+        "swiggy-offer-size",
+        "swiggy-fresh-proceeds",
+        "swiggy-ofs-proceeds",
+        "swiggy-allocation-scootsy-repayment",
+        "swiggy-scootsy-repayment-method",
+        "swiggy-allocation-dark-stores",
+        "swiggy-allocation-technology",
+        "swiggy-allocation-marketing",
+        "swiggy-allocation-acquisitions-and-gcp",
+        "swiggy-deployment-caveats",
+        "swiggy-consolidated-borrowings",
+        "swiggy-risk-losses",
+        "swiggy-risk-delivery-partners",
+        "swiggy-risk-dark-store-costs",
+        "swiggy-risk-competition"
+      ],
+      "fact_ids": [
+        "swiggy-business-description",
+        "swiggy-promoter-disclosure",
+        "swiggy-offer-amount",
+        "swiggy-gross-fresh",
+        "swiggy-fresh-expenses",
+        "swiggy-issuer-net",
+        "swiggy-ofs-amount",
+        "swiggy-scootsy-repayment-total",
+        "swiggy-dark-stores-total",
+        "swiggy-technology-total",
+        "swiggy-marketing-total",
+        "swiggy-acquisitions-and-gcp-total",
+        "swiggy-consolidated-outstanding",
+        "swiggy-consolidated-sanctioned",
+        "swiggy-risk-disclosure-losses",
+        "swiggy-risk-disclosure-delivery-partners",
+        "swiggy-risk-disclosure-dark-store-costs",
+        "swiggy-risk-disclosure-competition"
+      ]
+    },
+    {
+      "ipo_id": "swiggy",
+      "locale": "hinglish",
+      "topic": "overview",
+      "text": "November 2024 ki filing mein Swiggy app se restaurant meal delivery, Instamart se grocery/household delivery aur Dineout table booking ka zikr tha. Filing mein kisi person ya group ko Swiggy ka promoter identify nahi kiya gaya tha.\n\nTotal IPO ₹113,274.27 million tha. Naye shares ₹44,990.00 million ke the. ₹1,400.18 million estimated cost ke baad Swiggy ko ₹43,589.82 million milne ka estimate tha. Existing shareholders ne ₹68,284.27 million ke shares beche. Costs/taxes ke baad paise unhe mile, Swiggy ko nahi. Allotment ke baad amount badal sakta tha.\n\nFY2025–FY2028 ke estimated plan mein Scootsy loan repay/prepay ke liye ₹1,648.00 million tak, Dark Store expansion/lease/licence ke liye ₹11,787.00 million, tech/cloud ₹7,034.00 million, marketing ₹11,153.00 million, aur jin companies ko kharidna tha unke naam tay nahi the aur general company needs ke liye kul ₹11,967.82 million the. Plan badal sakta tha.\n\n30 September 2024 ko group ka ₹2,584.31 million loan baaki tha aur lenders ki ₹5,334.79 million ki facilities approved thi. Risks mein lagataar loss, operations se jitna cash aaya, usse zyada kharch, delivery-partner/Dark Store costs aur competition shamil the.",
+      "review_status": "approved",
+      "source_passage_ids": [
+        "swiggy-business-overview",
+        "swiggy-promoter-status",
+        "swiggy-offer-size",
+        "swiggy-fresh-proceeds",
+        "swiggy-ofs-proceeds",
+        "swiggy-allocation-scootsy-repayment",
+        "swiggy-scootsy-repayment-method",
+        "swiggy-allocation-dark-stores",
+        "swiggy-allocation-technology",
+        "swiggy-allocation-marketing",
+        "swiggy-allocation-acquisitions-and-gcp",
+        "swiggy-deployment-caveats",
+        "swiggy-consolidated-borrowings",
+        "swiggy-risk-losses",
+        "swiggy-risk-delivery-partners",
+        "swiggy-risk-dark-store-costs",
+        "swiggy-risk-competition"
+      ],
+      "fact_ids": [
+        "swiggy-business-description",
+        "swiggy-promoter-disclosure",
+        "swiggy-offer-amount",
+        "swiggy-gross-fresh",
+        "swiggy-fresh-expenses",
+        "swiggy-issuer-net",
+        "swiggy-ofs-amount",
+        "swiggy-scootsy-repayment-total",
+        "swiggy-dark-stores-total",
+        "swiggy-technology-total",
+        "swiggy-marketing-total",
+        "swiggy-acquisitions-and-gcp-total",
+        "swiggy-consolidated-outstanding",
+        "swiggy-consolidated-sanctioned",
+        "swiggy-risk-disclosure-losses",
+        "swiggy-risk-disclosure-delivery-partners",
+        "swiggy-risk-disclosure-dark-store-costs",
+        "swiggy-risk-disclosure-competition"
+      ]
+    },
+    {
+      "ipo_id": "swiggy",
+      "locale": "hi",
+      "topic": "offer_structure",
+      "text": "2024 के IPO में Swiggy का ऑफर मूल्य ₹390 प्रति शेयर था। कुल ऑफर ₹113,274.27 मिलियन का था। इसमें ₹44,990.00 मिलियन के नए शेयर और मौजूदा शेयरधारकों के ₹68,284.27 मिलियन के शेयर शामिल थे। कर्मचारियों के लिए ₹273.75 मिलियन अलग रखे गए थे। इसे घटाने के बाद नेट ऑफर ₹113,000.52 मिलियन था। अंतिम allotment के बाद रकम बदल सकती थी। पात्र कर्मचारियों को हर शेयर पर ₹25 की छूट थी।",
+      "review_status": "approved",
+      "source_passage_ids": [
+        "swiggy-offer-size",
+        "swiggy-offer-price",
+        "swiggy-net-offer"
+      ],
+      "fact_ids": [
+        "swiggy-offer-amount",
+        "swiggy-gross-fresh",
+        "swiggy-ofs-amount",
+        "swiggy-offer-price-amount",
+        "swiggy-employee-discount",
+        "swiggy-net-offer-amount",
+        "swiggy-employee-reservation-amount"
+      ]
+    },
+    {
+      "ipo_id": "swiggy",
+      "locale": "hinglish",
+      "topic": "offer_structure",
+      "text": "2024 IPO mein Swiggy ka offer price ₹390 per share tha. Total offer ₹113,274.27 million ka tha. Ismein ₹44,990.00 million ke naye shares aur existing shareholders ke ₹68,284.27 million ke shares the. Employees ke liye ₹273.75 million alag rakhe gaye the. Ise ghataane ke baad Net Offer ₹113,000.52 million tha. Final allotment ke baad amount badal sakta tha. Eligible employees ko har share par ₹25 ka discount tha.",
+      "review_status": "approved",
+      "source_passage_ids": [
+        "swiggy-offer-size",
+        "swiggy-offer-price",
+        "swiggy-net-offer"
+      ],
+      "fact_ids": [
+        "swiggy-offer-amount",
+        "swiggy-gross-fresh",
+        "swiggy-ofs-amount",
+        "swiggy-offer-price-amount",
+        "swiggy-employee-discount",
+        "swiggy-net-offer-amount",
+        "swiggy-employee-reservation-amount"
+      ]
+    },
+    {
+      "ipo_id": "swiggy",
+      "locale": "hi",
+      "topic": "issuer_proceeds",
+      "text": "2024 के IPO में नए शेयरों से खर्च घटाने से पहले ₹44,990.00 मिलियन मिलने का अनुमान था। शेयर बेचने का खर्च ₹1,400.18 मिलियन अनुमानित था। इसे घटाने के बाद Swiggy को ₹43,589.82 मिलियन मिलने का अनुमान था। ये 2024 ऑफर के पुराने अनुमान हैं। इसमें Offer for Sale की रकम शामिल नहीं थी।",
+      "review_status": "approved",
+      "source_passage_ids": [
+        "swiggy-fresh-proceeds",
+        "swiggy-ofs-proceeds"
+      ],
+      "fact_ids": [
+        "swiggy-gross-fresh",
+        "swiggy-fresh-expenses",
+        "swiggy-issuer-net"
+      ]
+    },
+    {
+      "ipo_id": "swiggy",
+      "locale": "hinglish",
+      "topic": "issuer_proceeds",
+      "text": "2024 IPO mein naye shares se costs ghataane se pehle ₹44,990.00 million milne ka estimate tha. Shares bechne ka kharcha ₹1,400.18 million estimated tha. Ise ghataane ke baad Swiggy ko ₹43,589.82 million milne ka estimate tha. Ye 2024 offer ke historical estimates hain. Ismein Offer for Sale ki rakam shamil nahi thi.",
+      "review_status": "approved",
+      "source_passage_ids": [
+        "swiggy-fresh-proceeds",
+        "swiggy-ofs-proceeds"
+      ],
+      "fact_ids": [
+        "swiggy-gross-fresh",
+        "swiggy-fresh-expenses",
+        "swiggy-issuer-net"
+      ]
+    },
+    {
+      "ipo_id": "swiggy",
+      "locale": "hi",
+      "topic": "offer_for_sale_proceeds",
+      "text": "Offer for Sale में मौजूदा शेयरधारकों ने 175,087,863 शेयर ₹68,284.27 मिलियन में बिक्री के लिए रखे थे। अंतिम allotment के बाद रकम बदल सकती थी। खर्च और लागू टैक्स के बाद हर विक्रेता को अपने हिस्से का पैसा मिला। इस बिक्री से Swiggy को कोई पैसा नहीं मिला।",
+      "review_status": "approved",
+      "source_passage_ids": [
+        "swiggy-ofs-proceeds"
+      ],
+      "fact_ids": [
+        "swiggy-ofs-shares",
+        "swiggy-ofs-amount"
+      ]
+    },
+    {
+      "ipo_id": "swiggy",
+      "locale": "hinglish",
+      "topic": "offer_for_sale_proceeds",
+      "text": "Offer for Sale mein existing shareholders ne 175,087,863 shares ₹68,284.27 million mein sale ke liye rakhe the. Final allotment ke baad amount badal sakta tha. Kharch aur applicable tax ke baad har seller ko apne hisse ke paise mile. Is sale se Swiggy ko paise nahi mile.",
+      "review_status": "approved",
+      "source_passage_ids": [
+        "swiggy-ofs-proceeds"
+      ],
+      "fact_ids": [
+        "swiggy-ofs-shares",
+        "swiggy-ofs-amount"
+      ]
+    },
+    {
+      "ipo_id": "swiggy",
+      "locale": "hi",
+      "topic": "deployment_schedule",
+      "text": "Swiggy ने 2024 के IPO में नए शेयरों से खर्च के बाद मिलने वाले अनुमानित ₹43,589.82 मिलियन को FY2028 तक इस्तेमाल करने की योजना दी थी। सभी रकम ₹ मिलियन में हैं। Scootsy का कर्ज चुकाने या पहले चुकाने के लिए ₹1,648.00 तक। Dark Stores बढ़ाने और लीज़ या लाइसेंस के लिए ₹11,787.00। इसमें ₹7,554.00 नए स्टोर लगाने और ₹4,233.00 लीज़ या लाइसेंस के लिए थे। ये दोनों रकम ₹11,787.00 में शामिल थीं, इन्हें अलग से दोबारा नहीं जोड़ना था। टेक्नोलॉजी और क्लाउड के लिए ₹7,034.00, मार्केटिंग के लिए ₹11,153.00, और जिन कंपनियों को खरीदना था उनके नाम तय नहीं थे व दूसरे सामान्य कामों के लिए कुल ₹11,967.82 थे। सालाना खर्च अनुमान था: FY2025 में ₹3,966.54, FY2026 में ₹18,149.18, FY2027 में ₹11,861.63 और FY2028 में ₹9,612.47।",
+      "review_status": "approved",
+      "source_passage_ids": [
+        "swiggy-allocation-scootsy-repayment",
+        "swiggy-scootsy-repayment-method",
+        "swiggy-allocation-dark-stores",
+        "swiggy-allocation-technology",
+        "swiggy-allocation-marketing",
+        "swiggy-allocation-acquisitions-and-gcp",
+        "swiggy-allocation-deployment-total",
+        "swiggy-allocation-dark-store-setup",
+        "swiggy-allocation-dark-store-leases"
+      ],
+      "fact_ids": [
+        "swiggy-scootsy-repayment-total",
+        "swiggy-dark-stores-total",
+        "swiggy-technology-total",
+        "swiggy-marketing-total",
+        "swiggy-acquisitions-and-gcp-total",
+        "swiggy-deployment-total-total",
+        "swiggy-deployment-total-fy2025",
+        "swiggy-deployment-total-fy2026",
+        "swiggy-deployment-total-fy2027",
+        "swiggy-deployment-total-fy2028",
+        "swiggy-dark-store-setup-total",
+        "swiggy-dark-store-leases-total"
+      ]
+    },
+    {
+      "ipo_id": "swiggy",
+      "locale": "hinglish",
+      "topic": "deployment_schedule",
+      "text": "2024 IPO mein naye shares ke kharche ke baad milne wale estimated ₹43,589.82 million ko FY2028 tak use karne ka plan tha. Sabhi rakamein ₹ million mein hain. Scootsy ka loan chukaane ya jaldi chukaane ke liye ₹1,648.00 tak. Dark Stores badhaane aur lease ya licence ke liye ₹11,787.00. Ismein ₹7,554.00 naye stores set up karne aur ₹4,233.00 lease ya licence ke liye the. Ye dono rakamein ₹11,787.00 mein shamil thi, inhe alag se dobara nahi jodna tha. Technology aur cloud ke liye ₹7,034.00, marketing ke liye ₹11,153.00, aur jin companies ko kharidna tha unke naam tay nahi the aur doosri general company needs ke liye kul ₹11,967.82 the. Yearly spending estimate tha: FY2025 mein ₹3,966.54, FY2026 mein ₹18,149.18, FY2027 mein ₹11,861.63 aur FY2028 mein ₹9,612.47.",
+      "review_status": "approved",
+      "source_passage_ids": [
+        "swiggy-allocation-scootsy-repayment",
+        "swiggy-scootsy-repayment-method",
+        "swiggy-allocation-dark-stores",
+        "swiggy-allocation-technology",
+        "swiggy-allocation-marketing",
+        "swiggy-allocation-acquisitions-and-gcp",
+        "swiggy-allocation-deployment-total",
+        "swiggy-allocation-dark-store-setup",
+        "swiggy-allocation-dark-store-leases"
+      ],
+      "fact_ids": [
+        "swiggy-scootsy-repayment-total",
+        "swiggy-dark-stores-total",
+        "swiggy-technology-total",
+        "swiggy-marketing-total",
+        "swiggy-acquisitions-and-gcp-total",
+        "swiggy-deployment-total-total",
+        "swiggy-deployment-total-fy2025",
+        "swiggy-deployment-total-fy2026",
+        "swiggy-deployment-total-fy2027",
+        "swiggy-deployment-total-fy2028",
+        "swiggy-dark-store-setup-total",
+        "swiggy-dark-store-leases-total"
+      ]
+    },
+    {
+      "ipo_id": "swiggy",
+      "locale": "hi",
+      "topic": "deployment_conditions",
+      "text": "खर्च का समय और रकम कारोबार व बाज़ार के हालात, नियमों, Dark Store की जगहों, सप्लायर की कीमतों, Scootsy की फंडिंग और खरीद के मौकों के साथ बदल सकते थे। जिन कंपनियों को खरीदना था उनके नाम तय नहीं थे, और दूसरे सामान्य कंपनी खर्च पर, नए शेयरों से खर्च घटाने से पहले जुटी रकम की 25% तक सीमा थी। दोनों मदों पर मिलाकर सीमा 35% थी। बची रकम इन कामों के बीच बाँटी जा सकती थी, इन्हीं सीमाओं के अंदर। किसी काम के लिए रकम कम पड़ती, तो Swiggy अपने कारोबार से आई कमाई या नया कर्ज़ लेने पर विचार कर सकती थी। ये अनुमान थे, पक्का वादा नहीं।",
+      "review_status": "approved",
+      "source_passage_ids": [
+        "swiggy-deployment-caps",
+        "swiggy-deployment-caveats",
+        "swiggy-deployment-surplus"
+      ],
+      "fact_ids": [
+        "swiggy-acquisitions-cap",
+        "swiggy-gcp-cap",
+        "swiggy-combined-cap"
+      ]
+    },
+    {
+      "ipo_id": "swiggy",
+      "locale": "hinglish",
+      "topic": "deployment_conditions",
+      "text": "Kharch ka time aur amount business ya market ke haal, rules, Dark Store ki locations, vendor prices, Scootsy ki funding aur kharid ke maukon ke saath badal sakte the. Jin companies ko kharidna tha unke naam tay nahi the, aur doosri general company needs par, naye shares se costs ghataane se pehle mili rakam ka 25% tak kharch kar sakte the. Dono uses ko mila kar limit 35% thi. Bache paise in kaamon ke beech baante ja sakte the, in limits ke andar. Kisi use ke liye rakam kam padti, to Swiggy business se aayi kamai ya naya loan lene par soch sakti thi. Ye estimates the, pakka waada nahi.",
+      "review_status": "approved",
+      "source_passage_ids": [
+        "swiggy-deployment-caps",
+        "swiggy-deployment-caveats",
+        "swiggy-deployment-surplus"
+      ],
+      "fact_ids": [
+        "swiggy-acquisitions-cap",
+        "swiggy-gcp-cap",
+        "swiggy-combined-cap"
+      ]
+    },
+    {
+      "ipo_id": "swiggy",
+      "locale": "hi",
+      "topic": "consolidated_borrowings",
+      "text": "30 सितंबर 2024 को Swiggy समूह का ₹2,584.31 मिलियन कर्ज़ बकाया था। कर्ज़दाताओं ने कुल ₹5,334.79 मिलियन की सुविधाएँ मंज़ूर की थीं। इनमें नकद और बिना नकद वाली सुविधाएँ शामिल थीं। समूह की कंपनियों के बीच के ₹32,752.80 मिलियन जमा बकाया कर्ज़ में नहीं गिने गए। ये 2024 के IPO दस्तावेज़ के पुराने आंकड़े हैं, आज के कर्ज़ का हाल नहीं।",
+      "review_status": "approved",
+      "source_passage_ids": [
+        "swiggy-consolidated-borrowings",
+        "swiggy-intercorporate-deposits"
+      ],
+      "fact_ids": [
+        "swiggy-consolidated-outstanding",
+        "swiggy-consolidated-sanctioned",
+        "swiggy-intercorporate-deposit-amount"
+      ]
+    },
+    {
+      "ipo_id": "swiggy",
+      "locale": "hinglish",
+      "topic": "consolidated_borrowings",
+      "text": "30 September 2024 ko Swiggy group ka ₹2,584.31 million loan baaki tha. Lenders ne kul ₹5,334.79 million ki facilities approve ki thi. Inmein cash aur non-cash facilities shamil thi. Group companies ke beech ke ₹32,752.80 million deposits outstanding loan mein nahi gine gaye. Ye 2024 IPO filing ke historical figures hain, aaj ke loan ka update nahi.",
+      "review_status": "approved",
+      "source_passage_ids": [
+        "swiggy-consolidated-borrowings",
+        "swiggy-intercorporate-deposits"
+      ],
+      "fact_ids": [
+        "swiggy-consolidated-outstanding",
+        "swiggy-consolidated-sanctioned",
+        "swiggy-intercorporate-deposit-amount"
+      ]
+    },
+    {
+      "ipo_id": "swiggy",
+      "locale": "hi",
+      "topic": "borrowings_breakdown",
+      "text": "30 सितंबर 2024 को Swiggy Limited के लिए ₹626.09 मिलियन की सुविधाएँ मंज़ूर थीं और ₹1.00 मिलियन कर्ज़ बकाया था। सहायक कंपनियों के लिए ₹4,708.70 मिलियन की सुविधाएँ मंज़ूर थीं और ₹2,583.31 मिलियन कर्ज़ बकाया था। इनमें टर्म लोन के ₹2,993.00 मिलियन मंज़ूर और ₹2,238.11 मिलियन बकाया थे। रोज़ के खर्चों के लिए सुविधा और बैंक गारंटी में ₹1,715.70 मिलियन मंज़ूर और ₹345.20 मिलियन बकाया थे। दोनों हिस्से मिलाकर समूह की मंज़ूर सुविधाएँ ₹5,334.79 मिलियन और बकाया कर्ज़ ₹2,584.31 मिलियन था। मंज़ूर सुविधाओं में नकद और बिना नकद वाली रकम शामिल थी। सहायक कंपनियों के आंकड़ों में समूह के भीतर के ₹32,752.80 मिलियन जमा शामिल नहीं थे।",
+      "review_status": "approved",
+      "source_passage_ids": [
+        "swiggy-borrowings-breakdown",
+        "swiggy-consolidated-borrowings",
+        "swiggy-intercorporate-deposits"
+      ],
+      "fact_ids": [
+        "swiggy-parent-outstanding",
+        "swiggy-parent-sanctioned",
+        "swiggy-subsidiaries-outstanding",
+        "swiggy-subsidiaries-sanctioned",
+        "swiggy-subsidiary-term-loans-outstanding",
+        "swiggy-subsidiary-term-loans-sanctioned",
+        "swiggy-subsidiary-working-capital-outstanding",
+        "swiggy-subsidiary-working-capital-sanctioned",
+        "swiggy-intercorporate-deposit-amount"
+      ]
+    },
+    {
+      "ipo_id": "swiggy",
+      "locale": "hinglish",
+      "topic": "borrowings_breakdown",
+      "text": "30 September 2024 ko Swiggy Limited ke liye ₹626.09 million ki facilities approve thi aur ₹1.00 million loan baaki tha. Subsidiaries ke liye ₹4,708.70 million ki facilities approve thi aur ₹2,583.31 million loan baaki tha. Inmein term loans ke ₹2,993.00 million approve aur ₹2,238.11 million outstanding the. Roz ke kharch ke liye facility aur bank guarantee mein ₹1,715.70 million approve aur ₹345.20 million outstanding the. Dono hisse mila kar group ki approved facilities ₹5,334.79 million aur outstanding loan ₹2,584.31 million tha. Approved facilities mein cash aur non-cash support shamil tha. Subsidiaries ke figures mein group ke andar ke ₹32,752.80 million deposits shamil nahi the.",
+      "review_status": "approved",
+      "source_passage_ids": [
+        "swiggy-borrowings-breakdown",
+        "swiggy-consolidated-borrowings",
+        "swiggy-intercorporate-deposits"
+      ],
+      "fact_ids": [
+        "swiggy-parent-outstanding",
+        "swiggy-parent-sanctioned",
+        "swiggy-subsidiaries-outstanding",
+        "swiggy-subsidiaries-sanctioned",
+        "swiggy-subsidiary-term-loans-outstanding",
+        "swiggy-subsidiary-term-loans-sanctioned",
+        "swiggy-subsidiary-working-capital-outstanding",
+        "swiggy-subsidiary-working-capital-sanctioned",
+        "swiggy-intercorporate-deposit-amount"
+      ]
+    },
+    {
+      "ipo_id": "swiggy",
+      "locale": "hi",
+      "topic": "consolidation_eliminations",
+      "text": "30 सितंबर 2024 की उधारी तालिका के मुताबिक, Swiggy Limited ने सहायक कंपनियों Scootsy और Supr को ₹32,752.80 मिलियन जमा दिए थे। पूरे समूह का हिसाब बनाते समय कंपनियों के बीच की यह रकम हटा दी गई थी। इसलिए यह ₹2,584.31 मिलियन के समूह कर्ज़ में शामिल नहीं थी।",
+      "review_status": "approved",
+      "source_passage_ids": [
+        "swiggy-intercorporate-deposits",
+        "swiggy-consolidated-borrowings"
+      ],
+      "fact_ids": [
+        "swiggy-intercorporate-deposit-amount",
+        "swiggy-consolidated-outstanding"
+      ]
+    },
+    {
+      "ipo_id": "swiggy",
+      "locale": "hinglish",
+      "topic": "consolidation_eliminations",
+      "text": "30 September 2024 ki borrowing table ke mutabik, Swiggy Limited ne subsidiaries Scootsy aur Supr ko ₹32,752.80 million deposits diye the. Group ka ek saath hisaab banaate waqt companies ke beech ki ye rakam hata di gayi thi. Isliye ye group ke ₹2,584.31 million loan mein shamil nahi thi.",
+      "review_status": "approved",
+      "source_passage_ids": [
+        "swiggy-intercorporate-deposits",
+        "swiggy-consolidated-borrowings"
+      ],
+      "fact_ids": [
+        "swiggy-intercorporate-deposit-amount",
+        "swiggy-consolidated-outstanding"
+      ]
+    },
+    {
+      "ipo_id": "swiggy",
+      "locale": "hi",
+      "topic": "business_overview",
+      "text": "नवंबर 2024 के IPO दस्तावेज़ में Swiggy के ऐप से डिलीवरी पार्टनरों के ज़रिए रेस्तरां का खाना और Instamart से किराना व घर का सामान पहुँचाने की बात थी। इसमें Dineout से रेस्तरां बुकिंग, SteppinOut से इवेंट बुकिंग, Genie से सामान लेने-पहुँचाने और Swiggy Minis से आसपास की खरीदारी का भी ज़िक्र था। यह उस समय की जानकारी है।",
+      "review_status": "approved",
+      "source_passage_ids": [
+        "swiggy-business-overview"
+      ],
+      "fact_ids": [
+        "swiggy-business-description"
+      ]
+    },
+    {
+      "ipo_id": "swiggy",
+      "locale": "hinglish",
+      "topic": "business_overview",
+      "text": "November 2024 ke IPO filing mein Swiggy app se delivery partners ke zariye restaurant food aur Instamart se grocery aur ghar ka samaan pahunchane ki baat thi. Dineout se restaurant booking, SteppinOut se event booking, Genie se pickup aur drop, aur Swiggy Minis se nearby shopping ka bhi zikr tha. Ye us waqt ki information hai.",
+      "review_status": "approved",
+      "source_passage_ids": [
+        "swiggy-business-overview"
+      ],
+      "fact_ids": [
+        "swiggy-business-description"
+      ]
+    },
+    {
+      "ipo_id": "swiggy",
+      "locale": "hi",
+      "topic": "promoter_status",
+      "text": "2024 की फाइलिंग में किसी व्यक्ति या समूह को Swiggy का प्रमोटर नहीं बताया गया था।",
+      "review_status": "approved",
+      "source_passage_ids": [
+        "swiggy-promoter-status"
+      ],
+      "fact_ids": [
+        "swiggy-promoter-disclosure"
+      ]
+    },
+    {
+      "ipo_id": "swiggy",
+      "locale": "hinglish",
+      "topic": "promoter_status",
+      "text": "November 2024 ki filing mein kisi person ya group ko Swiggy ka promoter identify nahi kiya gaya tha.",
+      "review_status": "approved",
+      "source_passage_ids": [
+        "swiggy-promoter-status"
+      ],
+      "fact_ids": [
+        "swiggy-promoter-disclosure"
+      ]
+    },
+    {
+      "ipo_id": "swiggy",
+      "locale": "hi",
+      "topic": "profitability",
+      "text": "प्रॉस्पेक्टस के मुताबिक, कंपनी शुरू होने के बाद से Swiggy को हर साल घाटा हुआ था। कामकाज से जितनी नकदी आई, उससे ज़्यादा खर्च हुई। कमाई पर्याप्त न बढ़ी या खर्च और नकदी संभालना मुश्किल हुआ, तो घाटा जारी रह सकता था।",
+      "review_status": "approved",
+      "source_passage_ids": [
+        "swiggy-risk-losses"
+      ],
+      "fact_ids": [
+        "swiggy-risk-disclosure-losses"
+      ]
+    },
+    {
+      "ipo_id": "swiggy",
+      "locale": "hinglish",
+      "topic": "profitability",
+      "text": "Prospectus ke mutabik, company shuru hone ke baad se Swiggy ko har saal loss hua tha. Operations se jitni cash aayi, usse zyada kharch hui. Revenue kaafi na badha ya expenses aur cash flow sambhaalna mushkil hua, to loss jaari reh sakta tha.",
+      "review_status": "approved",
+      "source_passage_ids": [
+        "swiggy-risk-losses"
+      ],
+      "fact_ids": [
+        "swiggy-risk-disclosure-losses"
+      ]
+    },
+    {
+      "ipo_id": "swiggy",
+      "locale": "hi",
+      "topic": "delivery_network",
+      "text": "Swiggy ने कहा कि सही लागत पर नए डिलीवरी पार्टनर जोड़ना और मौजूदा पार्टनरों को बनाए रखना ज़रूरी था। इसमें दिक्कत से कामकाज और वित्तीय नतीजों पर असर पड़ सकता था।",
+      "review_status": "approved",
+      "source_passage_ids": [
+        "swiggy-risk-delivery-partners"
+      ],
+      "fact_ids": [
+        "swiggy-risk-disclosure-delivery-partners"
+      ]
+    },
+    {
+      "ipo_id": "swiggy",
+      "locale": "hinglish",
+      "topic": "delivery_network",
+      "text": "Swiggy ne kaha ki sahi cost par naye delivery partners jodna aur existing partners ko banaye rakhna zaroori tha. Ismein dikkat se operations aur financial results par asar pad sakta tha.",
+      "review_status": "approved",
+      "source_passage_ids": [
+        "swiggy-risk-delivery-partners"
+      ],
+      "fact_ids": [
+        "swiggy-risk-disclosure-delivery-partners"
+      ]
+    },
+    {
+      "ipo_id": "swiggy",
+      "locale": "hi",
+      "topic": "dark_store_operations",
+      "text": "Quick Commerce का कारोबार कुछ हद तक Dark Stores के आकार, जगह और किसी इलाके में उनकी संख्या पर निर्भर था। इन्हें सही लागत पर चलाने में दिक्कत से कामकाज और वित्तीय नतीजों पर असर पड़ सकता था।",
+      "review_status": "approved",
+      "source_passage_ids": [
+        "swiggy-risk-dark-store-costs"
+      ],
+      "fact_ids": [
+        "swiggy-risk-disclosure-dark-store-costs"
+      ]
+    },
+    {
+      "ipo_id": "swiggy",
+      "locale": "hinglish",
+      "topic": "dark_store_operations",
+      "text": "Quick Commerce business kuch had tak Dark Stores ke size, location aur ek area mein unki sankhya par depend tha. Inhe sahi cost par chalaane mein dikkat se operations aur financial results par asar pad sakta tha.",
+      "review_status": "approved",
+      "source_passage_ids": [
+        "swiggy-risk-dark-store-costs"
+      ],
+      "fact_ids": [
+        "swiggy-risk-disclosure-dark-store-costs"
+      ]
+    },
+    {
+      "ipo_id": "swiggy",
+      "locale": "hi",
+      "topic": "competition",
+      "text": "प्रॉस्पेक्टस ने कड़ी प्रतिस्पर्धा को जोखिम बताया। डिलीवरी, मर्चेंट और ब्रांड पार्टनर, साथ ही लगभग सभी रेस्तरां पार्टनर, दूसरे प्लेटफ़ॉर्म भी इस्तेमाल कर सकते थे। Swiggy ठीक से मुकाबला न कर पाई, तो उसके कारोबार और पैसों पर असर पड़ सकता था।",
+      "review_status": "approved",
+      "source_passage_ids": [
+        "swiggy-risk-competition"
+      ],
+      "fact_ids": [
+        "swiggy-risk-disclosure-competition"
+      ]
+    },
+    {
+      "ipo_id": "swiggy",
+      "locale": "hinglish",
+      "topic": "competition",
+      "text": "Prospectus ne tough competition ko risk bataya. Delivery, merchant aur brand partners, aur lagbhag sabhi restaurant partners, doosre platforms bhi use kar sakte the. Swiggy achchhi tarah compete na kar paayi, to business aur finances par asar pad sakta tha.",
+      "review_status": "approved",
+      "source_passage_ids": [
+        "swiggy-risk-competition"
+      ],
+      "fact_ids": [
+        "swiggy-risk-disclosure-competition"
+      ]
+    },
+    {
+      "ipo_id": "swiggy",
+      "locale": "hi",
+      "topic": "deployment_risk",
+      "text": "IPO की रकम कहाँ और कब खर्च होगी, यह प्रबंधन के अनुमान पर आधारित था। किसी बैंक या वित्तीय संस्था ने इन योजनाओं की स्वतंत्र रूप से जाँच नहीं की थी। देरी या खर्च बढ़ने से Swiggy के कामकाज और वित्तीय नतीजों पर असर पड़ सकता था।",
+      "review_status": "approved",
+      "source_passage_ids": [
+        "swiggy-risk-funding-estimates",
+        "swiggy-deployment-caveats"
+      ],
+      "fact_ids": [
+        "swiggy-risk-disclosure-funding-estimates"
+      ]
+    },
+    {
+      "ipo_id": "swiggy",
+      "locale": "hinglish",
+      "topic": "deployment_risk",
+      "text": "IPO ki rakam kahan aur kab kharch hogi, ye management ke estimates the. Kisi bank ya financial institution ne in plans ko alag se check nahi kiya tha. Deri ya kharcha badhne se Swiggy ke operations aur financial results par asar pad sakta tha.",
+      "review_status": "approved",
+      "source_passage_ids": [
+        "swiggy-risk-funding-estimates",
+        "swiggy-deployment-caveats"
+      ],
+      "fact_ids": [
+        "swiggy-risk-disclosure-funding-estimates"
+      ]
+    }
+  ],
+  "terms": [
+    {
+      "id": "fresh-issue",
+      "locale": "en",
+      "label": "Fresh issue",
+      "definition": "New equity shares issued by the company as part of the IPO. The issuer receives the proceeds and pays issue expenses.",
+      "example": "Swiggy disclosed gross fresh issue proceeds of ₹44,990.00 million.",
+      "review_status": "approved",
+      "source_passage_ids": [
+        "swiggy-offer-size",
+        "swiggy-fresh-proceeds"
+      ]
+    },
+    {
+      "id": "fresh-issue",
+      "locale": "hi",
+      "label": "नए शेयरों का निर्गम",
+      "definition": "आईपीओ में कंपनी नए इक्विटी शेयर जारी करती है। इससे कंपनी को राशि मिलती है, जिसमें से निर्गम खर्च घटता है।",
+      "example": "स्विगी ने नए शेयरों के निर्गम की सकल राशि ₹44,990.00 मिलियन बताई।",
+      "review_status": "draft",
+      "source_passage_ids": [
+        "swiggy-offer-size",
+        "swiggy-fresh-proceeds"
+      ]
+    },
+    {
+      "id": "fresh-issue",
+      "locale": "hinglish",
+      "label": "Fresh issue",
+      "definition": "IPO mein company naye equity shares issue karti hai. Rakam company ko milti hai aur issue ka kharcha usmein se katta hai.",
+      "example": "Swiggy ne fresh issue ki gross rakam ₹44,990.00 million batayi.",
+      "review_status": "draft",
+      "source_passage_ids": [
+        "swiggy-offer-size",
+        "swiggy-fresh-proceeds"
+      ]
+    },
+    {
+      "id": "offer-for-sale",
+      "locale": "en",
+      "label": "Offer for Sale (OFS)",
+      "definition": "A sale of existing shares by selling shareholders. Each seller receives its share of the proceeds after applicable offer expenses and taxes.",
+      "example": "Swiggy's filing put the OFS at ₹68,284.27 million, subject to finalisation of the Basis of Allotment.",
+      "review_status": "approved",
+      "source_passage_ids": [
+        "swiggy-ofs-proceeds"
+      ]
+    },
+    {
+      "id": "offer-for-sale",
+      "locale": "hi",
+      "label": "ऑफर फॉर सेल (OFS)",
+      "definition": "इसमें शेयरधारक अपने मौजूदा शेयर बेचते हैं। संबंधित ऑफर खर्च और कर घटने के बाद बिक्री की राशि उन्हें मिलती है।",
+      "example": "स्विगी के प्रॉस्पेक्टस में OFS ₹68,284.27 मिलियन का था, जो आवंटन का आधार अंतिम रूप से तय होने के अधीन था।",
+      "review_status": "draft",
+      "source_passage_ids": [
+        "swiggy-ofs-proceeds"
+      ]
+    },
+    {
+      "id": "offer-for-sale",
+      "locale": "hinglish",
+      "label": "Offer for Sale (OFS)",
+      "definition": "Existing shareholders apne shares bechte hain. Rakam unhe offer kharcha aur lagu tax ghataane ke baad milti hai.",
+      "example": "Swiggy ki filing mein OFS ₹68,284.27 million ka tha, jo Basis of Allotment final hone par nirbhar tha.",
+      "review_status": "draft",
+      "source_passage_ids": [
+        "swiggy-ofs-proceeds"
+      ]
+    },
+    {
+      "id": "net-proceeds",
+      "locale": "en",
+      "label": "Issuer net proceeds",
+      "definition": "For this prospectus, gross fresh issue proceeds after deducting fresh issue expenses.",
+      "example": "Swiggy estimated ₹43,589.82 million in issuer net proceeds.",
+      "review_status": "approved",
+      "source_passage_ids": [
+        "swiggy-fresh-proceeds"
+      ]
+    },
+    {
+      "id": "net-proceeds",
+      "locale": "hi",
+      "label": "कंपनी की शुद्ध प्राप्ति",
+      "definition": "इस प्रॉस्पेक्टस में नए शेयरों के निर्गम की सकल राशि में से उसी निर्गम के खर्च घटाने के बाद बची राशि।",
+      "example": "स्विगी की अनुमानित शुद्ध प्राप्ति ₹43,589.82 मिलियन थी।",
+      "review_status": "draft",
+      "source_passage_ids": [
+        "swiggy-fresh-proceeds"
+      ]
+    },
+    {
+      "id": "net-proceeds",
+      "locale": "hinglish",
+      "label": "Issuer net proceeds",
+      "definition": "Is prospectus mein fresh issue ki gross rakam se uske issue expenses ghataane ke baad bachi rakam.",
+      "example": "Swiggy ko issue se milne wali estimated net rakam ₹43,589.82 million thi.",
+      "review_status": "draft",
+      "source_passage_ids": [
+        "swiggy-fresh-proceeds"
+      ]
+    },
+    {
+      "id": "net-offer",
+      "locale": "en",
+      "label": "Net Offer",
+      "definition": "The part of this IPO offer after excluding the employee reservation portion.",
+      "example": "Swiggy's Net Offer totalled ₹113,000.52 million, subject to finalisation of the Basis of Allotment.",
+      "review_status": "approved",
+      "source_passage_ids": [
+        "swiggy-net-offer"
+      ]
+    },
+    {
+      "id": "net-offer",
+      "locale": "hi",
+      "label": "नेट ऑफर",
+      "definition": "इस आईपीओ में कर्मचारियों के लिए आरक्षित हिस्सा निकालने के बाद बचा ऑफर।",
+      "example": "स्विगी का नेट ऑफर ₹113,000.52 मिलियन था, जो आवंटन का आधार अंतिम रूप से तय होने के अधीन था।",
+      "review_status": "draft",
+      "source_passage_ids": [
+        "swiggy-net-offer"
+      ]
+    },
+    {
+      "id": "net-offer",
+      "locale": "hinglish",
+      "label": "Net Offer",
+      "definition": "Is IPO ka hissa jo employee reservation portion hataane ke baad bachta hai.",
+      "example": "Swiggy ka Net Offer ₹113,000.52 million tha, jo Basis of Allotment final hone par nirbhar tha.",
+      "review_status": "draft",
+      "source_passage_ids": [
+        "swiggy-net-offer"
+      ]
+    },
+    {
+      "id": "dark-store",
+      "locale": "en",
+      "label": "Dark Store",
+      "definition": "A local dispatch site used to fulfil online Quick Commerce orders.",
+      "example": "Swiggy proposed ₹11,787.00 million for expanding the Dark Store network and making lease or licence payments through Scootsy.",
+      "review_status": "approved",
+      "source_passage_ids": [
+        "swiggy-allocation-dark-stores",
+        "swiggy-risk-dark-store-costs"
+      ]
+    },
+    {
+      "id": "dark-store",
+      "locale": "hi",
+      "label": "डार्क स्टोर",
+      "definition": "स्थानीय केंद्र जहाँ से क्विक कॉमर्स के ऑनलाइन ऑर्डर भेजे जाते हैं।",
+      "example": "स्विगी ने स्कूट्सी के ज़रिए डार्क स्टोर के विस्तार और लीज़ या लाइसेंस भुगतान के लिए ₹11,787.00 मिलियन प्रस्तावित किए।",
+      "review_status": "draft",
+      "source_passage_ids": [
+        "swiggy-allocation-dark-stores",
+        "swiggy-risk-dark-store-costs"
+      ]
+    },
+    {
+      "id": "dark-store",
+      "locale": "hinglish",
+      "label": "Dark Store",
+      "definition": "Local dispatch site jahaan se online Quick Commerce orders bheje jaate hain.",
+      "example": "Swiggy ne Scootsy ke zariye Dark Stores badhaane aur lease ya licence payments ke liye ₹11,787.00 million propose kiye.",
+      "review_status": "draft",
+      "source_passage_ids": [
+        "swiggy-allocation-dark-stores",
+        "swiggy-risk-dark-store-costs"
+      ]
+    },
+    {
+      "id": "sanctioned-facilities",
+      "locale": "en",
+      "label": "Sanctioned facilities",
+      "definition": "Amounts lenders approved for financing facilities. The Swiggy table includes fund-based and non-fund-based facilities.",
+      "example": "Swiggy's consolidated sanctioned amount was ₹5,334.79 million on 30 September 2024.",
+      "review_status": "approved",
+      "source_passage_ids": [
+        "swiggy-consolidated-borrowings"
+      ]
+    },
+    {
+      "id": "sanctioned-facilities",
+      "locale": "hi",
+      "label": "मंज़ूर वित्तीय सुविधाएँ",
+      "definition": "ऋणदाताओं ने वित्तीय सुविधाओं के लिए जितनी राशि मंज़ूर की। स्विगी की तालिका में फंड-आधारित और गैर-फंड-आधारित सुविधाएँ शामिल हैं।",
+      "example": "30 सितंबर 2024 को स्विगी के समूह की मंज़ूर सुविधाओं की राशि ₹5,334.79 मिलियन थी।",
+      "review_status": "draft",
+      "source_passage_ids": [
+        "swiggy-consolidated-borrowings"
+      ]
+    },
+    {
+      "id": "sanctioned-facilities",
+      "locale": "hinglish",
+      "label": "Sanctioned facilities",
+      "definition": "Lenders ne financing facilities ke liye jitni rakam approve ki. Swiggy ki table mein fund-based aur non-fund-based facilities shamil hain.",
+      "example": "30 September 2024 ko Swiggy group ki sanctioned rakam ₹5,334.79 million thi.",
+      "review_status": "draft",
+      "source_passage_ids": [
+        "swiggy-consolidated-borrowings"
+      ]
+    },
+    {
+      "id": "outstanding-borrowings",
+      "locale": "en",
+      "label": "Outstanding borrowings",
+      "definition": "The amount of borrowing still outstanding on the stated date.",
+      "example": "Swiggy reported ₹2,584.31 million in consolidated outstanding borrowings on 30 September 2024.",
+      "review_status": "approved",
+      "source_passage_ids": [
+        "swiggy-consolidated-borrowings"
+      ]
+    },
+    {
+      "id": "outstanding-borrowings",
+      "locale": "hi",
+      "label": "बकाया उधारी",
+      "definition": "दी गई तारीख पर उधारी की वह राशि जिसका भुगतान बाकी है।",
+      "example": "स्विगी ने 30 सितंबर 2024 को ₹2,584.31 मिलियन की समेकित बकाया उधारी बताई।",
+      "review_status": "draft",
+      "source_passage_ids": [
+        "swiggy-consolidated-borrowings"
+      ]
+    },
+    {
+      "id": "outstanding-borrowings",
+      "locale": "hinglish",
+      "label": "Outstanding borrowings",
+      "definition": "Di gayi tareekh par borrowing ki jitni rakam chukaani baaki thi.",
+      "example": "Swiggy ki consolidated outstanding borrowing 30 September 2024 ko ₹2,584.31 million thi.",
+      "review_status": "draft",
+      "source_passage_ids": [
+        "swiggy-consolidated-borrowings"
+      ]
+    }
+  ]
+}

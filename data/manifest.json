@@ -1,9 +1,8 @@
 {
   "schema_version": 1,
-  "release_id": "initial-empty",
+  "release_id": "swiggy-prospectus-2024-v1",
   "content_file": "content.json",
-  "content_sha256": null,
-  "last_verified": null,
-  "source_note": "No issuer is marked covered until its records, source references, and localized copy pass review."
+  "content_sha256": "a58467b64684ea34d3391b657f1cb279d0441f80d08babfe9f1f4eb467da3b25",
+  "last_verified": "2026-12-17",
+  "source_note": "Swiggy 2024 prospectus. English facts and summaries are approved. Hindi and Hinglish summaries were approved by the owner for release on 2026-12-17. Localized copy is owner-approved but has not had separate native-speaker validation."
 }
-

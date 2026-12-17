@@ -52,6 +52,7 @@ def _write_policy(settings, store):
                 "provider_model": "param2-embedding",
                 "approved": True,
                 "content_hash": store.content_hash,
+                "passage_hash": store.passage_hash,
                 "min_cosine": 0.7,
                 "min_margin": 0.1,
             }
@@ -135,7 +136,7 @@ def test_semantic_answer_uses_calibrated_single_call_and_excludes_other_ipos(
     assert all(citation.passage_id != "p-other-ipo" for citation in result.citations)
 
 
-def test_semantic_policy_must_match_the_current_content_hash(monkeypatch, corpus_factory, settings_factory, tmp_path):
+def test_semantic_policy_uses_passage_hash_across_copy_only_edits(monkeypatch, corpus_factory, settings_factory, tmp_path):
     from bharatipo.models import AskRequest
     from bharatipo.retrieval import AnswerService
 
@@ -146,6 +147,28 @@ def test_semantic_policy_must_match_the_current_content_hash(monkeypatch, corpus
     policy_path = settings.data_path.parent / "retrieval-policy.json"
     policy = json.loads(policy_path.read_text(encoding="utf-8"))
     policy["content_hash"] = "0" * 64
+    policy_path.write_text(json.dumps(policy), encoding="utf-8")
+    service = AnswerService(settings, store, FakeProvider())
+
+    result = service.ask(
+        "demo-ipo",
+        AskRequest(question="Where will the money raised go?", mode="semantic", locale="en"),
+    )
+    assert result.outcome == "answer"
+    assert result.answer is not None
+
+
+def test_semantic_policy_rejects_changed_passage_hash(monkeypatch, corpus_factory, settings_factory, tmp_path):
+    from bharatipo.models import AskRequest
+    from bharatipo.retrieval import AnswerService
+
+    _enable_fake_index(monkeypatch)
+    store = corpus_factory()
+    settings = settings_factory(tmp_path)
+    _write_policy(settings, store)
+    policy_path = settings.data_path.parent / "retrieval-policy.json"
+    policy = json.loads(policy_path.read_text(encoding="utf-8"))
+    policy["passage_hash"] = "0" * 64
     policy_path.write_text(json.dumps(policy), encoding="utf-8")
     service = AnswerService(settings, store, FakeProvider())
 
@@ -240,3 +263,38 @@ def test_question_about_unreviewed_hindi_summary_does_not_surface_draft_copy(
     assert result.outcome == "related_evidence"
     assert result.answer is None
     assert "unreviewed" not in (result.localized_copy or {}).get("text", "").casefold()
+
+
+@pytest.mark.parametrize(
+    "question,expected",
+    [
+        ("रकम कोणत्या कामांसाठी वापरणार होते?", "use_of_proceeds"),
+        ("રકમ કયા કામમાં વાપરવાની હતી?", "use_of_proceeds"),
+        ("புதிய பங்கு தொகையை எதற்காக பயன்படுத்த திட்டமிட்டனர்?", "use_of_proceeds"),
+        ("নতুন শেয়ারের অর্থ কোন কাজে ব্যবহারের পরিকল্পনা ছিল?", "use_of_proceeds"),
+        ("वितरण भागीदार टिकवण्याचा धोका काय होता?", "risks"),
+        ("ડિલિવરી ભાગીદારો અંગે કયો જોખમ હતો?", "risks"),
+        ("டெலிவரி கூட்டாளர்கள் தொடர்பான ஆபத்து என்ன?", "risks"),
+        ("ডেলিভারি পার্টনার নিয়ে কী ঝুঁকি ছিল?", "risks"),
+        ("கம்பெனி செயலியில் என்னென்ன சேவைகள் இருந்தன?", "business"),
+    ],
+)
+def test_multilingual_topic_hints(question, expected):
+    from bharatipo.retrieval import topic_hint
+
+    assert topic_hint(question) == expected
+
+
+@pytest.mark.parametrize(
+    "question,expected",
+    [
+        ("30 सप्टेंबर २०२४ रोजी एकत्रित कर्ज किती?", "2024"),
+        ("૩૦ સપ્ટેમ્બર ૨૦૨૪નું એકીકૃત દેવું કેટલું?", "2024"),
+        ("2024 செப்டம்பர் 30 அன்று ஒருங்கிணைந்த கடன் எவ்வளவு?", "2024"),
+        ("২০২৪ সালের ৩০ সেপ্টেম্বর সমন্বিত ঋণ কত?", "2024"),
+    ],
+)
+def test_year_matching_normalizes_supported_native_numerals(question, expected):
+    from bharatipo.retrieval import _year
+
+    assert _year(question) == expected

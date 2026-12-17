@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "release_id": "swiggy-prospectus-2024-v1",
+  "split": "multilingual-exploration-v2",
+  "purpose": "Exploratory post-change check of Marathi, Gujarati, Tamil and Bengali queries after adding deterministic multilingual topic and numeral matching. This is not a native-speaker-reviewed benchmark and is not a test of localized answer summaries.",
+  "tuning_status": "not_used",
+  "response_locale": "en",
+  "queries": [
+    {"id": "mr_v2_use", "language": "Marathi", "topic": "use_of_proceeds", "question": "प्रॉस्पेक्टसमध्ये नव्या शेअर इश्यूतून मिळणारी रक्कम कुठे वापरण्याची योजना होती?", "gold_passage_ids": ["swiggy-allocation-scootsy-repayment", "swiggy-allocation-dark-stores", "swiggy-allocation-technology", "swiggy-allocation-marketing", "swiggy-allocation-acquisitions-and-gcp"]},
+    {"id": "mr_v2_debt", "language": "Marathi", "topic": "debt", "question": "३० सप्टेंबर २०२४ रोजी स्विगीचे एकत्रित कर्ज किती बाकी होते?", "gold_passage_ids": ["swiggy-consolidated-borrowings"]},
+    {"id": "mr_v2_ofs", "language": "Marathi", "topic": "offer", "question": "ऑफर फॉर सेलमधून आलेली रक्कम स्विगीला मिळणार होती की विक्रेते भागधारकांना?", "gold_passage_ids": ["swiggy-ofs-proceeds"]},
+    {"id": "mr_v2_risk", "language": "Marathi", "topic": "risks", "question": "वितरण भागीदारांना परवडणाऱ्या खर्चात भरती करून टिकवणे हा कोणता धोका होता?", "gold_passage_ids": ["swiggy-risk-delivery-partners"]},
+    {"id": "mr_v2_business", "language": "Marathi", "topic": "business", "question": "प्रॉस्पेक्टसनुसार स्विगीच्या अॅपमध्ये कोणत्या सेवा होत्या?", "gold_passage_ids": ["swiggy-business-overview"]},
+
+    {"id": "gu_v2_use", "language": "Gujarati", "topic": "use_of_proceeds", "question": "પ્રોસ્પેક્ટસમાં નવા શેર ઇશ્યૂની રકમ કયા ઉપયોગ માટે રાખવામાં આવી હતી?", "gold_passage_ids": ["swiggy-allocation-scootsy-repayment", "swiggy-allocation-dark-stores", "swiggy-allocation-technology", "swiggy-allocation-marketing", "swiggy-allocation-acquisitions-and-gcp"]},
+    {"id": "gu_v2_debt", "language": "Gujarati", "topic": "debt", "question": "૩૦ સપ્ટેમ્બર ૨૦૨૪એ સ્વિગીનું એકીકૃત બાકી દેવું કેટલું હતું?", "gold_passage_ids": ["swiggy-consolidated-borrowings"]},
+    {"id": "gu_v2_ofs", "language": "Gujarati", "topic": "offer", "question": "OFSમાં હાલના શેર વેચવાથી મળેલી રકમ કોને મળવાની હતી?", "gold_passage_ids": ["swiggy-ofs-proceeds"]},
+    {"id": "gu_v2_risk", "language": "Gujarati", "topic": "risks", "question": "વાજબી ખર્ચે ડિલિવરી ભાગીદારોને ભરતી કરવી અને જાળવી રાખવા અંગે શું જોખમ હતું?", "gold_passage_ids": ["swiggy-risk-delivery-partners"]},
+    {"id": "gu_v2_business", "language": "Gujarati", "topic": "business", "question": "પ્રોસ્પેક્ટસ મુજબ સ્વિગીની એપમાં કઈ સેવાઓ ઉપલબ્ધ હતી?", "gold_passage_ids": ["swiggy-business-overview"]},
+
+    {"id": "ta_v2_use", "language": "Tamil", "topic": "use_of_proceeds", "question": "புதிய பங்கு வெளியீட்டில் கிடைக்கும் தொகையை எந்தப் பயன்பாட்டிற்கு ஒதுக்கத் திட்டமிட்டனர்?", "gold_passage_ids": ["swiggy-allocation-scootsy-repayment", "swiggy-allocation-dark-stores", "swiggy-allocation-technology", "swiggy-allocation-marketing", "swiggy-allocation-acquisitions-and-gcp"]},
+    {"id": "ta_v2_debt", "language": "Tamil", "topic": "debt", "question": "2024 செப்டம்பர் 30 அன்று ஸ்விக்கியின் ஒருங்கிணைந்த நிலுவைக் கடன் எவ்வளவு?", "gold_passage_ids": ["swiggy-consolidated-borrowings"]},
+    {"id": "ta_v2_ofs", "language": "Tamil", "topic": "offer", "question": "OFS மூலம் விற்கப்பட்ட பங்குகளுக்கான தொகை யாருக்குச் சென்றது?", "gold_passage_ids": ["swiggy-ofs-proceeds"]},
+    {"id": "ta_v2_risk", "language": "Tamil", "topic": "risks", "question": "நியாயமான செலவில் டெலிவரி கூட்டாளர்களை சேர்த்து தொடர்ந்து வைத்திருப்பது குறித்து என்ன ஆபத்து இருந்தது?", "gold_passage_ids": ["swiggy-risk-delivery-partners"]},
+    {"id": "ta_v2_business", "language": "Tamil", "topic": "business", "question": "ப்ராஸ்பெக்டஸின்படி ஸ்விக்கி செயலியில் என்னென்ன சேவைகள் இருந்தன?", "gold_passage_ids": ["swiggy-business-overview"]},
+
+    {"id": "bn_v2_use", "language": "Bengali", "topic": "use_of_proceeds", "question": "নতুন শেয়ার ইস্যু থেকে পাওয়া অর্থ কোন কাজে ব্যবহারের জন্য নির্ধারিত ছিল?", "gold_passage_ids": ["swiggy-allocation-scootsy-repayment", "swiggy-allocation-dark-stores", "swiggy-allocation-technology", "swiggy-allocation-marketing", "swiggy-allocation-acquisitions-and-gcp"]},
+    {"id": "bn_v2_debt", "language": "Bengali", "topic": "debt", "question": "২০২৪ সালের ৩০ সেপ্টেম্বর সুইগির সমন্বিত বকেয়া ঋণের পরিমাণ কত ছিল?", "gold_passage_ids": ["swiggy-consolidated-borrowings"]},
+    {"id": "bn_v2_ofs", "language": "Bengali", "topic": "offer", "question": "OFS-এ বিক্রি হওয়া শেয়ারের টাকা কোম্পানিকে, নাকি বিক্রেতাদের দেওয়া হয়েছিল?", "gold_passage_ids": ["swiggy-ofs-proceeds"]},
+    {"id": "bn_v2_risk", "language": "Bengali", "topic": "risks", "question": "যুক্তিসংগত খরচে ডেলিভারি পার্টনার নিয়োগ ও ধরে রাখার কী ঝুঁকি ছিল?", "gold_passage_ids": ["swiggy-risk-delivery-partners"]},
+    {"id": "bn_v2_business", "language": "Bengali", "topic": "business", "question": "প্রসপেক্টাসে সুইগির অ্যাপে কী কী পরিষেবা ছিল?", "gold_passage_ids": ["swiggy-business-overview"]}
+  ]
+}

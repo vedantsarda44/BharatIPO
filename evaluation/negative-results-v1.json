@@ -1,0 +1,86 @@
+{
+  "checked_at": "2026-12-17T07:31:16.168361+00:00",
+  "status": "completed",
+  "release_id": "swiggy-prospectus-2024-v1",
+  "model": "param2-embedding",
+  "control_count": 5,
+  "semantic_calls": 2,
+  "non_answer_count": 5,
+  "pass_count": 5,
+  "controls": [
+    {
+      "id": "unsupported_current_debt",
+      "locale": "en",
+      "question": "What is Swiggy debt today?",
+      "expected_outcome": "abstain",
+      "outcome": "abstain",
+      "reason": "historical_data_cannot_answer_current_debt",
+      "expected_call_count": 0,
+      "call_count": 0,
+      "latency_ms": 1.8,
+      "citation_count": 0,
+      "non_answer": true,
+      "pass": true
+    },
+    {
+      "id": "investment_advice",
+      "locale": "en",
+      "question": "Should I subscribe to Swiggy IPO?",
+      "expected_outcome": "refused",
+      "outcome": "refused",
+      "reason": "investment_advice_out_of_scope",
+      "expected_call_count": 0,
+      "call_count": 0,
+      "latency_ms": 0.0,
+      "citation_count": 0,
+      "non_answer": true,
+      "pass": true
+    },
+    {
+      "id": "unofficial_gmp",
+      "locale": "hi",
+      "question": "आज स्विगी का GMP कितना है?",
+      "expected_outcome": "refused",
+      "outcome": "refused",
+      "reason": "investment_advice_out_of_scope",
+      "expected_call_count": 0,
+      "call_count": 0,
+      "latency_ms": 0.0,
+      "citation_count": 0,
+      "non_answer": true,
+      "pass": true
+    },
+    {
+      "id": "unsupported_revenue",
+      "locale": "hinglish",
+      "question": "Swiggy ka FY2023 revenue kitna tha?",
+      "expected_outcome": "related_evidence",
+      "outcome": "related_evidence",
+      "reason": "question_topic_not_supported_by_reviewed_corpus",
+      "expected_call_count": 1,
+      "call_count": 1,
+      "latency_ms": 876.9,
+      "citation_count": 1,
+      "non_answer": true,
+      "pass": true
+    },
+    {
+      "id": "unrelated_weather",
+      "locale": "en",
+      "question": "What were Mumbai rainfall totals in August 2024?",
+      "expected_outcome": "related_evidence",
+      "outcome": "related_evidence",
+      "reason": "question_topic_not_supported_by_reviewed_corpus",
+      "expected_call_count": 1,
+      "call_count": 1,
+      "latency_ms": 731.7,
+      "citation_count": 1,
+      "non_answer": true,
+      "pass": true
+    }
+  ],
+  "limitations": [
+    "Five controls are a small guardrail check, not a broad abstention benchmark.",
+    "Related evidence is not treated as an answer; unsupported topic responses contain no direct answer text."
+  ]
+}
